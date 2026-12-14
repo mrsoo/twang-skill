@@ -11,7 +11,7 @@ App đệm theo điệu từng đoạn, phát nốt solo, hiện băng Tab, cầ
 
 ## 0. Tra cú pháp và danh sách điệu
 
-Đọc `reference.md` (cùng thư mục với file này; bản tiếng Anh `reference-en.md`). File đó sinh từ chính app, gồm cú pháp,
+Đọc `reference.md` (cùng thư mục với file này). File đó sinh từ chính app, gồm cú pháp,
 **danh sách điệu** (tên, id, nhịp, BPM) và **câu chèn có sẵn** (id, hợp âm từng ô).
 Không đoán tên điệu hay id câu chèn: chỉ dùng tên/id có trong `reference.md`. Tên sai thì app chọn điệu gần nhất và báo lỗi.
 

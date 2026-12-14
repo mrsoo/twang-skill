@@ -1,0 +1,22 @@
+{twang: 1}
+{title: Mưa phố cũ}
+{artist: Kinak}
+{source: Tự sáng tác}
+{key: Am}
+{tempo: 70}
+
+{section: Dạo | pattern: Bolero rải | bass: tắt}
+[Am]{insert: bolero_intro} [E7]
+
+{section: A | name: Phiên khúc | pattern: Bolero quạt | bass: mọi chỗ}
+Mưa [Am*2]rơi trên con phố nhỏ [Dm*2]em về ngang qua lối xưa
+[E7]nghe tiếng ai ru [E7]{insert: bolero_bass_e7_am}câu hát cũ [Am*2]lòng chợt nhớ những chiều mưa
+
+{section: B | name: Điệp khúc | pattern: Bolero quạt | bass: mọi chỗ}
+[Dm*2]Ai đi qua bao mùa lá [Am*2]còn mình ta đứng đợi chờ
+[E7*2]mưa vẫn rơi trên phố nhỏ [Am Dm]như ngày [Am]xưa
+
+{section: Kết | pattern: Bolero quạt | bass: tắt}
+[E7] [Am]
+
+{form: Dạo, A x2, B, A, Kết}
