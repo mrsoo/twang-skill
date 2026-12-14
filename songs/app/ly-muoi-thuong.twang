@@ -1,0 +1,44 @@
+{twang: 1}
+{title: Lý mười thương}
+{artist: Dân ca Huế}
+{source: Giai điệu chép từ sheet truongca.com "Lý tình tang / Lý mười thương" (truongca.com/nhac/24364-ly-tinh-tang-ly-muoi-thuong, ký âm theo phổ tần bản Vân Khánh 2012; chỉ có lượt 1); tông gốc Đô (kết Sol) → dịch xuống quãng 5 thành Fa (kết Đô), ghi key C theo nốt kết, cả bài nằm phím 0–5; bỏ láy rung, nốt non (mũi tên xuống) làm tròn theo nốt in; hợp âm tự đặt theo giai điệu, tham khảo hopamchuan (tông Si, quy ra Đô: C F Em Am G Dm); lời 5 lượt lấy từ hopamchuan.com/song/20161 — câu 3 chọn bản hopamchuan ("Vẻ người thật là đoan trang"…) thay bản sheet ("Vẻ ơ người… duyên có duyên, tình là duyên duyên"), giữ tiếng đệm "ơ", "ố tang tình tang" của sheet và láy lại hai chữ cuối câu 3 ("…đoan trang, ơ đoan trang") cho khớp số nốt; điệp khúc giữa bài theo sheet chỉ "ố tang ố tang tình tang"}
+{key: C}
+{tempo: 72}
+
+{section: Dạo | pattern: Rải Ballad | bass: tắt}
+[Dm G7]{lead: 2:4:0 3:4:3 4:4:0 6:4:0 7:5:3 8:6:1 10:6:3 12:5:3}
+
+{section: A | name: Một thương, hai thương | pattern: Rải Ballad | bass: tắt}
+[C]{lead: 6:4:3 8:3:0 9:2:1 10:2:1 12:3:2 13:3:0p 14:2:1 15:2:3h}Một thương tóc xõa ngang [C Dm]{lead: 0:2:3 2:2:1p 8:2:3 10:2:1 11:2:3h 12:1:1 15:1:3h}vai,
+hai ơ [C G]{lead: 2:2:1 6:2:3 8:2:3 9:2:1p 10:4:3 12:3:0 14:3:2h 15:3:0p}thương, hai thương đi [F]{lead: 0:5:3 2:4:3 6:4:3 7:2:1 8:3:2 10:4:3 11:2:1 12:3:2 14:4:2}đứng, ố tang ố tang tình [Dm F]{lead: 0:4:0p 2:4:3 8:5:3 11:4:0 12:4:3 14:3:0}tang.
+Vẻ ơ [Am G7]{lead: 0:5:3 6:4:0 7:3:2 8:4:0 10:4:0 11:5:3 12:6:1 14:6:3}người, ố tang tình [C] [C]{lead: 12:5:3}tang, [F]{lead: 4:4:3 8:5:3 10:4:3 11:4:5h 12:4:3p}thật là đoan [C F]{lead: 0:5:3 2:5:3 6:3:2 9:4:3 11:2:1 12:3:2 15:3:2}trang, ơ đoan trang,
+[F Dm]{lead: 0:3:0p 2:4:3 3:2:1 4:3:2 6:4:3 7:2:1 8:3:2 10:4:2 12:4:0p 14:4:3}ố tang ố tang tình tang, [Dm G7]{lead: 4:4:2 6:4:0p 8:4:3 11:3:0 14:5:3}tình tang tình, [Dm G7]{lead: 2:4:0 3:4:3 4:4:0 6:4:0 7:5:3 8:6:1 10:6:3 12:5:3}ố tang tình tang.
+
+{section: B | name: Ba thương, bốn thương | pattern: Slow (chình–chát) | bass: tắt}
+[C]{lead: 6:4:3 8:3:0 9:2:1 10:2:1 12:3:2 13:3:0p 14:2:1 15:2:3h}Ba thương ăn nói có [C Dm]{lead: 0:2:3 2:2:1p 8:2:3 10:2:1 11:2:3h 12:1:1 15:1:3h}duyên,
+bốn ơ [C G]{lead: 2:2:1 6:2:3 8:2:3 9:2:1p 10:4:3 12:3:0 14:3:2h 15:3:0p}thương, bốn thương mơ [F]{lead: 0:5:3 2:4:3 6:4:3 7:2:1 8:3:2 10:4:3 11:2:1 12:3:2 14:4:2}mộng, ố tang ố tang tình [Dm F]{lead: 0:4:0p 2:4:3 8:5:3 11:4:0 12:4:3 14:3:0}tang.
+Đôi mắt [Am G7]{lead: 0:5:3 6:4:0 7:3:2 8:4:0 10:4:0 11:5:3 12:6:1 14:6:3}huyền, ố tang tình [C] [C]{lead: 12:5:3}tang, [F]{lead: 4:4:3 8:5:3 10:4:3 11:4:5h 12:4:3p}càng nhìn thêm [C F]{lead: 0:5:3 2:5:3 6:3:2 9:4:3 11:2:1 12:3:2 15:3:2}xinh, ơ thêm xinh,
+[F Dm]{lead: 0:3:0p 2:4:3 3:2:1 4:3:2 6:4:3 7:2:1 8:3:2 10:4:2 12:4:0p 14:4:3}ố tang ố tang tình tang, [Dm G7]{lead: 4:4:2 6:4:0p 8:4:3 11:3:0 14:5:3}tình tang tình, [Dm G7]{lead: 2:4:0 3:4:3 4:4:0 6:4:0 7:5:3 8:6:1 10:6:3 12:5:3}ố tang tình tang.
+
+{section: C | name: Năm thương, sáu thương | pattern: Rải Ballad 2 | bass: tắt}
+[C]{lead: 6:4:3 8:3:0 9:2:1 10:2:1 12:3:2 13:3:0p 14:2:1 15:2:3h}Năm thương dáng điệu thanh [C Dm]{lead: 0:2:3 2:2:1p 8:2:3 10:2:1 11:2:3h 12:1:1 15:1:3h}thanh,
+sáu ơ [C G]{lead: 2:2:1 6:2:3 8:2:3 9:2:1p 10:4:3 12:3:0 14:3:2h 15:3:0p}thương, sáu thương nón [F]{lead: 0:5:3 2:4:3 6:4:3 7:2:1 8:3:2 10:4:3 11:2:1 12:3:2 14:4:2}Huế, ố tang ố tang tình [Dm F]{lead: 0:4:0p 2:4:3 8:5:3 11:4:0 12:4:3 14:3:0}tang.
+Nửa ơ [Am G7]{lead: 0:5:3 6:4:0 7:3:2 8:4:0 10:4:0 11:5:3 12:6:1 14:6:3}vành, ố tang tình [C] [C]{lead: 12:5:3}tang, [F]{lead: 4:4:3 8:5:3 10:4:3 11:4:5h 12:4:3p}thật là nên [C F]{lead: 0:5:3 2:5:3 6:3:2 9:4:3 11:2:1 12:3:2 15:3:2}thơ, ơ nên thơ,
+[F Dm]{lead: 0:3:0p 2:4:3 3:2:1 4:3:2 6:4:3 7:2:1 8:3:2 10:4:2 12:4:0p 14:4:3}ố tang ố tang tình tang, [Dm G7]{lead: 4:4:2 6:4:0p 8:4:3 11:3:0 14:5:3}tình tang tình, [Dm G7]{lead: 2:4:0 3:4:3 4:4:0 6:4:0 7:5:3 8:6:1 10:6:3 12:5:3}ố tang tình tang.
+
+{section: D | name: Bảy thương, tám thương | pattern: Slow (chình–chát) | bass: tắt}
+[C]{lead: 6:4:3 8:3:0 9:2:1 10:2:1 12:3:2 13:3:0p 14:2:1 15:2:3h}Bảy thương thiếp cũng mong [C Dm]{lead: 0:2:3 2:2:1p 8:2:3 10:2:1 11:2:3h 12:1:1 15:1:3h}chờ,
+tám ơ [C G]{lead: 2:2:1 6:2:3 8:2:3 9:2:1p 10:4:3 12:3:0 14:3:2h 15:3:0p}thương, tám thương thơ [F]{lead: 0:5:3 2:4:3 6:4:3 7:2:1 8:3:2 10:4:3 11:2:1 12:3:2 14:4:2}thẩn, ố tang ố tang tình [Dm F]{lead: 0:4:0p 2:4:3 8:5:3 11:4:0 12:4:3 14:3:0}tang.
+Bên ơ [Am G7]{lead: 0:5:3 6:4:0 7:3:2 8:4:0 10:4:0 11:5:3 12:6:1 14:6:3}bờ, ố tang tình [C] [C]{lead: 12:5:3}tang, [F]{lead: 4:4:3 8:5:3 10:4:3 11:4:5h 12:4:3p}tạc dòng Hương [C F]{lead: 0:5:3 2:5:3 6:3:2 9:4:3 11:2:1 12:3:2 15:3:2}Giang, ơ Hương Giang,
+[F Dm]{lead: 0:3:0p 2:4:3 3:2:1 4:3:2 6:4:3 7:2:1 8:3:2 10:4:2 12:4:0p 14:4:3}ố tang ố tang tình tang, [Dm G7]{lead: 4:4:2 6:4:0p 8:4:3 11:3:0 14:5:3}tình tang tình, [Dm G7]{lead: 2:4:0 3:4:3 4:4:0 6:4:0 7:5:3 8:6:1 10:6:3 12:5:3}ố tang tình tang.
+
+{section: E | name: Chín thương, mười thương | pattern: Rải Ballad | bass: tắt}
+[C]{lead: 6:4:3 8:3:0 9:2:1 10:2:1 12:3:2 13:3:0p 14:2:1 15:2:3h}Chín thương bến Ngự sang [C Dm]{lead: 0:2:3 2:2:1p 8:2:3 10:2:1 11:2:3h 12:1:1 15:1:3h}ngang,
+mười ơ [C G]{lead: 2:2:1 6:2:3 8:2:3 9:2:1p 10:4:3 12:3:0 14:3:2h 15:3:0p}thương, mười thương tà [F]{lead: 0:5:3 2:4:3 6:4:3 7:2:1 8:3:2 10:4:3 11:2:1 12:3:2 14:4:2}áo, ố tang ố tang tình [Dm F]{lead: 0:4:0p 2:4:3 8:5:3 11:4:0 12:4:3 14:3:0}tang.
+Dịu ơ [Am G7]{lead: 0:5:3 6:4:0 7:3:2 8:4:0 10:4:0 11:5:3 12:6:1 14:6:3}dàng, ố tang tình [C] [C]{lead: 12:5:3}tang, [F]{lead: 4:4:3 8:5:3 10:4:3 11:4:5h 12:4:3p}là Huế gió [C F]{lead: 0:5:3 2:5:3 6:3:2 9:4:3 11:2:1 12:3:2 15:3:2}bay, ơ gió bay,
+[F Dm]{lead: 0:3:0p 2:4:3 3:2:1 4:3:2 6:4:3 7:2:1 8:3:2 10:4:2 12:4:0p 14:4:3}ố tang ố tang tình tang, [Dm G7]{lead: 4:4:2 6:4:0p 8:4:3 11:3:0 14:5:3}tình tang tình, [Dm G7]{lead: 2:4:0 3:4:3 4:4:0 6:4:0 7:5:3 8:6:1 10:6:3 12:5:3}ố tang tình tang.
+
+{section: Kết | pattern: Rải Ballad | bass: tắt}
+[Dm G7]{lead: 2:4:0 3:4:3 4:4:0 6:4:0 7:5:3 8:6:1 10:6:3 12:5:3} [C]
+
+{form: Dạo, A, B, C, D, E, Kết}

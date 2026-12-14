@@ -1,0 +1,32 @@
+{twang: 1}
+{title: Auld Lang Syne}
+{artist: Robert Burns – dân ca Scotland}
+{source: Giai điệu chép từ sheet traditionalsongs.org (Đô trưởng 4/4, bản Trad.), giữ cao độ sheet guitar, thế phím 0–5; luyến một chữ hai nốt ở điệp khúc theo bản ghi Wikipedia. Lời Robert Burns (1788, hết bảo hộ), bản Anh hoá phổ biến ("days of", "my dear", "take a cup o'") theo traditionalsongs.org. Hợp âm C G C F | C G F C (traditionalsongs) thêm G7 và C–Am ô 5 theo hopamchuan; hợp âm theo giáo trình}
+{key: C}
+{tempo: 76}
+
+{section: Dạo | pattern: Rải Ballad | bass: tắt}
+[F]{lead: 0:2:1 6:3:2 8:3:2 12:3:0} [C]{lead: 0:2:1 12:3:0}
+
+{section: A | name: Phiên khúc | pattern: Rải Ballad | bass: mọi chỗ}
+Should [C]{lead: 0:2:1 6:2:0 8:2:1 12:1:0}auld acquaintance [G7]{lead: 0:2:3 6:2:1 8:2:3 12:1:0 14:2:3}be forgot,
+and [C]{lead: 0:2:1 6:2:1 8:1:0 12:1:3}never brought to [F]{lead: 0:1:5 12:1:5}mind?
+Should [C Am]{lead: 0:1:3 6:1:0 8:1:0 12:2:1}auld acquaintance [G7]{lead: 0:2:3 6:2:1 8:2:3 12:1:0 14:2:3}be forgot,
+and [F]{lead: 0:2:1 6:3:2 8:3:2 12:3:0}days of auld lang [C]{lead: 0:2:1 12:1:5}syne?
+
+{section: B | name: Điệp khúc | pattern: Ballad | bass: mọi chỗ}
+For [C]{lead: 0:1:3 6:1:0 8:1:0 12:2:1}auld lang [G7]{lead: 0:2:3 6:2:1 8:2:3 12:1:5}syne, my dear,
+for [C]{lead: 0:1:3 6:1:0 8:1:0 12:1:3}auld lang [F]{lead: 0:1:5 12:1:5}syne,
+we'll [C Am]{lead: 0:1:3 6:1:0 8:1:0 12:2:1}take a cup o' [G7]{lead: 0:2:3 6:2:1 8:2:3 12:1:0 14:2:3}kindness yet,
+for [F]{lead: 0:2:1 6:3:2 8:3:2 12:3:0}auld lang [C]{lead: 0:2:1 12:1:5}syne.
+
+{section: B′ | name: Điệp khúc lặp | pattern: Ballad | bass: mọi chỗ}
+For [C]{lead: 0:1:3 6:1:0 8:1:0 12:2:1}auld lang [G7]{lead: 0:2:3 6:2:1 8:2:3 12:1:5}syne, my dear,
+for [C]{lead: 0:1:3 6:1:0 8:1:0 12:1:3}auld lang [F]{lead: 0:1:5 12:1:5}syne,
+we'll [C Am]{lead: 0:1:3 6:1:0 8:1:0 12:2:1}take a cup o' [G7]{lead: 0:2:3 6:2:1 8:2:3 12:1:0 14:2:3}kindness yet,
+for [F]{lead: 0:2:1 6:3:2 8:3:2 12:3:0}auld lang [C]{lead: 0:2:1}syne.
+
+{section: Kết | pattern: Ballad | bass: tắt}
+[C]
+
+{form: Dạo, A, B, B′, Kết}

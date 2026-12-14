@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Kōjō no Tsuki (荒城の月 – Trăng trên thành hoang)}
+{artist: Taki Rentarō – Doi Bansui}
+{source: Giai điệu bản gốc của Taki Rentarō (1879–1903; Si thứ, móc đơn, có nốt thăng ở ô 2 – bản trước khi Yamada Kōsaku sửa 1917) theo bản in trong 青年学校音楽教科書 (1936) chép ở ja.wikisource.org/wiki/荒城の月; dịch giọng sang La thứ và nhân đôi trường độ (8 ô móc đơn thành 16 ô nốt đen, 4/4), đọc như sheet guitar, thế phím 0–3; lời Doi Bansui (1871–1952), in trong 中学唱歌 (1901) – nhạc và lời đều hết bảo hộ; lượt 1 khổ 1, lượt 2 khổ 2; romaji tự chuyển; hợp âm tự đặt}
+{key: Am}
+{tempo: 72}
+
+{section: Dạo | pattern: piano_ballad_rai | bass: tắt}
+[Am]{lead: 0:4:2 4:4:2 8:3:2 12:2:0} [Am]{lead: 0:2:1 4:2:0 8:3:2} [Dm E7]{lead: 0:4:3 4:4:0 8:4:2 14:4:2} [Am]{lead: 0:5:0}
+
+{section: A | name: Lượt 1 | pattern: piano_ballad_rai | bass: tắt}
+[Am]{lead: 0:4:2 4:4:2 8:3:2 12:2:0}Haru kō[Am]{lead: 0:2:1 4:2:0 8:3:2}rō no [Dm E]{lead: 0:4:3 4:4:3 8:4:2 12:4:1}hana no e[E]{lead: 0:4:2}n,
+[Am]{lead: 0:4:2 4:4:2 8:3:2 12:2:0}meguru sa[Am]{lead: 0:2:1 4:2:0 8:3:2}kazuki [Dm E7]{lead: 0:4:3 4:4:0 8:4:2 14:4:2}kage sashi[Am]{lead: 0:5:0}te.
+[Am]{lead: 0:5:3 4:5:3 8:5:2 12:5:0}Chiyo no ma[Dm Am]{lead: 0:4:3 6:4:3 8:4:2}tsu ga e [Dm]{lead: 0:4:0 4:4:2 8:4:3 14:4:3}wake ide[E]{lead: 0:4:2}shi
+[Am]{lead: 0:4:2 4:4:2 8:3:2 12:2:0}mukashi no [Am]{lead: 0:2:1 4:2:0 8:3:2}hikari [Dm E7]{lead: 0:4:3 4:4:0 8:4:2 14:4:2}ima izu[Am]{lead: 0:5:0}ko.
+
+{section: A′ | name: Lượt 2 | pattern: rai_ballad_2 | bass: tắt}
+[Am]{lead: 0:4:2 4:4:2 8:3:2 12:2:0}Aki jin[Am]{lead: 0:2:1 4:2:0 8:3:2}'ei no [Dm E]{lead: 0:4:3 4:4:3 8:4:2 12:4:1}shimo no i[E]{lead: 0:4:2}ro,
+[Am]{lead: 0:4:2 4:4:2 8:3:2 12:2:0}naki yuku [Am]{lead: 0:2:1 4:2:0 8:3:2}kari no [Dm E7]{lead: 0:4:3 4:4:0 8:4:2 14:4:2}kazu mise[Am]{lead: 0:5:0}te.
+[Am]{lead: 0:5:3 4:5:3 8:5:2 12:5:0}Uuru tsu[Dm Am]{lead: 0:4:3 6:4:3 8:4:2}rugi ni [Dm]{lead: 0:4:0 4:4:2 8:4:3 14:4:3}terisoi[E]{lead: 0:4:2}shi
+[Am]{lead: 0:4:2 4:4:2 8:3:2 12:2:0}mukashi no [Am]{lead: 0:2:1 4:2:0 8:3:2}hikari [Dm E7]{lead: 0:4:3 4:4:0 8:4:2 14:4:2}ima izu[Am]{lead: 0:5:0}ko.
+
+{section: Kết | pattern: piano_ballad_rai | bass: tắt}
+[Am]{lead: 0:5:0 0:4:2 0:3:2 0:2:1 0:1:0}
+
+{form: Dạo, A, A′, Kết}

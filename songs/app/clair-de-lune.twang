@@ -1,0 +1,20 @@
+{twang: 1}
+{title: Clair de lune (Ánh trăng)}
+{artist: Claude Debussy}
+{source: Debussy, Suite bergamasque, III. Clair de lune (L. 75; in 1905 tại Fromont; Debussy †1918, hết bảo hộ). Tự chuyển cho guitar từ bản gốc cho piano: bản LilyPond mutopiaproject.org/ftp/DebussyC/L75/debussy_Ste_Bergamesq_Clair (Mutopia, public domain); không dùng bản chuyển soạn guitar nào. Chép ô 1–14 (đoạn mở đầu), bỏ ô 15–26; hai ô kết lấy hợp âm La♭7 nửa sau ô 26 và phách đầu ô 27 (rải hợp âm Rê♭) để về chủ âm. Dịch giọng Rê♭ → Rê trưởng; giai điệu và bè giữa hạ một quãng tám theo cao độ guitar, bè trầm Rê♭ nâng một quãng tám. Gốc 9/8 chuyển sang lưới 6/8 móc kép: 2 ô gốc = 3 ô app (chùm đôi 3/2 giữ đúng trường độ), hợp âm đổi giữa ô app. Bớt nốt đôi bè dưới ở ô 1, 3, 4, 7, 9 (giữ nốt thấp hoặc bỏ) để tay vừa một thế; ô 8 nửa sau đổi thành hợp âm La7 thế đầu; ô 9–14 bỏ hai nốt bè trầm Fa–La♭ ô 9 và một số nốt nối; tên hợp âm tự đặt}
+{key: D}
+{tempo: 40}
+{one guitar: yes}
+
+{section: A | name: Chủ đề | pattern: 6/8 một nhát đầu ô | bass: tắt}
+[D]{lead: 2:4:4 4:1:5 4:2:7} [D Gm]{lead: 0:2:7 0:3:7 6:3:3 6:4:5 8:1:0 8:2:2 10:1:2 10:2:3} [Gm]{lead: 0:1:0 0:2:2} [Bm7]{lead: 0:4:4 2:2:3 2:3:4 4:1:0 4:2:2 6:2:3 6:3:4 9:1:2}
+[Bm7 A7]{lead: 3:2:3 6:4:2 8:2:2 8:3:2 10:2:3 10:3:4} [A7]{lead: 0:2:2 0:3:2} [Em7]{lead: 0:3:0 0:4:0 2:2:0 4:2:2 6:2:0 8:2:5 10:2:0} [Em7]{lead: 0:3:2 0:4:5 0:5:4 2:2:0 4:3:2 6:4:2 6:5:2 8:3:0 10:3:2}
+[Em7]{lead: 0:3:0 6:4:4 6:5:1} [Gmaj7]{lead: 0:5:0 2:4:4 4:3:0 6:4:4 8:3:4 10:4:4} [Gmaj7 Bm]{lead: 0:4:2 0:6:3 2:4:4 4:4:2 6:5:2 6:6:2 8:4:0 10:4:2} [Bm]{lead: 0:4:0 6:2:2 6:3:0 6:4:2 6:5:0}
+{section: A′ | name: Chủ đề (lần hai) | pattern: 6/8 một nhát đầu ô | bass: tắt}
+[D]{lead: 0:4:0 6:1:5 6:2:7} [D G6]{lead: 0:2:7 0:3:7 6:4:0 6:6:3 8:1:0 8:2:0 8:3:0 10:1:2} [G6]{lead: 0:1:0} [D]{lead: 0:4:0 0:6:2 2:2:3 2:3:2 4:1:0 6:1:5 6:2:3 6:3:2}
+[D G6]{lead: 0:1:2 0:2:3 0:3:2 6:4:0 6:6:3 8:1:0 8:2:0 8:3:0 10:1:2} [G6]{lead: 0:1:0 6:2:3} [D7]{lead: 0:6:5 2:2:3 2:4:4 4:1:0 6:1:7 6:2:7 6:3:5 9:1:5} [D7 Em7]{lead: 3:4:4 6:1:2 6:5:2 8:1:0 8:3:4 8:4:2 10:1:2}
+[Em7]{lead: 0:1:0 3:2:3 3:4:0}
+{section: Kết | name: Kết (A7 – D) | pattern: 6/8 một nhát đầu ô | bass: tắt}
+[A7]{lead: 0:1:5 0:2:2 0:3:0 0:4:2 0:5:0} [D]{lead: 0:5:5 1:3:2 2:2:3 3:1:2}
+
+{form: A, A′, Kết}

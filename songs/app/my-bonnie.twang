@@ -1,0 +1,38 @@
+{twang: 1}
+{title: My Bonnie Lies Over the Ocean}
+{artist: Dân ca Scotland}
+{source: Giai điệu, hợp âm và lời theo bản ký âm trên en.wikipedia.org/wiki/My_Bonnie_Lies_over_the_Ocean (Sol trưởng 3/4, có nốt đà); dân ca Scotland khuyết danh, Charles E. Pratt (†1902) in bản nhạc năm 1881 dưới bút danh H. J. Fuller / J. T. Wood. Hết bảo hộ. Lời 1 + điệp khúc + lời 2 ("Oh, blow ye winds") theo cùng trang; hợp âm theo bản ký âm (G C A7 D7 G7); thế phím 0–3}
+{key: G}
+{tempo: 126}
+
+{section: Dạo | pattern: Valse rải | bass: tắt}
+[C]{lead: 0:4:2 4:3:2 8:3:0} [D7]{lead: 0:4:4 4:4:2 8:4:4} [G]{lead: 0:3:0} [G]{lead: 0:3:0 8:4:0}
+
+{section: A | name: Lời 1 | pattern: Valse | bass: mọi chỗ}
+My [G]{lead: 0:2:0 4:3:2 8:3:0}Bonnie lies [C]{lead: 0:3:2 4:3:0 8:4:2}over the [G]{lead: 0:4:0 4:5:2}ocean. [G]{lead: 8:4:0}My
+[G]{lead: 0:2:0 4:3:2 8:3:0}Bonnie lies [A7]{lead: 0:3:0 4:4:4 8:3:0}over the [D7]{lead: 0:3:2}sea. [D7]{lead: 8:4:0}My
+[G]{lead: 0:2:0 4:3:2 8:3:0}Bonnie lies [C]{lead: 0:3:2 4:3:0 8:4:2}over the [G]{lead: 0:4:0 4:5:2}ocean. [G]{lead: 8:4:0}Oh,
+[C]{lead: 0:4:2 4:3:2 8:3:0}bring back my [D7]{lead: 0:4:4 4:4:2 8:4:4}Bonnie to [G]{lead: 0:3:0}me. [G]
+
+{section: B | name: Điệp khúc | pattern: Valse | bass: mọi chỗ}
+[G]{lead: 0:4:0}Bring [G7]{lead: 0:3:0}back, [C]{lead: 0:4:2}bring [A7]{lead: 0:3:2}back,
+[D7]{lead: 0:4:4 4:4:4 8:4:4}Bring back my [D7]{lead: 0:4:4 4:4:2 8:4:4}Bonnie to [G]{lead: 0:3:0 8:3:2}me, to [G]{lead: 0:2:0}me.
+[G]{lead: 0:4:0}Bring [G7]{lead: 0:3:0}back, [C]{lead: 0:4:2}bring [A7]{lead: 0:3:2}back,
+[D7]{lead: 0:4:4 4:4:4 8:4:4}Bring back my [D7]{lead: 0:4:4 4:4:2 8:4:4}Bonnie to [G]{lead: 0:3:0}me. [G]{lead: 8:4:0}Oh,
+
+{section: A′ | name: Lời 2 | pattern: Valse | bass: mọi chỗ}
+[G]{lead: 0:2:0 4:3:2 8:3:0}blow ye winds [C]{lead: 0:3:2 4:3:0 8:4:2}over the [G]{lead: 0:4:0 4:5:2}ocean. [G]{lead: 8:4:0}Oh,
+[G]{lead: 0:2:0 4:3:2 8:3:0}blow ye winds [A7]{lead: 0:3:0 4:4:4 8:3:0}over the [D7]{lead: 0:3:2}sea. [D7]{lead: 8:4:0}Oh,
+[G]{lead: 0:2:0 4:3:2 8:3:0}blow ye winds [C]{lead: 0:3:2 4:3:0 8:4:2}over the [G]{lead: 0:4:0 4:5:2}ocean, [G]{lead: 8:4:0}And
+[C]{lead: 0:4:2 4:3:2 8:3:0}bring back my [D7]{lead: 0:4:4 4:4:2 8:4:4}Bonnie to [G]{lead: 0:3:0}me. [G]
+
+{section: B′ | name: Điệp khúc cuối | pattern: Valse | bass: mọi chỗ}
+[G]{lead: 0:4:0}Bring [G7]{lead: 0:3:0}back, [C]{lead: 0:4:2}bring [A7]{lead: 0:3:2}back,
+[D7]{lead: 0:4:4 4:4:4 8:4:4}Bring back my [D7]{lead: 0:4:4 4:4:2 8:4:4}Bonnie to [G]{lead: 0:3:0 8:3:2}me, to [G]{lead: 0:2:0}me.
+[G]{lead: 0:4:0}Bring [G7]{lead: 0:3:0}back, [C]{lead: 0:4:2}bring [A7]{lead: 0:3:2}back,
+[D7]{lead: 0:4:4 4:4:4 8:4:4}Bring back my [D7]{lead: 0:4:4 4:4:2 8:4:4}Bonnie to [G]{lead: 0:3:0}me. [G]
+
+{section: Kết | pattern: Valse | bass: tắt}
+[G]
+
+{form: Dạo, A, B, A′, B′, Kết}

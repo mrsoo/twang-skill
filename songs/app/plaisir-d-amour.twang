@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Plaisir d'amour (Niềm vui tình yêu)}
+{artist: Jean-Paul-Égide Martini (nhạc) · Florian (lời)}
+{source: Giai điệu theo bản ký âm "Plaisir d'amour, romance" trong Échos de France tập 1 (thế kỷ 19) trên fr.wikisource.org/wiki/Page:Échos_de_France,_volume_1.djvu/91 (Fa trưởng 6/8), dịch lên một cung sang Sol trưởng; lời Florian theo cùng bản và fr.wikisource.org/wiki/La_Chanson_française_du_XVe_au_XXe_siècle/Plaisir_d'amour; nhạc J.-P.-É. Martini (†1816), lời J.-P. Claris de Florian (†1794), công bố 1784, hết bảo hộ; dùng điệp khúc và lời 1, bỏ lời 2 (đoạn chuyển sang La giáng trưởng), bỏ nốt hoa mỹ (láy, nốt dựa); hợp âm tự đặt (G, Am, D7, A7, C, Em)}
+{key: G}
+{tempo: 44}
+
+{section: Dạo | pattern: rai_68 | bass: tắt}
+[A7 D7]{lead: 0:4:2 6:4:4} [G Am]{lead: 0:3:0 2:3:2 4:2:0 6:4:2 8:3:2 10:2:1} [G D7]{lead: 0:2:0 6:3:2} [G]{lead: 0:3:0 10:4:0}
+
+{section: A | name: Điệp khúc | pattern: rai_68 | bass: tắt}
+Plai[G]{lead: 0:3:0 6:3:2}sir d'a[G]{lead: 0:2:0 10:2:0}mour ne [Am G]{lead: 0:2:1 4:2:1 6:2:0 8:3:2 10:2:0}dure qu'un mo[D]{lead: 0:3:2 10:4:0}ment,
+Cha[A7 D7]{lead: 0:4:2 6:4:4}grin d'a[G Am]{lead: 0:3:0 2:3:2 4:2:0 6:4:2 8:3:2 10:2:1}mour dure toute la [G D7]{lead: 0:2:0 6:3:2}vi[G]{lead: 0:3:0 10:3:0}e.
+
+{section: B | name: Lời 1 | pattern: rai_68 | bass: tắt}
+J'ai [G C]{lead: 0:2:3 6:1:0}tout quit[D A7]{lead: 0:2:3 2:1:0 4:1:2 6:1:3 8:1:2 10:1:0}té pour l'ingrate Syl[D7]{lead: 0:2:3 6:2:1}vi[G]{lead: 0:2:0}e,
+[A7 D]{lead: 0:2:2 6:2:3 10:2:4}Elle me [Em]{lead: 0:1:0 4:1:2 6:1:3 8:1:2 10:1:0}quitte et prend un [D A7]{lead: 0:2:3 6:2:2}autre a[D]{lead: 0:2:3 10:4:0}mant.
+
+{section: A′ | name: Điệp khúc (cuối) | pattern: rai_68 | bass: tắt}
+Plai[G]{lead: 0:3:0 6:3:2}sir d'a[G]{lead: 0:2:0 10:2:0}mour ne [Am G]{lead: 0:2:1 4:2:1 6:2:0 8:3:2 10:2:0}dure qu'un mo[D]{lead: 0:3:2 10:4:0}ment,
+Cha[A7 D7]{lead: 0:4:2 6:4:4}grin d'a[G Am]{lead: 0:3:0 2:3:2 4:2:0 6:4:2 8:3:2 10:2:1}mour dure toute la [G D7]{lead: 0:2:0 6:3:2}vi[G]{lead: 0:3:0}e.
+
+{section: Kết | pattern: rai_68 | bass: tắt}
+[G]{lead: 0:4:0 0:3:0 0:2:0}
+
+{form: Dạo, A, B, A′, Kết}

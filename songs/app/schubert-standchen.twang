@@ -1,0 +1,31 @@
+{twang: 1}
+{title: Ständchen (Serenade)}
+{artist: Franz Schubert}
+{source: Schubert (†1828), Ständchen "Leise flehen meine Lieder", Schwanengesang D 957 số 4, viết 1828, in 1829 (Haslinger), hết bảo hộ. Chỉ giai điệu, không lời. Chép từ bản MusicXML OpenScore Lieder (CC0) github.com/OpenScore/Lieder, scores/Schubert,_Franz/Schwanengesang,_D.957/04_Ständchen; tự chuyển cho guitar, không dùng bản chuyển soạn nào. Đã chép: dạo đàn ô 1–4 và lời 1 của giọng hát ô 5–28 (tới chỗ sang Rê trưởng, sau chuyển giọng là Mi trưởng); bỏ đoạn đàn chuyển ô 29–36 và phần sau. Nâng Rê thứ lên Mi thứ, giai điệu hạ một quãng tám theo cao độ guitar; ô 9–10 và 15–16 (đàn nhắc lại câu hát) lấy bè trên của tay phải. Đệm gọn: nốt trầm phách 1 (nốt dưới Mi trầm nâng một quãng tám) và hai nốt đôi phách 2, 3 thay cho năm hợp âm móc đơn của piano (giữ đủ năm ở dạo đàn); liên ba móc đơn ghi gần đúng thành hai móc kép + móc đơn (nhịp 3/4 của app chưa có liên ba); hợp âm tự đặt theo bè trầm}
+{key: Em}
+{tempo: 66}
+{one guitar: yes}
+
+{section: Dạo | name: Dạo đàn | pattern: Valse rải | bass: tắt}
+[Em]{lead: 0:6:0 2:3:0 2:4:2 4:3:0 4:4:2 6:3:0 6:4:2 8:3:0 8:4:2 10:3:0 10:4:2} [Am]{lead: 0:5:3 2:3:2 2:4:2 4:3:2 4:4:2 6:3:2 6:4:2 8:3:2 8:4:2 10:3:2 10:4:2}
+[Am6]{lead: 0:5:3 2:3:2 2:4:4 4:3:2 4:4:4 6:3:2 6:4:4 8:3:2 8:4:4 10:3:2 10:4:4} [B]{lead: 0:5:2 2:3:4 2:4:4 4:3:4 4:4:4 6:3:4 6:4:4 8:3:4 8:4:4 10:3:4 10:4:4}
+
+{section: A | name: Câu 1 | pattern: Valse rải | bass: tắt}
+[Em]{lead: 0:2:0 0:6:0 1:2:1 2:2:0 4:1:0 4:3:0 4:4:2 8:3:0 8:4:2 10:2:0} [Am]{lead: 0:3:2 0:5:3 1:2:0 2:3:2 4:1:0 4:3:2 4:4:2 8:3:2 8:4:2}
+[B7]{lead: 0:2:0 0:5:2 4:3:2 4:4:4 6:3:2 8:3:2 8:4:4 9:3:0 10:4:4} [Em]{lead: 0:3:0 0:6:0 4:4:5 4:5:7 8:3:0 8:5:7}
+[B7]{lead: 0:1:7 0:6:7 4:4:7 6:1:5 8:1:5 8:4:7 9:2:8 10:2:7} [Em]{lead: 0:1:3 0:6:0 4:3:0 4:4:2 8:3:0 8:4:2}
+
+{section: A′ | name: Câu 2 | pattern: Valse rải | bass: tắt}
+[Em]{lead: 0:2:0 0:6:0 1:2:1 2:2:0 4:1:3 4:3:0 4:4:2 8:3:0 8:4:2 10:2:0} [Am6]{lead: 0:3:2 0:5:3 1:2:0 2:3:2 4:1:2 4:3:2 4:4:4 8:3:2 8:4:4 10:1:0}
+[D7]{lead: 0:2:3 0:4:0 4:3:2 4:4:4 6:2:1 8:2:1 8:3:2 8:4:4 9:2:0 10:3:2} [G]{lead: 0:2:0 0:6:3 4:3:0 4:4:0 8:3:0 8:4:0}
+[D7]{lead: 0:2:3 0:4:0 4:3:2 4:4:4 6:2:1 8:2:1 8:3:2 8:4:4 9:2:0 10:3:2} [G]{lead: 0:2:0 0:6:3 4:3:0 4:4:0 8:3:0 8:4:0}
+
+{section: B | name: Câu 3 (sang Mi trưởng) | pattern: Valse rải | bass: tắt}
+[B7]{lead: 0:2:0 0:5:2 3:2:4 4:1:3 4:3:2 4:4:4 8:3:2 8:4:4 10:1:2} [Em]{lead: 0:1:0 0:6:0 3:2:0 4:3:0 4:4:2 8:3:0 8:4:2 10:4:2}
+[C]{lead: 0:2:1 0:5:3 1:2:0 2:2:1 4:1:0 4:3:0 4:4:2 8:3:0 8:4:2 10:2:1} [G]{lead: 0:2:0 0:6:3 4:3:0 4:4:0 8:3:0 8:4:0}
+[D7]{lead: 0:3:2 0:4:0 1:3:1 2:3:2 4:2:1 4:3:2 4:4:4 8:3:2 8:4:4 10:3:2} [G]{lead: 0:3:0 0:6:3 4:4:0 8:4:0}
+[B7]{lead: 0:2:0 0:5:2 3:2:4 4:1:3 4:3:2 4:4:4 8:3:2 8:4:4 10:1:2} [E]{lead: 0:1:0 0:6:0 3:2:0 4:3:1 4:4:2 8:3:1 8:4:2 10:4:2}
+[A]{lead: 0:2:2 0:5:0 1:2:1 2:2:2 4:1:0 4:3:2 4:4:2 8:3:2 8:4:2 10:2:2} [E]{lead: 0:2:0 0:6:0 4:3:1 4:4:2 8:3:1 8:4:2}
+[B7]{lead: 0:1:2 0:5:2 1:1:1 2:1:2 4:1:5 4:3:2 4:4:4 8:3:2 8:4:4 10:2:4} [E]{lead: 0:1:0 0:6:0 4:3:1 4:4:2 8:3:1 8:4:2}
+
+{form: Dạo, A, A′, B}

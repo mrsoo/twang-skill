@@ -1,0 +1,28 @@
+{twang: 1}
+{title: O Come, All Ye Faithful (Adeste Fideles)}
+{artist: John Francis Wade (1711–1786) – lời Anh Frederick Oakeley (1802–1880)}
+{source: Giai điệu và lời Latinh "Adeste Fideles" do John Francis Wade (†1786) in năm 1751; lời Anh Frederick Oakeley (†1880) dịch năm 1841; hết bảo hộ. Giai điệu bè soprano chép từ bản LilyPond trong en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful (Sol trưởng 4/4), lời Anh khổ 1 và lời Latinh khổ 1 theo cùng bài. Hợp âm tự đặt (phổ thông)}
+{key: G}
+{tempo: 88}
+
+{section: Dạo | pattern: Rải Ballad | bass: tắt}
+[C D]{lead: 0:2:1 4:2:0 8:3:2 12:3:0} [D C]{lead: 0:4:4 8:3:0 12:2:1} [G D7]{lead: 0:2:0 8:3:2 14:3:0} [G]{lead: 0:3:0 12:3:0}
+
+{section: A | name: Lời Anh | pattern: Rải Ballad | bass: mọi chỗ}
+O [G]{lead: 0:3:0 8:4:0 12:3:0}come, all ye [D]{lead: 0:3:2 8:4:0}faithful, [G]{lead: 0:2:0 4:3:2 8:2:0 12:2:1}joyful and tri- [G D]{lead: 0:2:0 8:3:2 12:3:0}umphant! O
+[Em D]{lead: 0:3:0 8:4:4 12:4:2}come ye, O [D G]{lead: 0:4:4 4:3:0 8:3:2 12:2:0}come ye to Beth- [D A7]{lead: 0:4:4 8:4:2 14:4:0}lehem; [D]{lead: 0:4:0}
+[G]{lead: 0:2:3 8:2:1 12:2:0}Come and be- [C G]{lead: 0:2:1 8:2:0}hold Him, [D G]{lead: 0:3:2 4:2:0 8:3:0 12:3:2}born the King of [D]{lead: 0:4:4 8:4:0 12:3:0}angels: O
+[G]{lead: 0:3:0 4:4:4 8:3:0 12:3:2}come, let us a- [G D]{lead: 0:3:0 8:4:0 12:2:0}dore Him, O [G]{lead: 0:2:0 4:3:2 8:2:0 12:2:1}come, let us a- [G D]{lead: 0:2:0 8:3:2 12:2:0}dore Him, O
+[C D]{lead: 0:2:1 4:2:0 8:3:2 12:3:0}come, let us a- [D C]{lead: 0:4:4 8:3:0 12:2:1}dore Him, [G D7]{lead: 0:2:0 8:3:2 14:3:0}Christ the [G]{lead: 0:3:0 12:3:0}Lord.
+
+{section: A′ | name: Lời Latinh | pattern: Ballad | bass: mọi chỗ}
+A-[G]{lead: 0:3:0 8:4:0 12:3:0}deste fi- [D]{lead: 0:3:2 8:4:0}deles, [G]{lead: 0:2:0 4:3:2 8:2:0 12:2:1}laeti trium- [G D]{lead: 0:2:0 8:3:2 12:3:0}phantes, Ve-
+[Em D]{lead: 0:3:0 8:4:4 12:4:2}nite, ve- [D G]{lead: 0:4:4 4:3:0 8:3:2 12:2:0}nite in Beth- [D A7]{lead: 0:4:4 8:4:2 14:4:0}lehem. [D]{lead: 0:4:0}
+[G]{lead: 0:2:3 8:2:1 12:2:0}Natum vi- [C G]{lead: 0:2:1 8:2:0}dete [D G]{lead: 0:3:2 4:2:0 8:3:0 12:3:2}Regem ange- [D]{lead: 0:4:4 8:4:0 12:3:0}lorum: Ve-
+[G]{lead: 0:3:0 4:4:4 8:3:0 12:3:2}nite ado- [G D]{lead: 0:3:0 8:4:0 12:2:0}remus, Ve- [G]{lead: 0:2:0 4:3:2 8:2:0 12:2:1}nite ado- [G D]{lead: 0:2:0 8:3:2 12:2:0}remus, Ve-
+[C D]{lead: 0:2:1 4:2:0 8:3:2 12:3:0}nite ado- [D C]{lead: 0:4:4 8:3:0 12:2:1}remus [G D7]{lead: 0:2:0 8:3:2 14:3:0}Domi- [G]{lead: 0:3:0}num.
+
+{section: Kết | pattern: Rải Ballad | bass: tắt}
+[G]{lead: 0:3:0}
+
+{form: Dạo, A, A′, Kết}

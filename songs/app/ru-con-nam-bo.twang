@@ -1,0 +1,21 @@
+{twang: 1}
+{title: Ru con Nam Bộ}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu, hợp âm và lời chép từ sheet "Ru Con – Dân ca Nam Bộ" của vnguitar.net, xem trên hopamviet.vn/sheet/song/ru-con-nam-bo/W8IUU0Z9.html (Fa trưởng, 4/4, Beguine, nốt đen = 68); bài "Ru con Nam Bộ" có sheet là bản "Gió mùa thu mẹ ru mà con ngủ", không tìm được sheet điệu ru "Ví dầu cầu ván đóng đinh"; bỏ nốt hoa mỹ (láy) trước các nốt Đô, La; ô lấy đà "Gió mùa" viết thành một ô C nghỉ hai phách đầu}
+{key: F}
+{tempo: 68}
+
+{section: Dạo | pattern: Beguine | bass: tắt}
+[F Em]{lead: 2:3:2 4:3:0 6:4:2 8:4:2 10:3:0 12:4:2 14:4:0} [Am Dm]{lead: 0:5:3 6:4:0 8:4:0 10:4:3 12:4:0 14:5:3} [G7]{lead: 0:6:3 4:4:0 6:4:3 8:5:3} [C]
+
+{section: A | name: Lời ru | pattern: Beguine | bass: tắt}
+[C]{lead: 8:2:1 12:4:3 14:3:0}Gió mùa [F]{lead: 0:3:2 2:3:0 6:5:3 7:3:2 8:3:0 10:5:3 12:4:3 14:3:0}thu mẹ ru mà con [F]{lead: 2:3:2 4:3:0 8:3:0 10:4:3 11:3:0 12:3:2 14:4:2 15:4:3}ngủ năm canh [C]{lead: 0:5:3 8:3:0 10:4:3 11:3:0 12:3:2 14:4:2 15:4:3}chầy năm canh
+[C F]{lead: 0:5:3 6:2:1 8:3:0 10:2:1 12:4:3 14:3:0}chầy thức đủ vừa [F Dm]{lead: 0:3:2 2:3:0 4:2:1 8:4:3 10:4:2 12:4:3 14:3:0}năm.
+Hời chàng chàng [F Dm]{lead: 2:3:2 4:3:0 6:2:1 8:4:3 10:4:2 12:4:3 14:3:0}ơi, hời người người [Dm Em]{lead: 2:3:2 4:3:0 6:4:2 8:4:2 10:3:0 12:4:2 14:3:0}ơi, em nhớ tới [Am Em]{lead: 0:5:3 6:4:2 8:4:2 10:3:0 12:4:2 14:3:0}chàng, em nhớ tới [Am F]{lead: 0:5:3 6:2:1 8:2:1 12:2:1 14:3:2}chàng.
+Hãy nín nín đi [F C]{lead: 0:3:2 2:3:0 6:2:1 8:3:0 10:2:1 12:3:0 13:2:1 14:3:2}con, hãy ngủ ngủ đi [F C]{lead: 0:3:2 2:3:0 4:4:3 6:4:2 8:5:3 10:5:3 12:4:2 14:4:3}con.
+Con hời mà con [F Em]{lead: 2:3:2 4:3:0 6:4:2 8:4:2 10:3:0 12:4:2 14:4:0}hời con hời con [Am Dm]{lead: 0:5:3 6:4:0 8:4:0 10:4:3 12:4:0 14:5:3}hời con hời con [G7]{lead: 0:6:3 4:4:0 6:4:3 8:5:3}hời hời [C]con.
+
+{section: Kết | pattern: Beguine | bass: tắt}
+[C]
+
+{form: Dạo, A x2, Kết}

@@ -1,0 +1,21 @@
+{twang: 1}
+{title: Adelita}
+{artist: Francisco Tárrega}
+{source: Tárrega, Adelita (mazurka, hết bảo hộ). Chép hai tay theo bản LilyPond mutopiaproject.org/ftp/TarregaF/adelita-duo (J. J. Olson chia hai bè từ bản in gốc Antich y Tena, Valencia, A.y.T. 361), đối chiếu bản độc tấu mutopiaproject.org/ftp/TarregaF/adelita (Boije Collection) và tab classtab.org/tarrega_adelita.txt (bản 1 Carlos Cordero) để chọn thế bấm; ô 1 và 5 giai điệu E–D♯–B theo Antich y Tena (bản Boije ghi C); bỏ láy F♯–G ô 4 và láy C♯–D♯ ô 12, láy ô 11 và ô 14 ghi bằng luyến móc kép; hợp âm tự đặt theo bass}
+{key: Em}
+{tempo: 66}
+{one guitar: yes}
+
+{section: A | name: Mi thứ | pattern: Mazurka | bass: tắt}
+[Em]{lead: 0:1:12 0:6:0 2:1:11p 4:1:7 8:2:8 8:3:9} [Am6]{lead: 0:1:10 0:5:0 2:1:8p 4:2:7 8:3:9 8:4:10}
+[B7]{lead: 0:1:8 0:6:7 2:1:7p 4:3:8 8:2:8 8:3:8 8:4:7} [Em]{lead: 0:2:7 0:6:0 2:3:9 4:2:0 6:1:0 8:2:8 10:1:7}
+[Em]{lead: 0:1:12s 0:6:0 2:1:11p 4:1:7 8:2:8 8:3:9} [Am6]{lead: 0:1:10 0:5:0 2:1:8p 4:2:7 8:3:9 8:4:10}
+[B7]{lead: 0:1:8 0:6:7 2:1:7p 4:3:8 8:2:8 8:3:8 8:4:7} [Em]{lead: 0:2:5s 0:3:4 0:4:5 4:6:0}
+
+{section: B | name: Mi trưởng | pattern: Mazurka | bass: tắt}
+[E]{lead: 0:1:4 0:6:0 4:2:5 4:3:4 4:4:6 6:1:7 8:2:5 8:3:6 8:5:0 10:2:7} [E]{lead: 0:1:4 0:6:0 4:2:5 4:3:4 4:4:6 6:1:7 8:2:5 8:3:6 8:5:0 10:2:7}
+[E]{lead: 0:1:4 0:2:5 0:3:4 0:6:0 2:1:7 4:1:12s 6:1:11 7:1:12h 8:1:11p 8:3:9 8:5:9 10:1:9} [B7]{lead: 0:1:9 0:3:8 0:4:7 0:6:7 2:1:7 4:2:10 6:2:7 8:3:8 10:4:9}
+[E]{lead: 0:4:6 0:6:0 4:1:0 4:2:0 6:3:4 8:1:0 8:2:2 8:4:2 8:5:0 10:4:4} [E C7]{lead: 0:3:1 0:6:0 2:3:4 4:1:4 6:2:4 8:3:9 8:4:8 8:6:8 9:3:11h 10:3:9p 11:4:8}
+[B7]{lead: 0:4:9 0:6:7 3:3:6 3:4:7 4:3:4 4:4:6 8:2:4 8:3:2 8:4:4 8:5:2} [E]{lead: 0:1:0 0:2:0 0:3:1 0:4:2 4:6:0}
+
+{form: A x2, B x2, A}

@@ -1,0 +1,30 @@
+{twang: 1}
+{title: Aura Lea}
+{artist: George R. Poulton (nhạc) · W. W. Fosdick (lời)}
+{source: The Public Domain Song Anthology (David Berger & Chuck Israels, 2020, CC0; commons.wikimedia.org/wiki/File:The_Public_Domain_Song_Anthology_with_Modern_and_Traditional_Harmonization.pdf, trang 30 ("Aura Lee", Si giáng trưởng 4/4); đối chiếu bản nhạc Wikipedia tiếng Anh "Aura Lea"; dịch giọng lên Đô trưởng; hợp âm theo Anthology; lời gốc 1861 của Fosdick theo Wikipedia (lời 1, 2 + điệp khúc); nhạc G. R. Poulton (1828–1867), lời W. W. Fosdick (1825–1862), công bố 1861, hết bảo hộ}
+{key: C}
+{tempo: 76}
+
+{section: Dạo | pattern: rai_ballad_2 | bass: tắt}
+[A7]{lead: 0:1:0 4:1:0 8:1:1 12:1:0} [D7]{lead: 0:2:3 4:3:2 8:2:3 14:2:1} [G7]{lead: 0:2:1 4:2:0 8:1:0 14:2:3} [C]{lead: 0:2:1}
+
+{section: A | name: Lời 1 | pattern: rai_ballad_2 | bass: mọi chỗ}
+[C]{lead: 0:3:0 4:2:1 8:2:0 12:2:1}When the black[D7]{lead: 0:2:3 4:3:2 8:2:3 14:2:3}bird in the Spring, on the [G7]{lead: 0:2:1 4:2:0 8:3:2 12:2:0}willow [C]{lead: 0:2:1}tree,
+[C]{lead: 0:3:0 4:2:1 8:2:0 12:2:1}Sat and rock'd, I [D7]{lead: 0:2:3 4:3:2 8:2:3 14:2:3}heard him sing, sing[G7]{lead: 0:2:1 4:2:0 8:3:2 12:2:0}ing Aura [C]{lead: 0:2:1}Lea.
+
+{section: B | name: Điệp khúc | pattern: ballad | bass: mọi chỗ}
+[C]{lead: 0:1:0 6:1:0 8:1:0}Aura Lea, [E7]{lead: 0:1:0 6:1:0 8:1:0}Aura Lea, [Am]{lead: 0:1:0 4:2:3 8:2:1 12:2:3}maid of golden [E7]{lead: 0:1:0}hair;
+[A7]{lead: 0:1:0 4:1:0 8:1:1 12:1:0}Sunshine came a[D7]{lead: 0:2:3 4:3:2 8:2:3 14:2:1}long with thee, and [G7]{lead: 0:2:1 4:2:0 8:1:0 14:2:3}swallows in the [C]{lead: 0:2:1}air.
+
+{section: A′ | name: Lời 2 | pattern: rai_ballad_2 | bass: mọi chỗ}
+[C]{lead: 0:3:0 4:2:1 8:2:0 12:2:1}In thy blush the [D7]{lead: 0:2:3 4:3:2 8:2:3 14:2:3}rose was born, [G7]{lead: 0:2:1 4:2:0 8:3:2 12:2:0}music, when you [C]{lead: 0:2:1}spake,
+[C]{lead: 0:3:0 4:2:1 8:2:0 12:2:1}Through thine azure [D7]{lead: 0:2:3 4:3:2 8:2:3 14:2:3}eye the morn, [G7]{lead: 0:2:1 4:2:0 8:3:2 12:2:0}sparkling seemed to [C]{lead: 0:2:1}break.
+
+{section: B′ | name: Điệp khúc 2 | pattern: ballad | bass: mọi chỗ}
+[C]{lead: 0:1:0 6:1:0 8:1:0}Aura Lea, [E7]{lead: 0:1:0 6:1:0 8:1:0}Aura Lea, [Am]{lead: 0:1:0 4:2:3 8:2:1 12:2:3}birds of crimson [E7]{lead: 0:1:0}wing,
+[A7]{lead: 0:1:0 4:1:0 8:1:1 12:1:0}Never song have [D7]{lead: 0:2:3 4:3:2 8:2:3 14:2:1}sung to me, as [G7]{lead: 0:2:1 4:2:0 8:1:0 14:2:3}in that sweet [C]{lead: 0:2:1}spring.
+
+{section: Kết | pattern: ballad | bass: tắt}
+[C]{lead: 0:5:3 0:4:2 0:3:0 0:2:1 0:1:0}
+
+{form: Dạo, A, B, A′, B′, B, Kết}

@@ -1,0 +1,21 @@
+{twang: 1}
+{title: Leçon, Op. 60 No. 1 (Bài học số 1 của Sor)}
+{artist: Fernando Sor}
+{source: Sor (†1839), Introduction à l'étude de la guitare / 25 Leçons progressives Op. 60 số 1, Đô trưởng, in ở Paris năm 1837 (hết bảo hộ). Viết cho guitar, chép nguyên từ bản LilyPond của Mutopia (Fabrice De Volder, chép theo bản in cũ fernandosor.free.fr/op60/sorf-op60-n01.gif): mutopiaproject.org/ftp/SorF/O60/sor_op60-01; đủ 16 ô, một bè, hai chỗ hợp âm ở ô 8 và 16; chỉ lấy nốt nhạc của Sor, không lấy phần trình bày của bản điện tử; hợp âm tự đặt}
+{key: C}
+{tempo: 96}
+{one guitar: yes}
+
+{section: A | name: Phần I | pattern: Rải Ballad | bass: tắt}
+[C G]{lead: 0:2:1 8:2:0 12:3:0} [C G]{lead: 0:2:1 8:2:0 12:3:0}
+[C]{lead: 0:2:1 4:2:3 8:1:0 12:1:3} [Dm G]{lead: 0:1:1 4:1:0 8:2:3 12:3:0}
+[C G]{lead: 0:2:1 8:2:0 12:3:0} [C G]{lead: 0:2:1 4:1:0 8:2:3 12:2:0}
+[Am D7]{lead: 0:3:2 4:2:1 8:4:0 12:1:2} [G]{lead: 0:1:3 4:2:0 4:3:0 4:4:0 8:6:3}
+
+{section: B | name: Phần II | pattern: Rải Ballad | bass: tắt}
+[C]{lead: 0:1:3 4:3:0 8:1:0 12:1:3} [G7]{lead: 0:1:1 4:3:0 8:2:3 12:1:1}
+[C]{lead: 0:1:0 4:3:0 8:2:1 12:1:0} [G7]{lead: 0:2:3 4:2:0 8:3:0 12:4:3}
+[C]{lead: 0:4:2 4:3:0 8:2:1 12:4:2} [Dm]{lead: 0:4:3 4:3:2 8:4:0 12:4:3}
+[C G]{lead: 0:4:2 4:3:0 8:6:3 12:5:2} [C]{lead: 0:5:3 4:1:0 4:2:1 4:3:0 8:5:3}
+
+{form: A x2, B x2}

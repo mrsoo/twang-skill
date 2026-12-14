@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Yankee Doodle}
+{artist: Dân ca Mỹ (thế kỷ 18)}
+{source: The Public Domain Song Anthology (David Berger & Chuck Israels, 2020, CC0; commons.wikimedia.org/wiki/File:The_Public_Domain_Song_Anthology_with_Modern_and_Traditional_Harmonization.pdf, trang 361 (Sol trưởng 2/2 → 4/4, lời 1 + điệp khúc); đối chiếu bản nhạc Wikipedia tiếng Nhật "ヤンキードゥードゥル"; dịch giọng lên Đô trưởng; hợp âm theo Anthology; lời truyền thống thế kỷ 18 (Richard Shuckburgh, Edward Bangs) theo Wikipedia tiếng Anh "Yankee Doodle" (lời 1, 2 + điệp khúc), hết bảo hộ}
+{key: C}
+{tempo: 112}
+
+{section: Dạo | pattern: country_boom_chick | bass: tắt}
+[F]{lead: 0:3:2 6:2:0 8:3:2 12:3:0} [F]{lead: 0:3:2 4:2:0 8:2:1 12:3:2} [C G7]{lead: 0:3:0 4:2:1 8:2:0 12:2:3} [C]{lead: 0:2:1 8:2:1}
+
+{section: A | name: Lời 1 | pattern: country_boom_chick | bass: mọi chỗ}
+[C G7]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}Yankee Doodle [C G7]{lead: 0:2:1 4:1:0 8:2:3 12:3:0}went to town a[C G7]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}riding on a [C G7]{lead: 0:2:1 8:2:0}pony,
+[C C7]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}Stuck a feather [F]{lead: 0:1:1 4:1:0 8:2:3 12:2:1}in his cap and [G7]{lead: 0:2:0 4:3:0 8:3:2 12:2:0}called it maca[C]{lead: 0:2:1 8:2:1}roni.
+
+{section: B | name: Điệp khúc | pattern: bluegrass | bass: mọi chỗ}
+[F]{lead: 0:3:2 6:2:0 8:3:2 12:3:0}Yankee Doodle, [F]{lead: 0:3:2 4:2:0 8:2:1}keep it up, [C]{lead: 0:3:0 6:3:2 8:3:0 12:4:3}Yankee Doodle [C]{lead: 0:4:2 8:3:0}dandy,
+[F]{lead: 0:3:2 6:2:0 8:3:2 12:3:0}Mind the music [F]{lead: 0:3:2 4:2:0 8:2:1 12:3:2}and the step, and [C G7]{lead: 0:3:0 4:2:1 8:2:0 12:2:3}with the girls be [C]{lead: 0:2:1 8:2:1}handy.
+
+{section: A′ | name: Lời 2 | pattern: country_boom_chick | bass: mọi chỗ}
+[C G7]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}Father and I went [C G7]{lead: 0:2:1 4:1:0 8:2:3 12:3:0}down to camp, a[C G7]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}long with Captain [C G7]{lead: 0:2:1 8:2:0}Gooding,
+[C C7]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}And there we saw the [F]{lead: 0:1:1 4:1:0 8:2:3 12:2:1}men and boys as [G7]{lead: 0:2:0 4:3:0 8:3:2 12:2:0}thick as hasty [C]{lead: 0:2:1 8:2:1}pudding.
+
+{section: Kết | pattern: country_boom_chick | bass: tắt}
+[C]{lead: 0:5:3 0:4:2 0:3:0 0:2:1 0:1:0}
+
+{form: Dạo, A, B, A′, B, Kết}

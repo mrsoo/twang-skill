@@ -1,0 +1,24 @@
+{twang: 1}
+{title: Sur le pont d'Avignon (Trên cầu Avignon)}
+{artist: Dân ca Pháp}
+{source: Giai điệu và lời Pháp theo bản ký âm trên en.wikipedia.org/wiki/Sur_le_Pont_d'Avignon (Sol trưởng 2/4, theo bản Jean-Baptiste Weckerlin †1910 in năm 1870, lời "l'on y danse" và đoạn "Les messieurs / les dames" như bản đó); dân ca khuyết danh (được cho là từ thế kỷ 15, phổ biến từ opéra-comique của Adolphe Adam †1856 năm 1853, theo fr.wikipedia.org/wiki/Sur_le_pont_d'Avignon), hết bảo hộ; chỉ lấy giai điệu, hợp âm tự đặt (G, D), không theo phần piano của Weckerlin}
+{key: G}
+{tempo: 100}
+
+{section: Dạo | pattern: polka_24 | bass: tắt}
+[G]{lead: 0:3:0 2:3:0 4:3:0} [D]{lead: 0:3:2 2:3:2 4:3:2} [G]{lead: 0:2:0 3:2:1 4:2:3 6:3:0} [D G]{lead: 0:3:2 2:4:4 4:3:0}
+
+{section: A | name: Điệp khúc | pattern: polka_24 | bass: tắt}
+[G]{lead: 0:3:0 2:3:0 4:3:0}Sur le pont [D]{lead: 0:3:2 2:3:2 4:3:2}d'Avignon,
+[G]{lead: 0:2:0 3:2:1 4:2:3 6:3:0}l'on y danse, [D]{lead: 0:4:4 3:3:0 4:3:2 6:4:0}l'on y danse.
+[G]{lead: 0:3:0 2:3:0 4:3:0}Sur le pont [D]{lead: 0:3:2 2:3:2 4:3:2}d'Avignon,
+[G]{lead: 0:2:0 3:2:1 4:2:3 6:3:0}l'on y danse [D G]{lead: 0:3:2 2:4:4 4:3:0}tous en rond.
+
+{section: B | name: Đoạn | pattern: polka_24 | bass: tắt}
+[G]{lead: 0:3:0 3:3:0 4:3:0 6:3:0}Les messieurs font [D G]{lead: 0:3:2 4:3:0}comme ça,
+[G]{lead: 0:3:0 3:3:0 4:3:0 6:3:0}les dames font [D G]{lead: 0:3:2 4:3:0}comme ça.
+
+{section: Kết | pattern: polka_24 | bass: tắt}
+[G]{lead: 0:4:0 0:3:0 0:2:0}
+
+{form: Dạo, A, B, A, B, A, Kết}

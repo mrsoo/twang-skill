@@ -1,0 +1,28 @@
+{twang: 1}
+{title: Lý con sáo Gò Công}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu chép từ sheet vnguitar.net (vnguitar.net/threads/ly-con-sao-go-cong-dan-ca-nam-bo.6686/; Văn Lưu sưu tầm, Trần Kiết Tường ký âm); giữ tông gốc G, 2/4, 21 ô; hợp âm tự đặt (sheet chỉ có giai điệu); bỏ dấu luyến, lời đúng như sheet in}
+{key: G}
+{tempo: 80}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[D7]{lead: 0:4:0 4:3:2 6:2:1} [G]{lead: 0:3:0}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[G]{lead: 4:3:0}Ai [G]{lead: 0:3:0 4:3:0}đem con [G]{lead: 0:3:0 2:2:1 4:2:0 6:2:3}sáo mà sang [C]{lead: 0:2:1}sông.
+[G]{lead: 0:2:3 6:1:0}Lâm cái [D7]{lead: 0:2:3 4:2:1 6:2:0p}ly ta [G]{lead: 0:3:0 4:3:0}hồi con [C]{lead: 0:3:0 2:2:1 4:2:1 6:2:0}sáo ơi nàng [Am]{lead: 0:2:1}ơi.
+[D]{lead: 0:2:3 6:1:0}Xuân tú [G]{lead: 0:2:3 4:2:0}xuân ở [C D]{lead: 0:2:1 4:2:3}ta tu [G]{lead: 0:3:0}hồi.
+[G]{lead: 0:3:0 4:4:0}Đôi hường [C]{lead: 0:3:0 4:4:0}nhan phập [D7]{lead: 0:4:0 4:3:2 6:2:1}phồng lá [G]{lead: 0:3:0}gan.
+[G]{lead: 0:3:0 4:4:0}Đôi hường [C]{lead: 0:3:0 4:4:0}nhan phập [D7]{lead: 0:4:0 4:3:2 6:2:1}phồng lá [G]{lead: 0:3:0}gan.
+
+{section: A′ | name: Lượt 2 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[G]{lead: 4:3:0}Ai [G]{lead: 0:3:0 4:3:0}đem con [G]{lead: 0:3:0 2:2:1 4:2:0 6:2:3}sáo mà sang [C]{lead: 0:2:1}sông.
+[G]{lead: 0:2:3 6:1:0}Lâm cái [D7]{lead: 0:2:3 4:2:1 6:2:0p}ly ta [G]{lead: 0:3:0 4:3:0}hồi con [C]{lead: 0:3:0 2:2:1 4:2:1 6:2:0}sáo ơi nàng [Am]{lead: 0:2:1}ơi.
+[D]{lead: 0:2:3 6:1:0}Xuân tú [G]{lead: 0:2:3 4:2:0}xuân ở [C D]{lead: 0:2:1 4:2:3}ta tu [G]{lead: 0:3:0}hồi.
+[G]{lead: 0:3:0 4:4:0}Đôi hường [C]{lead: 0:3:0 4:4:0}nhan phập [D7]{lead: 0:4:0 4:3:2 6:2:1}phồng lá [G]{lead: 0:3:0}gan.
+[G]{lead: 0:3:0 4:4:0}Đôi hường [C]{lead: 0:3:0 4:4:0}nhan phập [D7]{lead: 0:4:0 4:3:2 6:2:1}phồng lá [G]{lead: 0:3:0}gan.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[G]
+
+{form: Dạo, A, A′, Kết}

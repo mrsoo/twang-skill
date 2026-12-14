@@ -1,0 +1,28 @@
+{twang: 1}
+{title: Lý dĩa bánh bò}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu chép từ sheet vnguitar.net (vnguitar.net/threads/ly-dia-banh-bo-dan-ca-nam-bo.6687/, 2/4 "Vừa phải", không dấu hoá, kết Rê); giữ nguyên cao độ (nốt nằm thế đầu cần), hợp âm theo giọng G tham khảo hopamchuan.com/song/11374 (G C D) thêm Am chỗ nốt La; dấu lặp + khung 1./2. viết thẳng thành hai lượt; nốt kết Rê đặt trên hợp âm G; bỏ dấu luyến}
+{key: G}
+{tempo: 80}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[D]{lead: 0:2:3 2:1:0 4:2:3 5:2:1 6:2:3 7:1:0} [G]{lead: 0:2:3}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[G]{lead: 6:3:0}Hai [G]{lead: 0:3:0 6:3:2}tay bưng [C]{lead: 0:2:1 3:2:3 4:2:1 6:3:2}dĩa í a bánh [G]{lead: 0:3:0 6:3:2}bò.
+Giấu [G]{lead: 0:3:0 6:3:2}cha giấu [C]{lead: 0:4:2 3:3:0 4:3:0 6:3:2}mẹ chân đi khé [Am]{lead: 0:3:2 3:3:2 4:5:3 6:4:2}né,
+tối trời sợ [G]{lead: 0:3:0 3:3:0 4:4:2 6:4:0}té lén đem cho [C]{lead: 0:5:3 6:3:0}trò.
+I [C]{lead: 0:2:1 3:1:0 4:2:3 6:2:1}i i i i [G]{lead: 0:3:0 6:4:2}trò là [G]{lead: 0:3:0 4:2:1}trò đi [D]{lead: 0:2:3 3:1:0 4:2:3 6:2:1}thi i i i,
+[G]{lead: 0:3:0 4:5:3 6:2:1}trò tình tính [Am]{lead: 0:3:2 2:3:2 6:5:3}tang tang là [G]{lead: 0:3:0 6:4:2}trò là [G]{lead: 0:3:0 4:2:1}trò đi [D]{lead: 0:2:3 2:1:0 4:2:3 5:2:1 6:2:3 7:1:0}thi i i i i i [C]{lead: 0:2:1 6:3:0}i. Hai
+
+{section: A′ | name: Lượt 2 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[G]{lead: 0:3:0 6:3:2}tay bưng [C]{lead: 0:2:1 3:2:3 4:2:1 6:3:2}dĩa í a bánh [G]{lead: 0:3:0 6:3:2}bò.
+Giấu [G]{lead: 0:3:0 6:3:2}cha giấu [C]{lead: 0:4:2 3:3:0 4:3:0 6:3:2}mẹ chân đi khé [Am]{lead: 0:3:2 3:3:2 4:5:3 6:4:2}né,
+tối trời sợ [G]{lead: 0:3:0 3:3:0 4:4:2 6:4:0}té lén đem cho [C]{lead: 0:5:3 6:3:0}trò.
+I [C]{lead: 0:2:1 3:1:0 4:2:3 6:2:1}i i i i [G]{lead: 0:3:0 6:4:2}trò là [G]{lead: 0:3:0 4:2:1}trò đi [D]{lead: 0:2:3 3:1:0 4:2:3 6:2:1}thi i i i,
+[G]{lead: 0:3:0 4:5:3 6:2:1}trò tình tính [Am]{lead: 0:3:2 2:3:2 6:5:3}tang tang là [G]{lead: 0:3:0 6:4:2}trò là [G]{lead: 0:3:0 4:2:1}trò đi [D]{lead: 0:2:3 2:1:0 4:2:3 5:2:1 6:2:3 7:1:0}thi i i i i i [G]{lead: 0:2:3}i.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[G]
+
+{form: Dạo, A, A′, Kết}

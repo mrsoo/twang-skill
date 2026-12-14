@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Fenesta vascia (Ô cửa sổ thấp)}
+{artist: Guillaume Louis Cottrau (nhạc, †1847) – lời dân gian Napoli, Giulio Genoino chỉnh (†1856)}
+{source: Canzone napoletana in năm 1825 (Cottrau, Passatempi musicali), hết bảo hộ; lời là bài dân gian thế kỷ XIV–XVI do Genoino chỉnh lại. Giai điệu chép từ file MIDI CC0 của Rabanus Flavus (Peter Gerloff) trên Wikimedia Commons (File:Fenesta_vascia.mid, Sol trưởng 6/8), giữ giọng, thế phím 0–4; bốn ô cuối MIDI đi quãng tám, chỉ lấy bè dưới. Hợp âm theo bè đệm của file MIDI (gọn lại). Lời Napoli trọn bài (8 câu) theo it.wikipedia.org/wiki/Fenesta_vascia}
+{key: G}
+{tempo: 60}
+
+{section: Dạo | pattern: rai_68 | bass: tắt}
+[G]{lead: 2:3:2 4:3:2 6:3:2 8:2:0} [C D7]{lead: 0:3:2 2:3:0 6:3:0 8:4:4} [D7]{lead: 0:3:0 2:2:0} [G]{lead: 0:3:2 2:3:0}
+
+{section: A | name: Câu 1–4 | pattern: rai_68 | bass: cuối vòng}
+[G]{lead: 0:4:0 2:3:0 6:3:2 8:2:0}Fenesta vascia [G]{lead: 0:2:1 2:2:3 6:2:3 8:1:0}'e padrona [D7]{lead: 0:2:3 2:2:3}crudele, [D7]{lead: 0:2:1 1:2:0 2:3:2}
+[D7]{lead: 0:4:0 2:4:4 6:3:2 8:1:0}quanta suspire [E7]{lead: 0:2:3 2:2:3 6:2:0 8:2:1}mm'haje fatto [D7]{lead: 0:3:2 2:3:0 8:2:0}jettare! [G]{lead: 0:3:2 2:3:0}
+[G]{lead: 0:4:0 2:3:0 6:3:2 8:2:0}Mm'arde stu core [G]{lead: 0:2:1 2:2:3 6:2:3 8:1:0}comm'a na [D7]{lead: 0:2:3 2:2:3}cannela, [D7]{lead: 0:2:1 1:2:0 2:3:2}
+[D7]{lead: 0:4:0 2:4:4 6:3:2 8:1:0}bella, quanno [E7]{lead: 0:2:3 2:2:3 6:2:0 8:2:1}te sento annommenare. [D7]{lead: 0:3:2 2:3:0 8:2:0} [G]{lead: 0:3:2 2:3:0}
+
+{section: B | name: Câu 5–8 | pattern: Ballad 6/8 | bass: mọi chỗ}
+[Em]{lead: 0:3:0 2:2:0 6:2:1 8:2:3}Oje piglia [G7]{lead: 0:1:0 2:1:1 6:2:3 8:2:0}la 'sperienza [Am]{lead: 0:3:0 2:3:2 11:3:0}de la neve: [C]{lead: 0:4:4 1:3:0 2:4:2}
+[Em]{lead: 0:3:0 2:2:0 6:2:1 8:2:3}la neve è [G7]{lead: 0:1:0 2:1:1 6:2:3 8:2:0}fredda e se [B7]{lead: 0:3:0 2:3:2 11:3:0}fa maniare, [E]{lead: 0:4:4 1:3:0 2:4:2}
+[E7]{lead: 0:4:2 2:3:1 6:3:2 8:2:0}e tu comme [E7]{lead: 0:2:1 2:2:3 6:2:4 8:1:0}si' tanta aspra [Am]{lead: 0:2:0 2:2:3 11:2:1}e crudele? [D7]{lead: 0:2:0 1:2:1 2:3:2}
+[G]{lead: 2:3:2 4:3:2 6:3:2 8:2:0}Muorto mme vide [C D7]{lead: 0:3:2 2:3:0 6:3:0 8:4:4}e nun mme [D7]{lead: 0:3:0 2:2:0}vuó' ajutare? [G]{lead: 0:3:2 2:3:0}
+
+{section: Kết | pattern: quat_68_mot | bass: tắt}
+[G]{lead: 0:4:0 0:3:0 0:2:0}
+
+{form: Dạo, A, B, Kết}

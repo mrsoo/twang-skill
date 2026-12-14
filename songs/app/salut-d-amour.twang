@@ -1,0 +1,21 @@
+{twang: 1}
+{title: Salut d'amour (Lời chào tình yêu)}
+{artist: Edward Elgar}
+{source: Elgar, Salut d'amour (Liebesgruss) Op. 12 (soạn 1888, in 1889 tại Schott; Elgar †1934, hết bảo hộ). Tự chuyển cho guitar từ bản gốc violin và piano của tác giả: ảnh quét bản in B. Schott's Söhne Mainz (bản khắc 24787) của BnF Gallica bpt6k323436f trên Wikimedia Commons (commons.wikimedia.org/wiki/File:Salut_d'amour_-_op._12_-_E._Elgar_;_(Violine_und_Klavier)_-_bpt6k323436f_(3_of_8).jpg, phần violin trang 7 of 8); bỏ qua số ngón bút chì viết tay trên bản quét; không dùng bản chuyển soạn guitar nào. Chép ô 1–18: hai ô dạo piano + chủ đề chính có lặp (nhánh kết 1 rồi nhánh kết 2), bỏ đoạn từ chữ A tới hết (đoạn giữa, tái hiện, coda). Giữ giọng Mi trưởng; giai điệu violin hạ một quãng tám theo cao độ guitar; bè trầm lấy nốt trầm tay trái piano (ô 8 Đô♯ và ô 14 Fa♯ nâng một quãng tám cho vừa thế bấm); bỏ hợp âm đệm nhịp nghịch của piano (để điệu đệm của app thay), bỏ nốt láy ô 16; ô 18 thêm hợp âm Mi ngân. Hợp âm tự đặt theo piano, ô 7 và 13 là ước lượng}
+{key: E}
+{tempo: 66}
+{one guitar: yes}
+
+{section: Dạo | name: Mở đầu | pattern: Rải 2/4 | bass: tắt}
+[E]{lead: 0:6:0 2:1:0 2:2:0 2:3:1 6:1:0 6:2:0 6:3:1} [E]{lead: 0:6:0 2:1:0 2:2:0 2:3:1 6:1:0 6:2:0 6:3:1}
+{section: A | name: Chủ đề | pattern: Rải 2/4 | bass: tắt}
+[E]{lead: 0:1:4 0:6:0 4:3:4 6:1:4} [E]{lead: 0:1:2 0:6:4 2:2:5 4:2:4 6:2:5} [F#m]{lead: 0:1:5 0:6:2 4:1:5} [B7]{lead: 0:1:5 0:6:5 4:2:0}
+[E G#7]{lead: 0:1:4 0:6:0 4:3:5 4:6:4 6:1:4} [C#m]{lead: 0:1:2 0:5:4 2:2:5 4:2:4 6:2:5} [F#7]{lead: 0:1:2 0:6:2 4:1:2} [B7]{lead: 0:1:2 0:5:2 6:1:3}
+{section: A′ | name: Chủ đề (vế sau) | pattern: Rải 2/4 | bass: tắt}
+[E]{lead: 0:1:4 0:6:0 4:3:4 6:1:4} [E]{lead: 0:1:2 0:6:4 2:2:5 4:2:4 6:2:5} [A A#dim]{lead: 0:1:9 0:5:0 4:1:9 4:6:6} [F#m]{lead: 0:1:9 0:5:9 4:1:7 6:1:5}
+[B7]{lead: 0:1:4 0:5:2 4:1:2 6:2:5} [B7]{lead: 0:2:2 0:5:2 4:2:4} [E]{lead: 0:1:0 0:6:0 2:2:0 2:3:1} [E B7]{lead: 0:1:0 0:6:0 4:2:0 4:5:2}
+{section: A″ | name: Chủ đề (vế sau, lần hai) | pattern: Rải 2/4 | bass: tắt}
+[E]{lead: 0:1:4 0:6:0 4:3:4 6:1:4} [E]{lead: 0:1:2 0:6:4 2:2:5 4:2:4 6:2:5} [A A#dim]{lead: 0:1:9 0:5:0 4:1:9 4:6:6} [F#m]{lead: 0:1:9 0:5:9 4:1:7 6:1:5}
+[B7]{lead: 0:1:4 0:5:2 4:1:2 6:2:5} [B7]{lead: 0:2:2 0:5:2 4:2:4} [E]{lead: 0:1:0 0:6:0 2:2:0 2:3:1} [E]{lead: 0:2:0 0:3:1 0:4:2 0:5:2 0:6:0}
+
+{form: Dạo, A, A′, A, A″}

@@ -1,0 +1,30 @@
+{twang: 1}
+{title: Lý tiểu khúc}
+{artist: Dân ca Bình Trị Thiên}
+{source: Giai điệu và lời chép từ sheet vnguitar.net/threads/ly-tieu-khuc-dan-ca-binh-tri-thien.7782/ (ảnh vnguitar.net/attachments/ly-tieu-khuc-png.8824/; 2/4, lấy đà + 25 ô, sheet không ghi người ký âm). Giữ tông gốc Đô (ngũ cung Đô, kết Đô; có một nốt Mi ở ô kế cuối). Hợp âm tự đặt (sheet chỉ có giai điệu). Sheet không ghi tempo, chọn 72. Bài ngắn nên hát 2 lượt cùng lời, lượt 2 đổi sang quạt}
+{key: C}
+{tempo: 72}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[F C]{lead: 0:5:3 2:4:0 4:4:2 5:3:0 6:4:2 7:4:0} [C]{lead: 0:5:3}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[C]{lead: 4:3:0}Chuồn [C]{lead: 0:3:0 4:3:2 6:2:1}chuồn mắc [C Am]{lead: 0:3:0 4:3:2 7:2:1}phải a đi [Am]{lead: 0:3:2 3:3:0 4:5:3 6:4:0}vương mà nhện [C Am]{lead: 0:3:0 4:3:2 7:2:1}vương,
+a đi [Am]{lead: 0:3:2 3:3:0 4:5:3 6:4:0}vương mà nhện [G]{lead: 0:3:0}vương. [C]{lead: 4:3:0 6:3:2}
+Đã [F G]{lead: 0:2:1 4:2:3 6:2:1 7:2:3}trót dan [C G]{lead: 0:1:0 4:2:3 6:1:0 7:2:3}díu ối [F G]{lead: 0:2:1 4:2:3 6:1:0 7:2:3}a ối [Am]{lead: 0:2:1}a. [C]{lead: 4:3:0 7:3:2}
+Thì [F]{lead: 0:2:1}thương [C]{lead: 4:3:0 7:3:2}thì [Am]{lead: 0:2:1 4:2:1 7:2:1}thương a đi [F]{lead: 0:3:2 2:3:0 4:3:2 6:2:1}thương nhau [G]{lead: 0:3:0}cùng.
+[Am]{lead: 0:3:2 4:2:1}U xáng [F]{lead: 2:3:2 6:2:1}u xáng [Am G]{lead: 0:3:2 3:2:1 4:3:2 6:3:0}u xáng u líu [Dm]{lead: 0:4:3}phàn.
+[G]{lead: 0:3:0 4:4:0}Thương thì [C]{lead: 0:3:0 4:3:2 6:3:0}thương a đi [F C]{lead: 0:5:3 2:4:0 4:4:2 5:3:0 6:4:2 7:4:0}cùng thì thương nhau [C]{lead: 0:5:3}cùng.
+
+{section: A′ | name: Lượt 2 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[C]{lead: 4:3:0}Chuồn [C]{lead: 0:3:0 4:3:2 6:2:1}chuồn mắc [C Am]{lead: 0:3:0 4:3:2 7:2:1}phải a đi [Am]{lead: 0:3:2 3:3:0 4:5:3 6:4:0}vương mà nhện [C Am]{lead: 0:3:0 4:3:2 7:2:1}vương,
+a đi [Am]{lead: 0:3:2 3:3:0 4:5:3 6:4:0}vương mà nhện [G]{lead: 0:3:0}vương. [C]{lead: 4:3:0 6:3:2}
+Đã [F G]{lead: 0:2:1 4:2:3 6:2:1 7:2:3}trót dan [C G]{lead: 0:1:0 4:2:3 6:1:0 7:2:3}díu ối [F G]{lead: 0:2:1 4:2:3 6:1:0 7:2:3}a ối [Am]{lead: 0:2:1}a. [C]{lead: 4:3:0 7:3:2}
+Thì [F]{lead: 0:2:1}thương [C]{lead: 4:3:0 7:3:2}thì [Am]{lead: 0:2:1 4:2:1 7:2:1}thương a đi [F]{lead: 0:3:2 2:3:0 4:3:2 6:2:1}thương nhau [G]{lead: 0:3:0}cùng.
+[Am]{lead: 0:3:2 4:2:1}U xáng [F]{lead: 2:3:2 6:2:1}u xáng [Am G]{lead: 0:3:2 3:2:1 4:3:2 6:3:0}u xáng u líu [Dm]{lead: 0:4:3}phàn.
+[G]{lead: 0:3:0 4:4:0}Thương thì [C]{lead: 0:3:0 4:3:2 6:3:0}thương a đi [F C]{lead: 0:5:3 2:4:0 4:4:2 5:3:0 6:4:2 7:4:0}cùng thì thương nhau [C]{lead: 0:5:3}cùng.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[C]{lead: 0:5:3 0:3:0 0:2:1}
+
+{form: Dạo, A, A′, Kết}

@@ -1,0 +1,34 @@
+{twang: 1}
+{title: Lý cây bông}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu chép từ sheet tongkhosheetnhac.com (ký âm Dương Huyền Ly, 2/4, không dấu hoá = cùng hoá biểu La thứ, giữ nguyên cao độ), dãn đôi trường độ thành 4/4 cho khớp điệu, đọc như sheet guitar; láy A→C ghi bằng vuốt/luyến, láy G→A luyến lên, láy F→E luyến xuống; hợp âm theo hopamchuan.com (giọng Am), G → G7 (đã học), lượt 2 theo dấu nhắc 2 của sheet (thêm một lần "Là đố í a rằng" quãng tám trên), hợp âm phần này đặt theo luân phiên G7/Dm của hopamchuan}
+{key: Am}
+{tempo: 90}
+
+{section: Dạo | pattern: Rải Ballad | bass: tắt}
+[C]{lead: 0:5:0 1:5:3h 4:6:3 8:5:0 10:5:3 12:4:0 14:4:2} [Dm]{lead: 0:4:0 8:3:2 12:3:0}
+
+{section: A | name: Lượt 1 | pattern: Rải Ballad | bass: mọi chỗ}
+Bông [Am]{lead: 0:3:2 8:3:2 12:3:0 14:3:2}xanh bông [C]{lead: 0:3:2 1:3:5s 4:4:3 5:4:2p 8:3:0 12:4:2}trắng rồi lại vàng [G7]{lead: 0:3:0 8:3:2 10:3:0 12:4:2 14:3:0}bông, ơi bạn [Am]{lead: 0:3:2 12:3:0 13:3:2h}ơi.
+Bông [Am]{lead: 0:3:2 4:3:0 8:5:3 12:3:0}Lê cho bằng bông [Em]{lead: 0:4:2 6:3:0 8:3:2 10:3:0 12:4:2 14:3:0}Lựu, ơi bạn [Am]{lead: 0:3:2 12:4:0}ơi.
+Là [C]{lead: 0:4:2 6:3:0 8:4:2 10:4:0 12:5:3}đố í a [Am]{lead: 0:5:0}rằng.
+[C]{lead: 0:5:0 1:5:3h 4:6:3 8:5:0 10:5:3 12:4:0 14:4:2}Bông rồi lại mấy [G7]{lead: 0:4:0 12:4:0}bông.
+Là [C]{lead: 0:4:2 6:3:0 8:4:2 12:4:0 14:5:3}đố í a đố [Am]{lead: 0:5:0}rằng.
+[C]{lead: 0:5:0 1:5:3h 4:6:3 8:5:0 10:5:3 12:4:0 14:4:2}Bông rồi lại mấy [Dm]{lead: 0:4:0}bông. [Dm]{lead: 8:3:2 12:3:0}
+
+{section: A′ | name: Lượt 2 | pattern: Ballad | bass: mọi chỗ}
+Bông [Am]{lead: 0:3:2 8:3:2 12:3:0 14:3:2}xanh bông [C]{lead: 0:3:2 1:3:5s 4:4:3 5:4:2p 8:3:0 12:4:2}trắng rồi lại vàng [G7]{lead: 0:3:0 8:3:2 10:3:0 12:4:2 14:3:0}bông, ơi bạn [Am]{lead: 0:3:2 12:3:0 13:3:2h}ơi.
+Bông [Am]{lead: 0:3:2 4:3:0 8:5:3 12:3:0}Lê cho bằng bông [Em]{lead: 0:4:2 6:3:0 8:3:2 10:3:0 12:4:2 14:3:0}Lựu, ơi bạn [Am]{lead: 0:3:2 12:4:0}ơi.
+Là [C]{lead: 0:4:2 6:3:0 8:4:2 10:4:0 12:5:3}đố í a [Am]{lead: 0:5:0}rằng.
+[C]{lead: 0:5:0 1:5:3h 4:6:3 8:5:0 10:5:3 12:4:0 14:4:2}Bông rồi lại mấy [G7]{lead: 0:4:0 12:4:0}bông.
+Là [C]{lead: 0:4:2 6:3:0 8:4:2 12:4:0 14:5:3}đố í a đố [Am]{lead: 0:5:0}rằng.
+[C]{lead: 0:5:0 1:5:3h 4:6:3 8:5:0 10:5:3 12:4:0 14:4:2}Bông rồi lại mấy [Dm]{lead: 0:4:0 12:2:3}bông.
+Là [C]{lead: 0:1:0 6:1:3 8:1:0 10:2:3 12:2:1}đố í a [Am]{lead: 0:3:2}rằng.
+[C]{lead: 0:3:2 1:3:5s 4:3:0 8:3:2 10:2:1 12:2:3 14:1:0}Bông rồi lại mấy [G7]{lead: 0:2:3 12:2:3}bông.
+Là [C]{lead: 0:1:0 6:1:3 8:1:0 12:2:3 14:2:1}đố í a đố [Am]{lead: 0:3:2}rằng.
+[C]{lead: 0:3:2 1:3:5s 4:3:0 8:3:2 10:2:1 12:2:3 14:1:0}Bông rồi lại mấy [Dm]{lead: 0:2:3}bông. [Dm]
+
+{section: Kết | pattern: Ballad | bass: tắt}
+[Am]{lead: 0:5:0 0:3:2}
+
+{form: Dạo, A, A′, Kết}

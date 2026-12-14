@@ -1,0 +1,28 @@
+{twang: 1}
+{title: Bắc kim thang}
+{artist: Đồng dao Nam Bộ}
+{source: Giai điệu chép từ sheet truongca.com (sưu tầm và ký âm Trần Kiết Tường, Sol trưởng 2/4), dãn đôi trường độ thành 4/4 cho khớp điệu, hạ một quãng tám cho guitar; hợp âm theo giáo trình}
+{key: G}
+{tempo: 90}
+
+{section: Dạo | pattern: Rải Ballad | bass: tắt}
+[G] [D]{lead: 8:2:0 12:3:2}
+
+{section: A | name: Lượt 1 | pattern: Rải Ballad | bass: mọi chỗ}
+Bắc kim [G]{lead: 0:3:0 6:4:2 8:3:0 12:3:2 14:3:0}thang cà lang bí [Em]{lead: 0:4:2 8:4:2 12:3:0}rợ, cột qua [D]{lead: 0:4:0 6:4:0 8:4:0 12:3:0}kèo là kèo qua [Em]{lead: 0:4:2 8:2:0 12:2:0}cột.
+Chú bán [G]{lead: 0:4:0 6:4:2 8:4:0 12:4:2}dầu qua cầu mà [G]{lead: 0:2:0 8:2:0 12:2:0}té.
+Chú bán [Em]{lead: 0:2:0 6:2:0 8:4:2 12:4:2 14:3:0}ếch ở lại làm [Am]{lead: 0:3:2 8:3:2 12:3:2}chi?
+Con le [D]{lead: 0:3:2 6:2:0 8:2:0 12:4:2 14:3:0}le đánh trống thổi [G]{lead: 0:4:0 8:3:0 12:4:0}kèn.
+Con bìm [C D]{lead: 0:4:2 4:4:2 6:3:0 8:4:0 12:2:0}bịp thổi tò tí [G]{lead: 0:3:0 4:4:0 8:2:0 12:3:2}te tò te.
+
+{section: A′ | name: Lượt 2 | pattern: Fox 4/4 | bass: mọi chỗ}
+Bắc kim [G]{lead: 0:3:0 6:4:2 8:3:0 12:3:2 14:3:0}thang cà lang bí [Em]{lead: 0:4:2 8:4:2 12:3:0}rợ, cột qua [D]{lead: 0:4:0 6:4:0 8:4:0 12:3:0}kèo là kèo qua [Em]{lead: 0:4:2 8:2:0 12:2:0}cột.
+Chú bán [G]{lead: 0:4:0 6:4:2 8:4:0 12:4:2}dầu qua cầu mà [G]{lead: 0:2:0 8:2:0 12:2:0}té.
+Chú bán [Em]{lead: 0:2:0 6:2:0 8:4:2 12:4:2 14:3:0}ếch ở lại làm [Am]{lead: 0:3:2 8:3:2 12:3:2}chi?
+Con le [D]{lead: 0:3:2 6:2:0 8:2:0 12:4:2 14:3:0}le đánh trống thổi [G]{lead: 0:4:0 8:3:0 12:4:0}kèn.
+Con bìm [C D]{lead: 0:4:2 4:4:2 6:3:0 8:4:0 12:2:0}bịp thổi tò tí [G]{lead: 0:3:0 4:4:0 8:3:0}te tò te.
+
+{section: Kết | pattern: Fox 4/4 | bass: tắt}
+[G]
+
+{form: Dạo, A, A′, Kết}

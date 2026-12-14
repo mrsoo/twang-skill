@@ -1,0 +1,34 @@
+{twang: 1}
+{title: Giọt mưa thu}
+{artist: Đặng Thế Phong}
+{source: Giai điệu chép từ sheet cungtapnhac.com/sheet-nhac/giot-mua-thu (giọng Mi thứ, nhịp 2/4), đối chiếu bản in Diên Hồng 1964 trên hopamviet.vn/sheet/song/giot-mua-thu/W8IUIUWO.html; chỉ giai điệu, không lời (lời có phần của Bùi Công Kỳ, còn bảo hộ); bỏ 4 ô nhạc mở đầu, dạo lấy 4 ô cuối bài; hợp âm theo cungtapnhac.com/hop-am/giot-mua-thu-9512 (giọng La thứ) dịch sang Mi thứ, hợp âm Bm đổi thành B7 khi giai điệu không có nốt Rê, còn ô có Rê dùng Bm7; bỏ nốt luyến, hai nốt nối dây cùng cao độ ghi một nốt}
+{key: Em}
+{tempo: 66}
+
+{section: Dạo | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[G]{lead: 0:2:0 4:3:0 6:3:2} [C]{lead: 0:2:0 4:1:0} [B7 Em]{lead: 0:1:3 2:2:4 4:1:0} [Em]
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[Em]{lead: 4:5:2} [Em]{lead: 0:4:2 4:5:2 6:4:0} [Em]{lead: 0:4:2 4:3:0 6:3:0} [Em]{lead: 0:4:2}
+[Em]{lead: 4:5:2} [Em]{lead: 0:2:0 4:3:0} [Em]{lead: 0:4:2 4:2:0 6:2:1} [B7]{lead: 0:2:0 4:4:2 6:4:4} [Em]{lead: 0:2:0} [Em]
+[Am]{lead: 0:3:2 4:2:0 5:2:2 6:2:0 7:3:2} [Em]{lead: 0:4:2 2:4:4 6:4:2 7:4:0} [B7]{lead: 0:5:2 4:4:4 6:4:4 7:4:3} [B7]{lead: 0:4:4 4:2:0 6:2:1} [Em]{lead: 0:2:0 2:3:0 4:4:2} [Em]
+[G]{lead: 0:2:0 4:1:0 6:1:0 7:2:4} [C]{lead: 0:1:0 4:2:0 6:1:0} [Em]{lead: 0:2:0 2:3:0 4:4:2} [Am]{lead: 0:1:0 4:3:2 6:2:0} [Em]{lead: 0:3:0 2:3:0 4:1:0} [Em]
+[G]{lead: 0:2:0 2:3:2 4:2:0} [Am]{lead: 0:3:2 2:3:0 4:3:2} [Bm7]{lead: 0:4:4 2:3:2 4:5:2 6:4:0} [Em]{lead: 0:4:2} [Em]{lead: 4:5:2}
+
+{section: B | name: Lượt 2 | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[Em]{lead: 0:4:2 4:3:0 6:4:4} [Em]{lead: 0:4:2 4:4:0 6:5:2} [Em]{lead: 0:4:2} [Em]{lead: 4:5:2}
+[Em]{lead: 0:2:0 4:3:0} [Em]{lead: 0:4:2 4:2:0 6:2:1} [B7]{lead: 0:2:0 4:1:0} [Em]{lead: 0:2:0} [Em]
+[Am]{lead: 0:3:2 4:2:0 5:3:3 6:2:0 7:3:2} [Em]{lead: 0:4:2 2:4:4 6:4:2 7:4:0} [B7]{lead: 0:5:2 4:4:4 6:4:4 7:4:3} [B7]{lead: 0:4:4 4:2:0 6:2:1} [Em]{lead: 0:2:0 2:3:0 4:4:2} [Em]
+[G]{lead: 0:2:0 4:1:0 6:1:0 7:2:4} [C]{lead: 0:1:0 4:2:0 6:1:0} [Em]{lead: 0:2:0 2:3:0 4:4:2} [Am]{lead: 0:1:0 4:3:2 6:2:0} [Em]{lead: 0:3:0 2:3:0 4:1:0} [Em]
+[G]{lead: 0:2:3 2:3:2 4:2:0} [Am]{lead: 0:3:2 2:3:0 4:3:2} [Bm7]{lead: 0:4:4 2:3:2 4:5:2 6:4:0} [Em]{lead: 0:4:2}
+
+{section: C | name: Câu cuối | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[Em]{lead: 4:1:0 7:1:2} [Em]{lead: 0:1:3} [Em]{lead: 2:1:2 4:1:0 6:2:4 7:1:0} [G]{lead: 0:2:0}
+[G]{lead: 4:3:0} [Am]{lead: 0:3:2} [Am]{lead: 0:3:2 2:3:0 4:5:2 6:4:2 7:4:3} [B7]{lead: 0:4:4}
+[B7 Em]{lead: 4:1:0 7:1:2} [Em]{lead: 0:1:3} [Em]{lead: 2:1:0 4:1:0 6:2:4 7:1:0} [G]{lead: 0:2:0 4:3:0 6:3:2}
+[C]{lead: 0:2:0 4:1:0} [B7 Em]{lead: 0:1:3 2:2:4 4:1:0} [Em] [Em]
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[Em]
+
+{form: Dạo, A, B, C, Kết}

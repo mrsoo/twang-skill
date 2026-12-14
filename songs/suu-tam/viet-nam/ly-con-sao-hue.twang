@@ -1,0 +1,24 @@
+{twang: 1}
+{title: Lý con sáo Huế}
+{artist: Dân ca miền Trung}
+{source: Giai điệu chép từ sheet Nguyễn Hữu Ba sưu tầm và ký âm (scribd.com/document/1044060997, 4/4, giọng Đô, kết Đô); giữ nguyên cao độ (nốt nằm thế đầu cần), giữ nốt Si giáng ô 3; chỉ lời 1, bỏ khung 1 có lời 2 (Lê Giang): ô lấy đà sang lượt 2 dùng nhịp của khung 1 với lời 1, lượt 2 vào khung 2; hợp âm tự đặt (C F G7 C7, sheet chỉ có giai điệu); bỏ nốt láy nhỏ ô 2 và dấu luyến}
+{key: C}
+{tempo: 70}
+
+{section: Dạo | pattern: Rải Ballad | bass: tắt}
+[C F]{lead: 0:2:1 8:3:0 10:2:1 12:3:2 14:3:0} [F G7]{lead: 0:4:3 2:3:0 6:5:3 8:4:3 12:3:0 14:2:1}
+
+{section: A | name: Lượt 1 | pattern: Rải Ballad | bass: tắt}
+[C]{lead: 0:2:1 6:2:1 8:2:1 10:2:1 12:2:1 14:2:1}Ai đem con sáo sang [C]{lead: 0:2:1 8:2:3 10:2:1 12:1:1}sông, để [C G7]{lead: 0:1:3 2:2:1 6:2:3 8:2:1 10:2:0 12:4:3}cho để cho con [C7]{lead: 0:3:0 6:2:1 10:3:3 12:2:1}sáo ơi người ơi,
+[F]{lead: 8:3:0 10:2:1 12:3:2 14:3:0}sổ [F G7]{lead: 0:4:3 2:3:0 6:5:3 8:4:3 12:3:0 14:2:1}lồng ơi người ơi bay [C F]{lead: 0:2:1 8:3:0 10:2:1 12:3:2 14:3:0}xa,
+sổ [F G7]{lead: 0:4:3 2:3:0 6:5:3 8:4:3 12:3:0 14:2:1}lồng ơi người ơi bay [C]{lead: 0:2:1 6:2:1 8:2:1 10:2:1 12:2:1 14:2:1}xa. Ai đem con sáo sang
+
+{section: A′ | name: Lượt 2 | pattern: Ballad | bass: tắt}
+[C]{lead: 0:2:1 8:2:3 10:2:1 12:1:1}sông, để [C G7]{lead: 0:1:3 2:2:1 6:2:3 8:2:1 10:2:0 12:4:3}cho để cho con [C7]{lead: 0:3:0 6:2:1 10:3:3 12:2:1}sáo ơi người ơi,
+[F]{lead: 8:3:0 10:2:1 12:3:2 14:3:0}sổ [F G7]{lead: 0:4:3 2:3:0 6:5:3 8:4:3 12:3:0 14:2:1}lồng ơi người ơi bay [C F]{lead: 0:2:1 8:3:0 10:2:1 12:3:2 14:3:0}xa,
+sổ [F G7]{lead: 0:4:3 2:3:0 6:5:3 8:4:3 12:3:0 14:2:1}lồng ơi người ơi bay [C]{lead: 0:2:1}xa.
+
+{section: Kết | pattern: Rải Ballad | bass: tắt}
+[C]
+
+{form: Dạo, A, A′, Kết}

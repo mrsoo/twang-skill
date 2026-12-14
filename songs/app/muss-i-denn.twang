@@ -1,0 +1,30 @@
+{twang: 1}
+{title: Muss i denn, muss i denn zum Städtele naus}
+{artist: Dân ca Swabia (Đức) · Friedrich Silcher}
+{source: Giai điệu theo bản ký âm trên en.wikipedia.org/wiki/Muss_i_denn (La trưởng 2/4), hạ một cung sang Sol trưởng cho thế đầu cần; lời khổ 1 (dân gian, khuyết danh) theo cùng bản, khổ 2 của Heinrich Wagner (†1863, viết 1824, Silcher in 1827), theo de.wikipedia.org/wiki/Muss_i_denn,_muss_i_denn_zum_Städtele_hinaus; giai điệu "altwürttembergisch" dân gian, F. Silcher (†1860) soạn và in năm 1827, hết bảo hộ; không dùng lời Anh "Wooden Heart" (1960); hợp âm tự đặt (G, D7, C)}
+{key: G}
+{tempo: 72}
+
+{section: Dạo | pattern: hanh_khuc_24 | bass: tắt}
+[D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0} [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0 6:2:0 7:2:3} [D7]{lead: 0:2:1 2:2:1 4:3:2 6:2:3} [G]{lead: 0:2:0 6:3:0 7:3:2}
+
+{section: A | name: Lời 1 | pattern: hanh_khuc_24 | bass: tắt}
+Muss i [G D7]{lead: 0:2:0 2:2:0 3:2:3 4:2:1 6:2:1 7:1:0}denn, muss i denn zum [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0}Städtele naus, [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0 6:2:0 7:2:3}Städtele naus, und [D7]{lead: 0:2:1 2:2:1 4:3:2 6:2:3}du, mein Schatz, bleibst [G]{lead: 0:2:0 6:3:0 7:3:2}hier?
+Wenn i [G D7]{lead: 0:2:0 2:2:0 3:2:3 4:2:1 6:2:1 7:1:0}komm, wenn i komm, wenn i [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0}wiedrum komm, [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0 6:2:0 7:2:3}wiedrum komm, kehr i [D7]{lead: 0:2:1 2:2:1 4:3:2 6:2:3}ein, mein Schatz, bei [G]{lead: 0:2:0 6:3:0 7:2:0}dir.
+
+{section: B | name: Điệp khúc | pattern: hanh_khuc_24 | bass: tắt}
+Kann i [D7]{lead: 0:3:2 3:2:0 4:2:1 6:3:2}glei net allweil [G]{lead: 0:2:0 3:2:1 4:2:3 6:2:3 7:2:3}bei dir sein, han i [C]{lead: 0:1:0 2:1:0 4:1:3 6:1:2 7:1:0}doch mei Freud an [G]{lead: 0:2:3 6:3:0 7:2:0}dir.
+Wenn i [G]{lead: 0:2:3 2:2:3 3:1:0 4:2:3 6:2:3 7:1:3}komm, wenn i komm, wenn i [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0}wiedrum komm, [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0 6:2:0 7:2:3}wiedrum komm, kehr i [D7]{lead: 0:2:1 2:2:1 4:3:2 6:2:3}ein, mein Schatz, bei [G]{lead: 0:2:0 6:3:0 7:3:2}dir.
+
+{section: A′ | name: Lời 2 | pattern: hanh_khuc_24 | bass: tắt}
+Wie du [G D7]{lead: 0:2:0 2:2:0 3:2:3 4:2:1 6:2:1 7:1:0}weinst, wie du weinst, dass i [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0}wandere muss, [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0 6:2:0 7:2:3}wandere muss, wie wenn [D7]{lead: 0:2:1 2:2:1 4:3:2 6:2:3}d’ Lieb’ jetzt wär’ vor[G]{lead: 0:2:0 6:3:0 7:3:2}bei!
+Sind au [G D7]{lead: 0:2:0 2:2:0 3:2:3 4:2:1 6:2:1 7:1:0}drauß, sind au drauß, der Mä[D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0}dele viel, [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0 6:2:0 7:2:3}Mädele viel, lieber [D7]{lead: 0:2:1 2:2:1 4:3:2 6:2:3}Schatz, i bleib dir [G]{lead: 0:2:0 6:3:0 7:2:0}treu.
+
+{section: B′ | name: Điệp khúc 2 | pattern: hanh_khuc_24 | bass: tắt}
+Denk du [D7]{lead: 0:3:2 3:2:0 4:2:1 6:3:2}net, wenn i ’ne [G]{lead: 0:2:0 3:2:1 4:2:3 6:2:3 7:2:3}Andre seh’, no sei [C]{lead: 0:1:0 2:1:0 4:1:3 6:1:2 7:1:0}mein’ Lieb’ vor[G]{lead: 0:2:3 6:3:0 7:2:0}bei;
+Sind au [G]{lead: 0:2:3 2:2:3 3:1:0 4:2:3 6:2:3 7:1:3}drauß, sind au drauß, der Mä[D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0}dele viel, [D7 G]{lead: 0:2:3 2:2:3 3:2:1 4:2:0 6:2:0 7:2:3}Mädele viel, lieber [D7]{lead: 0:2:1 2:2:1 4:3:2 6:2:3}Schatz, i bleib dir [G]{lead: 0:2:0}treu.
+
+{section: Kết | pattern: hanh_khuc_24 | bass: tắt}
+[G]{lead: 0:4:0 0:3:0 0:2:0}
+
+{form: Dạo, A, B, A′, B′, Kết}

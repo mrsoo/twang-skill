@@ -1,0 +1,34 @@
+{twang: 1}
+{title: Danny Boy}
+{artist: Fred E. Weatherly (lời) – giai điệu dân gian Ireland "Londonderry Air"}
+{source: Giai điệu + lời theo bản in gốc "Danny Boy", Boosey & Co. 1913 (Rê trưởng 4/4, Andante), bản quét Wikimedia Commons (File:Danny Boy p3–p7, ghi Public domain); đối chiếu giai điệu Londonderry Air bản Petrie 1855 (en.wikipedia.org/wiki/Londonderry_Air). Lời Fred E. Weatherly (†1929), công bố 1913; giai điệu dân gian Ireland in 1855. Hết bảo hộ. Hợp âm tự đặt (hợp âm phổ thông), giai điệu đọc như sheet guitar, thế phím 0–4}
+{key: D}
+{tempo: 66}
+
+{section: Dạo | pattern: Rải Ballad | bass: tắt}
+[D Em]{lead: 0:1:2 6:1:0 8:1:0 10:2:3 12:2:0 14:2:3} [D A7]{lead: 0:3:2 2:4:4 4:4:0 10:5:4 12:4:0 14:4:2} [D A7]{lead: 0:4:4 2:2:0 4:3:2 6:4:4 8:4:2 10:4:0 12:5:2 14:5:4} [D]{lead: 0:4:0 10:5:4 12:4:0 14:4:2}
+
+{section: A | name: Lời 1 | pattern: Rải Ballad | bass: cuối vòng}
+Oh, Danny [D D7]{lead: 0:4:4 6:4:2 8:4:4 10:2:0 12:3:2 14:4:4}Boy, the pipes, the pipes are [G]{lead: 0:4:2 2:4:0 4:5:2 10:4:0 12:4:4 14:3:0}calling,
+From glen to [D Bm]{lead: 0:3:2 6:2:0 8:3:2 10:4:4 12:4:0 14:4:4}glen, and down the mountain [Em A7]{lead: 0:4:2 10:5:4 12:4:0 14:4:2}side,
+The summer's [D D7]{lead: 0:4:4 6:4:2 8:4:4 10:2:0 12:3:2 14:4:4}gone, and all the roses [G A7]{lead: 0:4:2 2:4:0 4:5:2 10:5:4 12:4:0 14:4:2}falling,
+It's you, it's [D A7]{lead: 0:4:4 6:3:0 8:4:4 10:4:2 12:4:0 14:4:2}you must go, and I must [D]{lead: 0:4:0 10:3:2 12:2:0 14:2:2}bide.
+But come ye [G A]{lead: 0:2:3 6:2:2 8:2:2 10:2:0 12:3:2 14:2:0}back when summer's in the [D Bm]{lead: 0:3:2 2:4:4 4:4:0 10:3:2 12:2:0 14:2:2}meadow,
+Or when the [G A]{lead: 0:2:3 6:2:2 8:2:2 10:2:0 12:3:2 14:4:4}valley's hushed and white with [A7]{lead: 0:4:2 10:3:2 12:3:2 14:3:2}snow,
+It's I'll be [D Em]{lead: 0:1:2 6:1:0 8:1:0 10:2:3 12:2:0 14:2:3}here in sunshine or in [D A7]{lead: 0:3:2 2:4:4 4:4:0 10:5:4 12:4:0 14:4:2}shadow,
+Oh, Danny [D A7]{lead: 0:4:4 2:2:0 4:3:2 6:4:4 8:4:2 10:4:0 12:5:2 14:5:4}Boy, oh Danny Boy, I love you [D]{lead: 0:4:0 10:5:4 12:4:0 14:4:2}so!
+
+{section: A′ | name: Lời 2 | pattern: Ballad | bass: cuối vòng}
+But when ye [D D7]{lead: 0:4:4 6:4:2 8:4:4 10:2:0 12:3:2 14:4:4}come, and all the flow'rs are [G]{lead: 0:4:2 2:4:0 4:5:2 10:4:0 12:4:4 14:3:0}dying,
+If I am [D Bm]{lead: 0:3:2 6:2:0 8:3:2 10:4:4 12:4:0 14:4:4}dead, as dead I well may [Em A7]{lead: 0:4:2 10:5:4 12:4:0 14:4:2}be,
+Ye'll come and [D D7]{lead: 0:4:4 6:4:2 8:4:4 10:2:0 12:3:2 14:4:4}find the place where I am [G A7]{lead: 0:4:2 2:4:0 4:5:2 10:5:4 12:4:0 14:4:2}lying,
+And kneel and [D A7]{lead: 0:4:4 6:3:0 8:4:4 10:4:2 12:4:0 14:4:2}say an Ave there for [D]{lead: 0:4:0 10:3:2 12:2:0 14:2:2}me;
+And I shall [G A]{lead: 0:2:3 6:2:2 8:2:2 10:2:0 12:3:2 14:2:0}hear, though soft you tread a[D Bm]{lead: 0:3:2 2:4:4 4:4:0 10:3:2 12:2:0 14:2:2}bove me,
+And all my [G A]{lead: 0:2:3 6:2:2 8:2:2 10:2:0 12:3:2 14:4:4}grave will warmer, sweeter [A7]{lead: 0:4:2 10:3:2 12:3:2 14:3:2}be,
+For you will [D Em]{lead: 0:1:2 6:1:0 8:1:0 10:2:3 12:2:0 14:2:3}bend and tell me that you [D A7]{lead: 0:3:2 2:4:4 4:4:0 10:5:4 12:4:0 14:4:2}love me,
+And I shall [D A7]{lead: 0:4:4 2:2:0 4:3:2 6:4:4 8:4:2 10:4:0 12:5:2 14:5:4}sleep in peace until you come to [D]{lead: 0:4:0}me!
+
+{section: Kết | pattern: Rải Ballad | bass: tắt}
+[D]
+
+{form: Dạo, A, A′, Kết}

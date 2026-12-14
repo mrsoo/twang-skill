@@ -1,0 +1,27 @@
+{twang: 1}
+{title: The Last Rose of Summer}
+{artist: Thomas Moore – giai điệu dân gian Ireland "Aisling an Óigfhear"}
+{source: Giai điệu + lời theo bản LilyPond Mutopia Project (mutopiaproject.org, piece id 434, Rê trưởng 3/4, Public Domain); lời Thomas Moore (†1852) in trong Irish Melodies 1813, giai điệu dân gian Ireland (bản phối John Stevenson †1833). Hết bảo hộ. Bỏ nốt hoa mỹ (acciaccatura); hợp âm theo tay trái bản Mutopia, gom về D, A7, Bm, F#7; lời 1 và lời 3, lời 3 có câu cuối hát lặp như bản Mutopia; thế phím 0–4}
+{key: D}
+{tempo: 72}
+
+{section: Dạo | pattern: Valse rải | bass: tắt}
+[D]{lead: 0:4:4 4:2:3 7:2:2 8:2:0 11:3:2} [D]{lead: 0:3:2 4:4:4 8:4:0 11:4:2} [D A7]{lead: 0:4:4 4:3:2 7:4:4 8:4:2 11:4:0} [D]{lead: 0:4:0 8:4:0 11:4:2}
+
+{section: A | name: Lời 1 | pattern: Valse rải | bass: mọi chỗ}
+'Tis the [D]{lead: 0:4:4 4:2:3 7:2:2 8:2:0 11:3:2}last rose of [D]{lead: 0:3:2 4:4:4 8:4:0 11:4:2}summer, Left [D A7]{lead: 0:4:4 2:3:2 6:4:4 8:4:2 11:4:0}blooming a[D]{lead: 0:4:0 8:4:0 11:4:2}lone;
+All her [D]{lead: 0:4:4 4:2:3 7:2:2 8:2:0 11:3:2}lovely com[D]{lead: 0:3:2 4:4:4 8:4:0 11:4:2}panions Are [D A7]{lead: 0:4:4 2:3:2 6:4:4 8:4:2 11:4:0}faded and [D]{lead: 0:4:0 8:3:2 11:4:4}gone. No
+[D]{lead: 0:2:3 6:2:2 8:2:0 11:3:2}flower of her [D]{lead: 0:3:2 4:4:4 8:3:2 11:4:4}kindred, No [Bm F#7]{lead: 0:2:3 6:2:2 8:2:0 10:3:3}rosebud is [Bm]{lead: 0:2:0 2:2:0 3:2:2 4:2:3 8:4:0 11:4:2}nigh, To re
+[D]{lead: 0:4:4 4:2:3 7:2:2 8:2:0 11:3:2}flect back her [D]{lead: 0:3:2 4:4:4 8:4:0 11:4:2}blushes, Or [D A7]{lead: 0:4:4 4:3:2 7:4:4 8:4:2 11:4:0}give sigh for [D]{lead: 0:4:0 8:4:0 11:4:2}sigh. So
+
+{section: A′ | name: Lời 3 | pattern: Boston | bass: mọi chỗ}
+[D]{lead: 0:4:4 4:2:3 7:2:2 8:2:0 11:3:2}soon may I [D]{lead: 0:3:2 4:4:4 8:4:0 11:4:2}follow When [D A7]{lead: 0:4:4 2:3:2 6:4:4 8:4:2 11:4:0}friendships de[D]{lead: 0:4:0 8:4:0 11:4:2}cay,
+And from [D]{lead: 0:4:4 4:2:3 7:2:2 8:2:0 11:3:2}love's shining [D]{lead: 0:3:2 4:4:4 8:4:0 11:4:2}circle The [D A7]{lead: 0:4:4 2:3:2 6:4:4 8:4:2 11:4:0}gems drop a[D]{lead: 0:4:0 8:3:2 11:4:4}way! When
+[D]{lead: 0:2:3 6:2:2 8:2:0 11:3:2}true hearts lie [D]{lead: 0:3:2 4:4:4 8:3:2 11:4:4}withered And [Bm F#7]{lead: 0:2:3 6:2:2 8:2:0 10:3:3}fond ones are [Bm]{lead: 0:2:0 2:2:0 3:2:2 4:2:3 8:4:0 11:4:2}flown, Oh!
+[D]{lead: 0:4:4 4:2:3 7:2:2 8:2:0 11:3:2}who would in[D]{lead: 0:3:2 4:4:4 8:4:0 11:4:2}habit This [D A7]{lead: 0:4:4 4:3:2 7:4:4 8:4:2 11:4:0}bleak world a[D]{lead: 0:4:4 8:4:0 11:4:2}lone? Oh!
+[D]{lead: 0:4:4 4:2:3 7:2:2 8:2:0 11:3:2}who would in[D]{lead: 0:3:2 4:4:4 8:4:0 11:4:2}habit This [D A7]{lead: 0:4:4 2:3:2 6:4:4 8:4:2 11:4:0}bleak world a[D]{lead: 0:4:0}lone?
+
+{section: Kết | pattern: Valse rải | bass: tắt}
+[D]
+
+{form: Dạo, A, A′, Kết}

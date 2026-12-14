@@ -1,0 +1,39 @@
+{twang: 1}
+{title: Con thuyền không bến}
+{artist: Đặng Thế Phong}
+{source: Giai điệu và lời chép từ sheet cungtapnhac.com (Rê thứ, 4/4, 2 trang), dịch xuống quãng 4 sang La thứ, đọc như sheet guitar (thế đầu cần, dây 2–6); lấy một lượt lời trọn bài (ô lấy đà "Đêm nay thu sang cùng heo" + hết khung nhắc, theo nhánh 2 để kết), bỏ lượt nhắc lại; hợp âm theo hopamchuan.com (Rê thứ, Tango) dịch sang La thứ: Dm Bb F A7 → Am F C E7; hai ô "nào ai biết nông" và "thuyền mơ bến nơi" đổi C → E7 cho khớp nốt Sol thăng của giai điệu; đệm bằng điệu bolero thay Tango}
+{key: Am}
+{tempo: 66}
+
+{section: Dạo | pattern: Bolero rải | bass: tắt}
+[E7]{lead: 0:4:2 4:4:2 6:3:1 8:2:1 14:2:0} [Am]{lead: 0:3:2}
+
+{section: A | name: Thu sang | pattern: Bolero rải | bass: mọi chỗ}
+[Am]{lead: 2:4:2 4:4:2 6:4:2 8:4:2 10:5:0 14:4:0}Đêm nay thu sang cùng heo [Am]{lead: 0:4:2}may,
+[F]{lead: 2:3:2 4:3:2 6:3:2 8:3:2 10:4:2 14:3:0}đêm nay sương lam mờ chân [F]{lead: 0:3:2}mây.
+[Am]{lead: 2:3:2 4:2:0 6:3:2 8:2:1 10:2:0 14:3:2}Thuyền ai lờ lững trôi xuôi [C]{lead: 0:4:2}dòng,
+[E7]{lead: 2:4:2 4:4:3 6:4:2 8:4:0 10:5:0 14:5:3}như nhớ thương ai chùng tơ [Am]{lead: 0:5:0}lòng.
+[Am]{lead: 2:4:2 4:4:2 6:4:2 8:4:2 10:5:0 14:4:0}Trong cây hơi thu cùng heo [Am]{lead: 0:4:2}may,
+[F]{lead: 2:3:2 4:3:2 6:3:2 8:3:2 10:4:2 14:3:0}vi vu qua muôn cành mơ [F]{lead: 0:3:2}say.
+[Am]{lead: 2:3:2 4:2:0 6:3:2 8:2:1 10:2:0 14:3:2}Miền xa lời gió vang thông [C]{lead: 0:4:2}ngàn,
+[E7]{lead: 2:4:2 4:4:3 6:4:2 8:4:0 10:6:3 14:5:2}ai oán thương ai tàn mơ [Am]{lead: 0:5:0}vàng.
+
+{section: B | name: Lướt theo chiều gió | pattern: Bolero quạt | bass: mọi chỗ}
+[Am]{lead: 0:3:2 10:3:0 14:4:2}Lướt theo chiều [F]{lead: 0:3:2 10:4:0 14:4:2}gió, một con [Am]{lead: 0:5:0 8:4:0 14:4:1}thuyền theo trăng [C]{lead: 0:4:2}trong.
+[C]{lead: 0:4:2 6:4:2 8:4:2 10:4:0p 12:4:2}Trôi trên sông Thương [C]{lead: 4:3:0 8:5:0 10:5:3h 14:5:2}nước chảy đôi [Am]{lead: 0:5:0}dòng. [Am]
+[Am]{lead: 0:3:2 10:3:0 14:4:2}Biết đâu bờ [F]{lead: 0:3:2 10:4:0 14:4:2}bến, thuyền ơi [Am]{lead: 0:5:0 8:4:0 14:4:1}thuyền trôi nơi [C]{lead: 0:4:2}đâu?
+[C]{lead: 0:4:2 6:4:2 8:4:2 10:4:0p 12:4:2}Trên con sông Thương [E7]{insert: bolero_bass_e7_am}{lead: 4:4:2 6:3:1 8:2:1 14:2:0}nào ai biết nông [Am]{lead: 0:3:2}sâu? [Am]
+
+{section: C | name: Nhớ khi chiều sương | pattern: Bolero rải | bass: mọi chỗ}
+[Am]{lead: 2:2:1 4:2:0 6:3:1 8:3:2 14:4:0}Nhớ khi chiều sương cùng [E7]{lead: 0:4:2 6:3:0 8:5:0 10:5:3h 14:5:2}ai trắc ẩn tấm [Am]{lead: 0:5:0}lòng.
+[Am]{lead: 2:2:1 4:2:0 6:3:1 8:3:2 14:4:2}Biết bao buồn thương thuyền [Am]{lead: 2:3:2 6:3:2 10:3:0 14:4:3}mơ buông trôi xuôi [E7]{lead: 0:4:2}dòng.
+[E7]{lead: 2:4:3 4:4:2 6:5:3 8:4:2 10:4:0 14:5:3}Bến mơ dù thiết tha thuyền [Am]{lead: 0:4:0 2:6:0 6:6:3 8:5:0}ơi đừng chờ mong. [Am]
+
+{section: B′ | name: Ánh trăng mờ chiếu | pattern: Bolero quạt | bass: mọi chỗ}
+[Am]{lead: 0:3:2 10:3:0 14:4:2}Ánh trăng mờ [F]{lead: 0:3:2 10:4:0 14:4:2}chiếu, một con [Am]{lead: 0:5:0 8:4:0 14:4:1}thuyền trong đêm [C]{lead: 0:4:2}thâu.
+[C]{lead: 0:4:2 6:4:2 8:4:2 10:4:0p 12:4:2}Trên sóng bao la, [E7]{insert: bolero_bass_e7_am}{lead: 4:4:2 6:3:1 8:2:1 14:2:0}thuyền mơ bến nơi [Am]{lead: 0:3:2}đâu?
+
+{section: Kết | pattern: Bolero quạt | bass: tắt}
+[Am]{lead: 0:5:0 0:3:2}
+
+{form: Dạo, A, B, C, B′, Kết}

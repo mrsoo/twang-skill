@@ -1,0 +1,30 @@
+{twang: 1}
+{title: Twinkle, Twinkle, Little Star}
+{artist: Jane Taylor – giai điệu Pháp}
+{source: Giai điệu chép từ sheet + TAB traditionalsongs.org/twinkle-twinkle-little-star.html (Sol trưởng 4/4, 12 ô, tab đã viết theo cao độ guitar nên giữ nguyên dây/phím, chỉ dùng 3 dây cao); hợp âm theo bản "short version in the key of G" cùng trang (G | C G | C G | D G | G C | G D | G C | G D | ...); lời Jane Taylor (1806, hết bảo hộ): lượt 1 là khổ 1, lượt 2 là khổ 2 rồi hát lại hai câu đầu khổ 1}
+{key: G}
+{tempo: 100}
+
+{section: Dạo | pattern: Folk rải | bass: tắt}
+[C G]{lead: 0:2:1 4:2:1 8:2:0 12:2:0} [D G]{lead: 0:3:2 4:3:2 8:3:0}
+
+{section: A | name: Lượt 1 | pattern: Folk rải | bass: mọi chỗ}
+[G]{lead: 0:3:0 4:3:0 8:2:3 12:2:3}Twinkle, twinkle, [C G]{lead: 0:1:0 4:1:0 8:2:3}little star,
+[C G]{lead: 0:2:1 4:2:1 8:2:0 12:2:0}How I wonder [D G]{lead: 0:3:2 4:3:2 8:3:0}what you are!
+[G C]{lead: 0:2:3 4:2:3 8:2:1 12:2:1}Up above the [G D]{lead: 0:2:0 4:2:0 8:3:2}world so high,
+[G C]{lead: 0:2:3 4:2:3 8:2:1 12:2:1}Like a diamond [G D]{lead: 0:2:0 4:2:0 8:3:2}in the sky.
+[G]{lead: 0:3:0 4:3:0 8:2:3 12:2:3}Twinkle, twinkle, [C G]{lead: 0:1:0 4:1:0 8:2:3}little star,
+[C G]{lead: 0:2:1 4:2:1 8:2:0 12:2:0}How I wonder [D G]{lead: 0:3:2 4:3:2 8:3:0}what you are!
+
+{section: A′ | name: Lượt 2 | pattern: Country bùm-chát | bass: mọi chỗ}
+[G]{lead: 0:3:0 4:3:0 8:2:3 12:2:3}When the blazing [C G]{lead: 0:1:0 4:1:0 8:2:3}sun is gone,
+[C G]{lead: 0:2:1 4:2:1 8:2:0 12:2:0}When he nothing [D G]{lead: 0:3:2 4:3:2 8:3:0}shines upon,
+[G C]{lead: 0:2:3 4:2:3 8:2:1 12:2:1}Then you show your [G D]{lead: 0:2:0 4:2:0 8:3:2}little light,
+[G C]{lead: 0:2:3 4:2:3 8:2:1 12:2:1}Twinkle, twinkle, [G D]{lead: 0:2:0 4:2:0 8:3:2}all the night.
+[G]{lead: 0:3:0 4:3:0 8:2:3 12:2:3}Twinkle, twinkle, [C G]{lead: 0:1:0 4:1:0 8:2:3}little star,
+[C G]{lead: 0:2:1 4:2:1 8:2:0 12:2:0}How I wonder [D G]{lead: 0:3:2 4:3:2 8:3:0}what you are!
+
+{section: Kết | pattern: Country bùm-chát | bass: tắt}
+[G]{lead: 0:3:0 0:2:3 0:4:0}
+
+{form: Dạo, A, A′, Kết}

@@ -1,0 +1,34 @@
+{twang: 1}
+{title: Au clair de la lune (Dưới ánh trăng)}
+{artist: Dân ca Pháp}
+{source: Giai điệu và lời Pháp (lời 1, 2) theo bản ký âm và bài viết trên fr.wikipedia.org/wiki/Au_clair_de_la_lune (Đô trưởng 2/2, ghi thành 4/4 cùng số ô); dân ca thế kỷ 18, khuyết danh (thuyết cho là của Lully †1687 chưa được chứng minh), hết bảo hộ; hợp âm tự đặt (C, G, Am, D7)}
+{key: C}
+{tempo: 104}
+
+{section: Dạo | pattern: folk_picking | bass: tắt}
+[C]{lead: 0:2:1 4:2:1 8:2:1 12:2:3} [C G]{lead: 0:1:0 8:2:3} [C G]{lead: 0:2:1 4:1:0 8:2:3 12:2:3} [C]{lead: 0:2:1}
+
+{section: A | name: Lời 1 | pattern: folk_picking | bass: tắt}
+[C]{lead: 0:2:1 4:2:1 8:2:1 12:2:3}Au clair de la [C G]{lead: 0:1:0 8:2:3}lune,
+[C G]{lead: 0:2:1 4:1:0 8:2:3 12:2:3}Mon ami Pier[C]{lead: 0:2:1}rot,
+[C]{lead: 0:2:1 4:2:1 8:2:1 12:2:3}Prête-moi ta [C G]{lead: 0:1:0 8:2:3}plume
+[C G]{lead: 0:2:1 4:1:0 8:2:3 12:2:3}Pour écrire un [C]{lead: 0:2:1}mot.
+[G]{lead: 0:2:3 4:2:3 8:2:3 12:2:3}Ma chandelle est [Am]{lead: 0:3:2 8:3:2}morte,
+[D7 G]{lead: 0:2:3 4:2:1 8:2:0 12:3:2}Je n'ai plus de [G]{lead: 0:3:0}feu ;
+[C]{lead: 0:2:1 4:2:1 8:2:1 12:2:3}Ouvre-moi ta [C G]{lead: 0:1:0 8:2:3}porte,
+[C G]{lead: 0:2:1 4:1:0 8:2:3 12:2:3}Pour l'amour de [C]{lead: 0:2:1}Dieu.
+
+{section: A′ | name: Lời 2 | pattern: folk_picking | bass: tắt}
+[C]{lead: 0:2:1 4:2:1 8:2:1 12:2:3}Au clair de la [C G]{lead: 0:1:0 8:2:3}lune,
+[C G]{lead: 0:2:1 4:1:0 8:2:3 12:2:3}Pierrot répon[C]{lead: 0:2:1}dit :
+[C]{lead: 0:2:1 4:2:1 8:2:1 12:2:3}« Je n'ai pas de [C G]{lead: 0:1:0 8:2:3}plume,
+[C G]{lead: 0:2:1 4:1:0 8:2:3 12:2:3}Je suis dans mon [C]{lead: 0:2:1}lit.
+[G]{lead: 0:2:3 4:2:3 8:2:3 12:2:3}Va chez la voi[Am]{lead: 0:3:2 8:3:2}sine,
+[D7 G]{lead: 0:2:3 4:2:1 8:2:0 12:3:2}Je crois qu'elle y [G]{lead: 0:3:0}est,
+[C]{lead: 0:2:1 4:2:1 8:2:1 12:2:3}Car dans sa cui[C G]{lead: 0:1:0 8:2:3}sine
+[C G]{lead: 0:2:1 4:1:0 8:2:3 12:2:3}On bat le bri[C]{lead: 0:2:1}quet. »
+
+{section: Kết | pattern: folk_picking | bass: tắt}
+[C]{lead: 0:5:3 0:3:0 0:2:1}
+
+{form: Dạo, A, A′, Kết}

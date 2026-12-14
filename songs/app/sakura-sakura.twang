@@ -1,0 +1,20 @@
+{twang: 1}
+{title: Sakura Sakura (さくら さくら – Hoa anh đào)}
+{artist: Dân ca Nhật Bản}
+{source: Giai điệu chép từ bản nhạc "さくら / Sakura" (cổ ca, Traditional) trên ja.wikisource.org/wiki/さくらさくら (4/4, 14 ô, giọng La – thang âm miyako-bushi), đọc như sheet guitar: thế phím 0–3; lời gốc dân gian in trong 箏曲集 (Sōkyokushū) của 文部省音楽取調掛, 1888 – hết bảo hộ (không dùng lời sửa 1941 "noyama mo sato mo"); phiên âm romaji tự chuyển; hợp âm tự đặt (Am, Dm, E – cadence Dm→E kiểu Phrygian)}
+{key: Am}
+{tempo: 66}
+
+{section: Dạo | pattern: rai_ballad | bass: tắt}
+[Am E]{lead: 0:3:2 4:3:2 8:2:0} [Am E]{lead: 0:3:2 4:3:2 8:2:0} [Am Dm]{lead: 0:4:2 4:4:3 8:2:0 10:3:2 12:4:3} [E]{lead: 0:4:2}
+
+{section: A | name: Sakura | pattern: rai_ballad | bass: tắt}
+[Am E]{lead: 0:3:2 4:3:2 8:2:0}Sakura [Am E]{lead: 0:3:2 4:3:2 8:2:0}sakura, [Am]{lead: 0:3:2 4:2:0 8:2:1 12:2:0}yayoi no [Am Dm]{lead: 0:3:2 4:2:0 6:3:2 8:4:3}sora wa
+[Am]{lead: 0:4:2 4:5:3 8:4:2 12:4:3}miwatasu [Am E]{lead: 0:4:2 4:4:2 6:5:3 8:5:2}kagiri, [Am]{lead: 0:3:2 4:2:0 8:2:1 12:2:0}kasumi ka [Am Dm]{lead: 0:3:2 4:2:0 6:3:2 8:4:3}kumo ka
+[Am]{lead: 0:4:2 4:5:3 8:4:2 12:4:3}nioi zo [Am E]{lead: 0:4:2 4:4:2 6:5:3 8:5:2}izuru, [Am E]{lead: 0:3:2 4:3:2 8:2:0}iza ya [Am E]{lead: 0:3:2 4:3:2 8:2:0}iza ya
+[Am Dm]{lead: 0:4:2 4:4:3 8:2:0 10:3:2 12:4:3}mi ni yuka[E]{lead: 0:4:2}n.
+
+{section: Kết | pattern: rai_ballad | bass: tắt}
+[Am Dm]{lead: 0:4:2 4:4:3 8:2:0 10:3:2 12:4:3} [E]{lead: 0:1:0 0:2:0 0:3:1 0:4:2 0:5:2 0:6:0}
+
+{form: Dạo, A x2, Kết}

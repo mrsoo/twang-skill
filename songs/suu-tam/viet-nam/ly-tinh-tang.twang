@@ -1,0 +1,32 @@
+{twang: 1}
+{title: Lý tình tang}
+{artist: Dân ca, Nguyễn Viêm sưu tầm}
+{source: Giai điệu và lời chép từ sheet vnguitar.net/threads/ly-tinh-tang-nguyen-viem.7780/ (ảnh vnguitar.net/attachments/ly-tinh-tang-png.8822/; Nguyễn Viêm sưu tầm – ghi âm, Mộng Ứng hát; 2/4, lấy đà + 20 ô, "Vừa phải – Duyên dáng"). Giữ tông gốc Đô (ngũ cung Đô, kết Đô). Bỏ các nốt láy nhỏ; "Chậm lại" hai ô cuối không ghi được, giữ nhịp đều. Hợp âm tự đặt (sheet chỉ có giai điệu). Sheet không ghi tempo, chọn 72. Bài ngắn nên hát 2 lượt cùng lời, lượt 2 đổi sang quạt}
+{key: C}
+{tempo: 72}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[F G]{lead: 0:5:3 3:4:0 4:4:3 6:3:0 7:4:0} [C]{lead: 0:5:3}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[C]{lead: 6:2:1}Chim [F]{lead: 0:2:1 2:4:3 3:3:0 4:4:3 5:3:0 6:3:0 7:2:3}bay ríu rít (đà) ngang [C]{lead: 2:2:1 6:3:0}trời (đà).
+[C]{lead: 0:3:0 4:2:1 5:2:3 6:1:1}Chị hơ hơ [F]{lead: 2:2:1 6:5:3}em,
+chị [F]{lead: 0:3:2 2:3:0 4:4:3 6:3:0}em ta [F C]{lead: 0:3:2 3:3:0 4:3:0 6:2:1}cất, ô [Am]{lead: 0:3:2 2:3:2 3:2:1 4:3:2 5:3:0 6:5:3}tang ô tang tình [Dm G]{lead: 0:4:0 2:4:3 3:3:0 4:3:0 6:4:0}tang.
+[F]{lead: 0:5:3 3:4:0 4:4:3 6:3:0}Lời cất ơ [G7]{lead: 0:4:0 2:5:2 6:4:3}ơ lời,
+ô [Dm G]{lead: 0:4:0 2:4:0 3:4:3 4:4:0p 5:5:3 6:6:3}tang ô tang tình [C]{lead: 0:5:3 6:3:0}tang.
+Cất [F]{lead: 0:4:3 3:4:0 4:4:3 7:3:0}lời hò [Am]{lead: 0:3:2 1:3:0 2:5:3 6:5:3 7:4:0}vang tình là [F]{lead: 0:3:2 3:3:0 4:4:3 6:3:0}vang hò [C]{lead: 2:3:2 4:3:0 6:3:0 7:2:1}vang,
+ô [Am]{lead: 0:3:2 2:3:2 3:2:1 4:3:2 5:3:0 6:5:3}tang ô tang tình [C G]{lead: 0:5:3 2:4:0 4:3:0 6:4:0}tang ô [F G]{lead: 0:5:3 3:4:0 4:4:3 6:3:0 7:4:0}tình ơ tang [C]{lead: 0:5:3}tình.
+
+{section: A′ | name: Lượt 2 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[C]{lead: 6:2:1}Chim [F]{lead: 0:2:1 2:4:3 3:3:0 4:4:3 5:3:0 6:3:0 7:2:3}bay ríu rít (đà) ngang [C]{lead: 2:2:1 6:3:0}trời (đà).
+[C]{lead: 0:3:0 4:2:1 5:2:3 6:1:1}Chị hơ hơ [F]{lead: 2:2:1 6:5:3}em,
+chị [F]{lead: 0:3:2 2:3:0 4:4:3 6:3:0}em ta [F C]{lead: 0:3:2 3:3:0 4:3:0 6:2:1}cất, ô [Am]{lead: 0:3:2 2:3:2 3:2:1 4:3:2 5:3:0 6:5:3}tang ô tang tình [Dm G]{lead: 0:4:0 2:4:3 3:3:0 4:3:0 6:4:0}tang.
+[F]{lead: 0:5:3 3:4:0 4:4:3 6:3:0}Lời cất ơ [G7]{lead: 0:4:0 2:5:2 6:4:3}ơ lời,
+ô [Dm G]{lead: 0:4:0 2:4:0 3:4:3 4:4:0p 5:5:3 6:6:3}tang ô tang tình [C]{lead: 0:5:3 6:3:0}tang.
+Cất [F]{lead: 0:4:3 3:4:0 4:4:3 7:3:0}lời hò [Am]{lead: 0:3:2 1:3:0 2:5:3 6:5:3 7:4:0}vang tình là [F]{lead: 0:3:2 3:3:0 4:4:3 6:3:0}vang hò [C]{lead: 2:3:2 4:3:0 6:3:0 7:2:1}vang,
+ô [Am]{lead: 0:3:2 2:3:2 3:2:1 4:3:2 5:3:0 6:5:3}tang ô tang tình [C G]{lead: 0:5:3 2:4:0 4:3:0 6:4:0}tang ô [F G]{lead: 0:5:3 3:4:0 4:4:3 6:3:0 7:4:0}tình ơ tang [C]{lead: 0:5:3}tình.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[C]{lead: 0:5:3 0:3:0 0:2:1}
+
+{form: Dạo, A, A′, Kết}

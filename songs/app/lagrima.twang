@@ -1,0 +1,21 @@
+{twang: 1}
+{title: Lágrima}
+{artist: Francisco Tárrega}
+{source: Tárrega, Lágrima (preludio, hết bảo hộ). Chép hai tay theo tab classtab.org/tarrega_lagrima.txt (bản 1 Vincenzo della Vecchia, sửa 2023; đối chiếu bản 2–5), trường độ và bass đối chiếu bản LilyPond mutopiaproject.org/ftp/TarregaF/lagrima-duo (J. J. Olson chia từ bản Alier, Madrid); ô 6 theo thế V của bản 3 (Carlos Cordero), ô 15 bass G theo bản Alier; bỏ vuốt trang trí ô 1–2; hợp âm tự đặt theo bass}
+{key: E}
+{tempo: 60}
+{one guitar: yes}
+
+{section: A | name: Mi trưởng | pattern: Valse rải | bass: tắt}
+[E]{lead: 0:1:4 0:4:2 2:2:0 4:1:5 4:4:4 6:2:0 8:1:7 8:4:6 10:2:0} [B7]{lead: 0:1:2 0:4:1 2:2:0 4:3:2 6:2:0 8:5:2 10:2:0}
+[E]{lead: 0:1:4 0:4:2 2:2:0 4:1:5 4:4:4 6:2:0 8:1:7 8:4:6 10:2:0} [B7]{lead: 0:1:2 0:4:1 2:2:0 4:3:2 6:2:0 8:5:2 10:2:0}
+[C#m]{lead: 0:1:12 0:4:11 2:3:9 4:1:11 4:4:9 6:3:9 8:1:9 8:4:7 10:2:7} [B7]{lead: 0:1:7 0:4:9 2:2:9 4:3:6 6:2:5 8:2:7 10:1:5}
+[E B7]{lead: 0:2:9 0:4:9 2:1:0 4:2:2 4:3:3 6:1:2 8:5:2 10:2:4 10:3:2} [E]{lead: 0:1:0 0:3:1 0:4:2 4:6:0}
+
+{section: B | name: Mi thứ | pattern: Valse rải | bass: tắt}
+[Em B7]{lead: 0:1:3 0:2:0 0:6:0 2:1:8s 4:1:7p 6:1:0 8:1:2 8:2:4 8:3:2 8:5:2 10:1:3s} [Em]{lead: 0:1:0 0:6:0 2:3:5 2:4:7 4:3:4 4:4:5 6:3:2 6:4:4 8:3:0 8:4:2 10:3:2 10:4:4}
+[Em Am]{lead: 0:2:0 0:3:0 0:6:0 2:1:12 4:4:7 6:1:8 8:5:9 10:2:10} [B7]{lead: 0:2:7 0:3:8 0:6:7 2:4:9 4:4:10h 6:4:9p 8:2:0 10:1:2}
+[Em]{lead: 0:1:3 0:4:2 2:2:0 4:1:5 4:4:4 6:2:0 8:1:7 8:4:5 10:2:0} [Am]{lead: 0:1:10 0:5:0 2:1:8p 4:1:7 6:2:10 8:2:8 10:2:7}
+[Em B7]{lead: 0:1:0 0:6:3 2:2:0 2:3:0 4:1:2 4:5:0 6:2:1 6:3:2 8:2:0 8:5:2 10:3:2 10:4:1} [Em]{lead: 0:1:0 0:3:0 0:4:2 4:6:0}
+
+{form: A x2, B x2, A}

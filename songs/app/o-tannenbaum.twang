@@ -1,0 +1,34 @@
+{twang: 1}
+{title: O Tannenbaum (Ôi cây thông)}
+{artist: Dân ca Đức · lời August Zarnack, Ernst Anschütz}
+{source: Giai điệu và hợp âm theo bản ký âm trên de.wikipedia.org/wiki/O_Tannenbaum (Sol trưởng 3/4, giai điệu dân gian "Lauriger Horatius"); lời Đức theo bản in đầu năm 1824 trích cùng trang ("Wie treu sind deine Blätter"): khổ 1 của August Zarnack (†1827, 1819), khổ 2 của Ernst Anschütz (†1861, 1824); hết bảo hộ; không dùng lời Anh "O Christmas Tree"; mỗi khổ hát điệp – đoạn giữa – điệp như bản ký âm (D.C. al fine)}
+{key: G}
+{tempo: 84}
+
+{section: Dạo | pattern: boston | bass: tắt}
+[Am D7]{lead: 0:3:2 2:2:0 4:2:1 8:4:4} [D7 G]{lead: 0:3:2 4:3:0 10:4:0}
+
+{section: A | name: Khổ 1 | pattern: boston | bass: tắt}
+O [G]{lead: 0:3:0 3:3:0 4:3:0 8:3:2}Tannenbaum, o [G]{lead: 0:2:0 3:2:0 4:2:0 10:2:0}Tannenbaum, wie [Am D7]{lead: 0:3:2 2:2:0 4:2:1 8:4:4}treu sind deine [D7 G]{lead: 0:3:2 4:3:0 10:2:3}Blätter!
+
+{section: B | name: Khổ 1 (giữa) | pattern: boston | bass: tắt}
+Du [G7 C]{lead: 0:2:3 2:2:0 4:1:0 10:2:3}grünst nicht nur zur [D7]{lead: 0:2:3 2:2:1 4:2:1 10:2:1}Sommerzeit,
+nein, [D7]{lead: 0:2:1 2:3:2 4:2:3 10:2:1}auch im Winter, [G]{lead: 0:2:1 2:2:0 4:2:0 10:4:0}wenn es schneit.
+
+{section: A′ | name: Khổ 1 (điệp) | pattern: boston | bass: tắt}
+O [G]{lead: 0:3:0 3:3:0 4:3:0 8:3:2}Tannenbaum, o [G]{lead: 0:2:0 3:2:0 4:2:0 10:2:0}Tannenbaum, wie [Am D7]{lead: 0:3:2 2:2:0 4:2:1 8:4:4}treu sind deine [D7 G]{lead: 0:3:2 4:3:0 10:4:0}Blätter.
+
+{section: C | name: Khổ 2 | pattern: boston | bass: tắt}
+O [G]{lead: 0:3:0 3:3:0 4:3:0 8:3:2}Tannenbaum, o [G]{lead: 0:2:0 3:2:0 4:2:0 10:2:0}Tannenbaum, du [Am D7]{lead: 0:3:2 2:2:0 4:2:1 8:4:4}kannst mir sehr ge[D7 G]{lead: 0:3:2 4:3:0 10:2:3}fallen!
+
+{section: D | name: Khổ 2 (giữa) | pattern: boston | bass: tắt}
+Wie [G7 C]{lead: 0:2:3 2:2:0 4:1:0 10:2:3}oft hat nicht zur [D7]{lead: 0:2:3 2:2:1 4:2:1 10:2:1}Weihnachtszeit
+ein [D7]{lead: 0:2:1 2:3:2 4:2:3 10:2:1}Baum von dir mich [G]{lead: 0:2:1 2:2:0 4:2:0 10:4:0}hoch erfreut!
+
+{section: C′ | name: Khổ 2 (điệp) | pattern: boston | bass: tắt}
+O [G]{lead: 0:3:0 3:3:0 4:3:0 8:3:2}Tannenbaum, o [G]{lead: 0:2:0 3:2:0 4:2:0 10:2:0}Tannenbaum, du [Am D7]{lead: 0:3:2 2:2:0 4:2:1 8:4:4}kannst mir sehr ge[D7 G]{lead: 0:3:2 4:3:0}fallen.
+
+{section: Kết | pattern: boston | bass: tắt}
+[G]{lead: 0:4:0 0:3:0 0:2:0}
+
+{form: Dạo, A, B, A′, C, D, C′, Kết}

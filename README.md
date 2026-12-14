@@ -20,6 +20,7 @@ tab and lyrics that follow along.
 | `*/SKILL.md` | How to write a song: layout, solo notes, pitch to string/fret, composing rules, self-check |
 | `*/reference.md` | `.twang` syntax, the full strum list and built-in phrases, generated from the app itself |
 | `*/examples/` | `mua-pho-cu.twang` (original song), `fur-elise.twang` (public domain) |
+| `songs/` | 130 public-domain and folk songs ready to open in Twang: `app/` (the app's sample songs), `suu-tam/` (more Vietnamese and world songs). Each file names its source in `{source}` |
 
 Install one skill: `twang-compose-en` for English, `twang-compose` for Vietnamese.
 
@@ -63,6 +64,7 @@ Soạn xong, mở bài trong Twang để nghe app đệm cả bài, có cần đ
 | `*/SKILL.md` | Cách soạn: bố cục bài, nốt solo, đổi cao độ sang dây/phím, luật sáng tác, tự soát |
 | `*/reference.md` | Cú pháp `.twang`, đủ danh sách điệu và câu chèn có sẵn, sinh từ chính app |
 | `*/examples/` | `mua-pho-cu.twang` (tự sáng tác), `fur-elise.twang` (hết bản quyền) |
+| `songs/` | 130 bài dân ca và bài hết bản quyền, mở được ngay trong Twang: `app/` (các bài mẫu có trong app), `suu-tam/` (thêm bài Việt Nam và thế giới). Mỗi file ghi nguồn ở `{source}` |
 
 Cài một skill: `twang-compose` cho tiếng Việt, `twang-compose-en` cho tiếng Anh.
 

@@ -1,0 +1,34 @@
+{twang: 1}
+{title: Die Lorelei (Ich weiß nicht, was soll es bedeuten)}
+{artist: Friedrich Silcher (nhạc) · Heinrich Heine (lời)}
+{source: Giai điệu theo bản LilyPond "The Loreley" của Mutopia Project (mutopiaproject.org/ftp/SilcherF/loreley/loreley.ly, Rê trưởng 6/8, người soạn bản điện tử để public domain), chỉ lấy giai điệu; lời Đức gốc của Heine (Die Lore-Ley, viết 1824, in trong Buch der Lieder 1827) theo de.wikipedia.org/wiki/Die_Lore-Ley, chính tả hiện đại (Märchen, getan); nhạc F. Silcher (†1860) soạn 1837, lời H. Heine (†1856), hết bảo hộ; lượt 1 = khổ 1–2, lượt 2 = khổ 5–6 (bỏ khổ 3–4); hợp âm tự đặt theo bè trầm của bản đó (D, G, A7, Em, A, E7)}
+{key: D}
+{tempo: 50}
+
+{section: Dạo | pattern: ballad_68 | bass: tắt}
+[D G]{lead: 0:3:2 3:2:0 4:3:2 6:2:3 8:2:2 10:2:0} [D Em]{lead: 0:3:2 4:1:2 6:1:0 10:1:0} [D A7]{lead: 0:2:3 4:2:3 6:2:2 8:2:0 10:2:2} [D]{lead: 0:2:3 10:3:2}
+
+{section: A | name: Lượt 1 (khổ 1–2) | pattern: ballad_68 | bass: tắt}
+Ich [D G]{lead: 0:3:2 3:2:0 4:3:2 6:2:3 8:2:2 10:2:0}weiß nicht, was soll es be[D A7]{lead: 0:3:2 6:3:0 10:3:0}deuten,
+dass [D A7]{lead: 0:4:4 4:4:4 6:4:2 8:4:0 10:4:2}ich so traurig [D]{lead: 0:4:4 10:3:2}bin;
+Ein [D G]{lead: 0:3:2 3:2:0 4:3:2 6:2:3 8:2:2 10:2:0}Märchen aus alten Zei[D A7]{lead: 0:3:2 6:3:0 10:3:0}ten,
+das kommt [D A7]{lead: 0:4:4 4:4:4 6:3:2 8:3:0 10:4:2}mir nicht aus dem [D]{lead: 0:4:0 10:4:4}Sinn.
+Die [A]{lead: 0:4:2 3:5:4 4:4:2 6:3:2 8:4:2 10:3:2}Luft ist kühl und es dun[A E7]{lead: 0:2:2 6:2:0 10:2:0}kelt,
+und ru[A E7]{lead: 0:3:2 4:3:2 6:3:1 8:3:2 10:2:0}hig fließt der [A A7]{lead: 0:3:2 10:3:2}Rhein;
+Der [D G]{lead: 0:3:2 3:2:0 4:3:2 6:2:3 8:2:2 10:2:0}Gipfel des Berges fun[D Em]{lead: 0:3:2 4:1:2 6:1:0 10:1:0}kelt
+im A[D A7]{lead: 0:2:3 4:2:3 6:2:2 8:2:0 10:2:2}bendsonnen[D]{lead: 0:2:3 10:3:2}schein.
+
+{section: A′ | name: Lượt 2 (khổ 5–6) | pattern: ballad_68 | bass: tắt}
+Den [D G]{lead: 0:3:2 3:2:0 4:3:2 6:2:3 8:2:2 10:2:0}Schiffer im kleinen Schif[D A7]{lead: 0:3:2 6:3:0 10:3:0}fe
+ergreift [D A7]{lead: 0:4:4 4:4:4 6:4:2 8:4:0 10:4:2}es mit wildem [D]{lead: 0:4:4 10:3:2}Weh;
+Er [D G]{lead: 0:3:2 3:2:0 4:3:2 6:2:3 8:2:2 10:2:0}schaut nicht die Felsenrif[D A7]{lead: 0:3:2 6:3:0 10:3:0}fe,
+er schaut [D A7]{lead: 0:4:4 4:4:4 6:3:2 8:3:0 10:4:2}nur hinauf in die [D]{lead: 0:4:0 10:4:4}Höh'.
+Ich [A]{lead: 0:4:2 3:5:4 4:4:2 6:3:2 8:4:2 10:3:2}glaube, die Wellen ver[A E7]{lead: 0:2:2 6:2:0 10:2:0}schlingen
+am [A E7]{lead: 0:3:2 4:3:2 6:3:1 8:3:2 10:2:0}Ende Schiffer und [A A7]{lead: 0:3:2 10:3:2}Kahn;
+Und [D G]{lead: 0:3:2 3:2:0 4:3:2 6:2:3 8:2:2 10:2:0}das hat mit ihrem Sin[D Em]{lead: 0:3:2 4:1:2 6:1:0 10:1:0}gen
+die Lo[D A7]{lead: 0:2:3 4:2:3 6:2:2 8:2:0 10:2:2}re-Ley ge[D]{lead: 0:2:3}tan.
+
+{section: Kết | pattern: ballad_68 | bass: tắt}
+[D]{lead: 0:4:0 0:3:2 0:2:3}
+
+{form: Dạo, A, A′, Kết}

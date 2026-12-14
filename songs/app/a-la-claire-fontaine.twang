@@ -1,0 +1,30 @@
+{twang: 1}
+{title: À la claire fontaine (Bên dòng suối trong)}
+{artist: Dân ca Pháp}
+{source: Giai điệu theo bản ký âm trên fr.wikipedia.org/wiki/À_la_claire_fontaine (Fa trưởng 2/4, "Ballade"), dịch lên một cung sang Sol trưởng cho thế đầu cần; lời Pháp truyền thống (bản sáu chữ: lời 1, lời 2 và điệp khúc "Il y a longtemps que je t'aime") theo cùng trang; dân ca khuyết danh (thế kỷ 15–18), hết bảo hộ; hợp âm tự đặt (G, Em, D)}
+{key: G}
+{tempo: 72}
+
+{section: Dạo | pattern: nhip24_rai | bass: tắt}
+[G]{lead: 0:3:0 4:3:0 6:2:0} [G Em]{lead: 0:2:0 2:3:2 3:3:0 4:2:0 6:3:0} [Em]{lead: 0:2:0 4:2:0 6:3:2 7:3:0} [G]{lead: 0:2:0 2:3:2 4:3:0}
+
+{section: A | name: Lời 1 | pattern: nhip24_rai | bass: tắt}
+[G]{lead: 0:3:0 4:3:0 6:2:0}À la clai[G Em]{lead: 0:2:0 2:3:2 4:2:0 6:3:2}re fontaine
+[G]{lead: 0:3:0 4:3:0 6:2:0}M'en allant [G]{lead: 0:2:0 2:3:2 4:2:0}promener,
+[Em]{lead: 0:2:0 4:2:0 6:3:2}J'ai trouvé [G]{lead: 0:3:0 2:2:0 4:2:3 6:2:0}l'eau si belle
+[G]{lead: 0:2:3 4:2:3 6:2:0}Que je m'y [Em D]{lead: 0:3:0 2:2:0 4:3:2}suis baignée.
+[G]{lead: 0:3:0 4:3:0 6:2:0}Il y a long[G Em]{lead: 0:2:0 2:3:2 3:3:0 4:2:0 6:3:0}temps que je t'aime,
+[Em]{lead: 0:2:0 4:2:0 6:3:2 7:3:0}jamais je ne [G]{lead: 0:2:0 2:3:2 4:3:0}t'oublierai.
+
+{section: A′ | name: Lời 2 | pattern: nhip24_rai | bass: tắt}
+[G]{lead: 0:3:0 4:3:0 6:2:0}Sous les feuil[G Em]{lead: 0:2:0 2:3:2 4:2:0 6:3:2}les d'un chêne
+[G]{lead: 0:3:0 4:3:0 6:2:0}Je me suis [G]{lead: 0:2:0 2:3:2 4:2:0}fait sécher,
+[Em]{lead: 0:2:0 4:2:0 6:3:2}Sur la plus [G]{lead: 0:3:0 2:2:0 4:2:3 6:2:0}haute branche
+[G]{lead: 0:2:3 4:2:3 6:2:0}Un rossi[Em D]{lead: 0:3:0 2:2:0 4:3:2}gnol chantait.
+[G]{lead: 0:3:0 4:3:0 6:2:0}Il y a long[G Em]{lead: 0:2:0 2:3:2 3:3:0 4:2:0 6:3:0}temps que je t'aime,
+[Em]{lead: 0:2:0 4:2:0 6:3:2 7:3:0}jamais je ne [G]{lead: 0:2:0 2:3:2 4:3:0}t'oublierai.
+
+{section: Kết | pattern: nhip24_rai | bass: tắt}
+[G]{lead: 0:4:0 0:3:0 0:2:0}
+
+{form: Dạo, A, A′, Kết}

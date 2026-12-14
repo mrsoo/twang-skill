@@ -1,0 +1,38 @@
+{twang: 1}
+{title: Scarborough Fair}
+{artist: Dân ca Anh}
+{source: Giai điệu dân gian bản Mark Anderson (Teesdale, Ewan MacColl ghi năm 1947) theo bản ký âm "Version commonly used today" trên en.wikipedia.org/wiki/Scarborough_Fair_(ballad) (Rê Dorian, 3/4), dịch lên quãng 5 sang La Dorian cho thế đầu cần; hợp âm theo bản ký âm đó (Dm, Am, G, Am7 dịch thành Am, Em, D, Em7); lời Anh do Frank Kidson in năm 1891 (Traditional Tunes), dùng khổ 1, 2, 5, 8; không theo bản Simon & Garfunkel}
+{key: Am}
+{tempo: 100}
+
+{section: Dạo | pattern: Valse rải 3-2-3-1-3 | bass: tắt}
+[Am]{lead: 0:3:2 8:1:0} [Em7]{lead: 0:2:3 8:2:1} [Em7]{lead: 0:2:0 4:3:2 8:3:0} [Am]{lead: 0:3:2}
+
+{section: A | name: Lời 1 | pattern: Valse rải 3-2-3-1-3 | bass: tắt}
+[Am]{lead: 0:3:2 8:3:2}O, where are [Am]{lead: 0:1:0 2:1:0 8:1:0}you going? To [Em]{lead: 0:2:0 6:2:1 8:2:0}Scarborough [Am]{lead: 0:3:2}Fair?
+[Em]{lead: 4:1:0 8:1:3}Savoury, [Am]{lead: 0:1:5 8:1:3}sage, [Am D]{lead: 0:1:0 4:1:2 8:2:3}rosemary [Am]{lead: 0:1:0 8:1:5}and thyme,
+Re[Am]{lead: 0:1:5 8:1:5}member [Em]{lead: 0:1:3 8:1:0}me to a [Am]{lead: 0:1:0 4:2:3 8:2:1}lass that lives [Em]{lead: 0:2:0}there,
+[Am]{lead: 0:3:2 8:1:0}For she was [Em7]{lead: 0:2:3 8:2:1}once a [Em7]{lead: 0:2:0 4:3:2 8:3:0}true love of [Am]{lead: 0:3:2}mine.
+
+{section: B | name: Lời 2 | pattern: Travis 3/4 | bass: tắt}
+[Am]{lead: 0:3:2 8:3:2}And tell her to [Am]{lead: 0:1:0 2:1:0 8:1:0}make me a [Em]{lead: 0:2:0 6:2:1 8:2:0}cambric [Am]{lead: 0:3:2}shirt,
+[Em]{lead: 4:1:0 8:1:3}Savoury, [Am]{lead: 0:1:5 8:1:3}sage, [Am D]{lead: 0:1:0 4:1:2 8:2:3}rosemary [Am]{lead: 0:1:0 8:1:5}and thyme,
+With[Am]{lead: 0:1:5 8:1:5}out any [Em]{lead: 0:1:3 8:1:0}seam or [Am]{lead: 0:1:0 4:2:3 8:2:1}needle[Em]{lead: 0:2:0}work,
+[Am]{lead: 0:3:2 8:1:0}And then she shall [Em7]{lead: 0:2:3 8:2:1}be a [Em7]{lead: 0:2:0 4:3:2 8:3:0}true love of [Am]{lead: 0:3:2}mine.
+
+{section: C | name: Lời 3 (cô gái đáp) | pattern: Valse rải 3-2-3-1-3 | bass: tắt}
+[Am]{lead: 0:3:2 8:3:2}O, will you [Am]{lead: 0:1:0 2:1:0 8:1:0}find me an [Em]{lead: 0:2:0 6:2:1 8:2:0}acre of [Am]{lead: 0:3:2}land,
+[Em]{lead: 4:1:0 8:1:3}Savoury, [Am]{lead: 0:1:5 8:1:3}sage, [Am D]{lead: 0:1:0 4:1:2 8:2:3}rosemary [Am]{lead: 0:1:0 8:1:5}and thyme,
+Be[Am]{lead: 0:1:5 8:1:5}tween the sea [Em]{lead: 0:1:3 8:1:0}foam and the [Am]{lead: 0:1:0 4:2:3 8:2:1}sea [Em]{lead: 0:2:0}sand,
+[Am]{lead: 0:3:2 8:1:0}Or never [Em7]{lead: 0:2:3 8:2:1}you'll be a [Em7]{lead: 0:2:0 4:3:2 8:3:0}true love of [Am]{lead: 0:3:2}mine.
+
+{section: D | name: Lời 4 | pattern: Valse rải | bass: tắt}
+[Am]{lead: 0:3:2 8:3:2}And when you have [Am]{lead: 0:1:0 2:1:0 8:1:0}done and have [Em]{lead: 0:2:0 6:2:1 8:2:0}finished your [Am]{lead: 0:3:2}work,
+[Em]{lead: 4:1:0 8:1:3}Savoury, [Am]{lead: 0:1:5 8:1:3}sage, [Am D]{lead: 0:1:0 4:1:2 8:2:3}rosemary [Am]{lead: 0:1:0 8:1:5}and thyme,
+You [Am]{lead: 0:1:5 8:1:5}can come to [Em]{lead: 0:1:3 8:1:0}me for your [Am]{lead: 0:1:0 4:2:3 8:2:1}cambric [Em]{lead: 0:2:0}shirt,
+[Am]{lead: 0:3:2 8:1:0}And then you shall [Em7]{lead: 0:2:3 8:2:1}be a [Em7]{lead: 0:2:0 4:3:2 8:3:0}true love of [Am]{lead: 0:3:2}mine.
+
+{section: Kết | pattern: Valse rải 3-2-3-1-3 | bass: tắt}
+[Am]
+
+{form: Dạo, A, B, C, D, Kết}

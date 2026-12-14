@@ -1,0 +1,23 @@
+{twang: 1}
+{title: La primavera, RV 269 (Mùa xuân – Bốn mùa)}
+{artist: Antonio Vivaldi}
+{source: Vivaldi (†1741), Il cimento dell'armonia e dell'inventione Op. 8 số 1 "La primavera" RV 269, in ở Amsterdam năm 1725 (hết bảo hộ); chương 1 Allegro, chỉ chép đoạn nhạc chung mở đầu (nhịp lấy đà và ô 1–13). Tự chuyển cho guitar từ tổng phổ gốc: bè violin I (giai điệu) và bè cello (bass) trong bản LilyPond của Mutopia (chép theo bản in 1725, Performers' Facsimiles): mutopiaproject.org/ftp/VivaldiA/O8/spring; chỉ lấy nốt nhạc, không dùng bản chuyển soạn guitar nào. Cả hai bè hạ một quãng tám, bass thấp hơn Mi trầm nâng một quãng tám; bỏ violin II, viola và dấu láy (trill) ô 9, 13; nửa sau ô 13 (chỗ violin solo vào đoạn tiếng chim) thay bằng hợp âm Mi trưởng để kết; hợp âm tự đặt theo bè trầm}
+{key: E}
+{tempo: 96}
+{one guitar: yes}
+
+{section: Dạo | name: Nhịp lấy đà | pattern: Rải Ballad | bass: tắt}
+[-]{lead: 14:1:0 14:6:0}
+
+{section: A | name: Chủ đề | pattern: Rải Ballad | bass: tắt}
+[E]{lead: 0:1:4 0:6:0 2:1:4 4:1:4 4:6:0 6:2:7 7:1:0 8:1:7 8:6:0 12:6:0 14:1:7 15:1:5} [E]{lead: 0:1:4 0:6:0 2:1:4 4:1:4 4:6:0 6:2:7 7:1:0 8:1:7 8:6:0 12:6:0 14:1:7 15:1:5}
+[E B7]{lead: 0:1:4 0:6:0 2:1:5 2:6:0 3:1:7 4:1:5 4:5:0 6:1:4 6:6:6 8:1:2 8:5:2 10:2:4 12:2:0 14:1:0 14:6:0} [E]{lead: 0:1:4 0:6:0 2:1:4 4:1:4 4:6:0 6:2:7 7:1:0 8:1:7 8:6:0 12:6:0 14:1:7 15:1:5}
+[E]{lead: 0:1:4 0:6:0 2:1:4 4:1:4 4:6:0 6:2:7 7:1:0 8:1:7 8:6:0 12:6:0 14:1:7 15:1:5} [E B7]{lead: 0:1:4 0:6:0 2:1:5 2:6:0 3:1:7 4:1:5 4:5:0 6:1:4 6:6:6 8:1:2 8:5:2 14:1:0 14:6:0}
+
+{section: B | name: Đoạn tiếp | pattern: Rải Ballad | bass: tắt}
+[E]{lead: 0:1:7 0:6:0 2:1:5 3:1:4 4:1:5 4:6:0 6:1:7 8:1:9 8:6:0 10:1:7 12:6:0 14:1:0} [E]{lead: 0:1:7 0:6:0 2:1:5 3:1:4 4:1:5 4:6:0 6:1:7 8:1:9 8:6:0 10:1:7 12:6:0 14:1:0}
+[E B7]{lead: 0:1:9 0:6:0 2:1:7 4:6:0 6:1:5 6:6:7 8:1:4 8:6:0 10:2:7 10:6:0 11:1:0 12:2:7 12:6:7 14:6:7} [E]{lead: 0:1:0 0:6:0 6:1:0 6:6:0 8:1:7 8:6:0 10:1:5 11:1:4 12:1:5 12:6:0 14:1:7}
+[E]{lead: 0:1:9 0:6:0 2:1:7 4:6:0 6:1:0 8:1:7 8:6:0 10:1:5 11:1:4 12:1:5 12:6:0 14:1:7} [E A]{lead: 0:1:9 0:6:0 2:1:7 4:6:0 6:1:0 8:1:9 8:6:0 10:1:7 12:6:0 14:1:5}
+[B7 E]{lead: 0:1:4 0:6:0 2:1:2 2:6:0 3:1:0 4:1:2 4:5:2 6:5:2 8:1:0 8:2:0 8:3:1 8:4:2 8:6:0}
+
+{form: Dạo, A, B}

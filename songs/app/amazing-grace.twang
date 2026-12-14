@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Amazing Grace}
+{artist: John Newton}
+{source: Giai điệu chép từ sheet + TAB traditionalsongs.org/amazing-grace.html (Sol trưởng 3/4, nốt đà + 15 ô, tab đã viết theo cao độ guitar nên giữ nguyên dây/phím); bốn chùm liên ba móc đơn (ô 1, 5, 9, 13) ghi gần đúng thành móc đơn + hai móc kép vì app chia ô 3/4 thành 12 bước; hợp âm theo bản "chords in the key of G" cùng trang (G G7 C G | G G D D | G G7 C G | G D7 G); lời John Newton (1779, hết bảo hộ) theo cùng trang: lượt 1 khổ 1, lượt 2 khổ 2}
+{key: G}
+{tempo: 90}
+
+{section: Dạo | pattern: Valse rải | bass: tắt}
+[G]{lead: 0:3:0 8:2:0 10:3:2 11:3:0} [D7]{lead: 0:2:0 8:3:2} [G]{lead: 0:3:0 8:4:0 10:3:0}
+
+{section: A | name: Lượt 1 | pattern: Valse rải | bass: mọi chỗ}
+A[G]{lead: 0:3:0 8:2:0 10:3:2 11:3:0}mazing [G7]{lead: 0:2:0 8:3:2}grace, how [C]{lead: 0:3:0 8:4:2}sweet the [G]{lead: 0:4:0 8:4:0 10:4:2}sound,
+that [G]{lead: 0:3:0 8:2:0 10:3:2 11:3:0}saved a [G]{lead: 0:2:0 8:3:2 10:2:0}wretch like [D]{lead: 0:2:3}me. [D]{lead: 8:2:0 10:2:3}
+I [G]{lead: 0:2:3 8:2:0 10:2:3 11:2:0}once was [G7]{lead: 0:3:0 8:4:0}lost, but [C]{lead: 0:4:2 6:3:0 8:3:0 10:4:2}now I'm [G]{lead: 0:4:0 8:4:0 10:4:2}found,
+was [G]{lead: 0:3:0 8:2:0 10:3:2 11:3:0}blind, but [D7]{lead: 0:2:0 8:3:2}now I [G]{lead: 0:3:0 8:4:0 10:3:0}see.
+
+{section: A′ | name: Lượt 2 | pattern: Valse | bass: mọi chỗ}
+'Twas [G]{lead: 0:3:0 8:2:0 10:3:2 11:3:0}grace that [G7]{lead: 0:2:0 8:3:2}taught my [C]{lead: 0:3:0 8:4:2}heart to [G]{lead: 0:4:0 8:4:0 10:4:2}fear,
+and [G]{lead: 0:3:0 8:2:0 10:3:2 11:3:0}grace my [G]{lead: 0:2:0 8:3:2 10:2:0}fear re[D]{lead: 0:2:3}lieved. [D]{lead: 8:2:0 10:2:3}
+How [G]{lead: 0:2:3 8:2:0 10:2:3 11:2:0}precious [G7]{lead: 0:3:0 8:4:0}did that [C]{lead: 0:4:2 6:3:0 8:3:0 10:4:2}grace ap[G]{lead: 0:4:0 8:4:0 10:4:2}pear,
+the [G]{lead: 0:3:0 8:2:0 10:3:2 11:3:0}hour I [D7]{lead: 0:2:0 8:3:2}first be[G]{lead: 0:3:0}lieved.
+
+{section: Kết | pattern: Valse | bass: tắt}
+[G]{lead: 0:6:3 0:3:0 0:2:0}
+
+{form: Dạo, A, A′, Kết}

@@ -1,0 +1,25 @@
+{twang: 1}
+{title: God Rest You Merry, Gentlemen}
+{artist: Dân ca Anh (carol truyền thống)}
+{source: Lời và giai điệu dân gian Anh (bản chép tay thập niên 1650, bản in khoảng 1760; giai điệu thứ in đầy đủ ở Chappell 1855), hết bảo hộ. Giai điệu bè soprano chép từ bản LilyPond trong en.wikipedia.org/wiki/God_Rest_Ye_Merry,_Gentlemen (Mi thứ 4/4); lời khổ 1 theo W. B. Sandys "Christmas Carols Ancient and Modern" (1833) dẫn trong cùng bài, câu điệp "comfort and joy" theo bản nhạc đó. Thay cho We Wish You a Merry Christmas (bản phổ biến do Arthur Warrell phối và công bố năm 1935). Hợp âm tự đặt (phổ thông)}
+{key: Em}
+{tempo: 100}
+
+{section: Dạo | pattern: Quạt 4 phách | bass: tắt}
+[Em]{lead: 0:2:0 4:2:1 8:2:3 12:1:0} [Em B7]{lead: 0:2:0 4:3:2 8:3:0 12:4:4} [Em]{lead: 0:4:2 12:4:2}
+
+{section: A | name: Câu 1 | pattern: Quạt 4 phách | bass: mọi chỗ}
+God [Em B7]{lead: 0:4:2 4:2:0 8:2:0 12:3:2}rest you merry, [Em D]{lead: 0:3:0 4:4:4 8:4:2 12:4:0}gentlemen, Let [C]{lead: 0:4:2 4:4:4 8:3:0 12:3:2}nothing you dis- [B7]{lead: 0:2:0 12:4:2}may, For
+
+{section: A′ | name: Câu 2 | pattern: Quạt 4 phách | bass: mọi chỗ}
+[Em B7]{lead: 0:4:2 4:2:0 8:2:0 12:3:2}Jesus Christ, our [Em D]{lead: 0:3:0 4:4:4 8:4:2 12:4:0}Saviour, Was [C]{lead: 0:4:2 4:4:4 8:3:0 12:3:2}born upon this [B7]{lead: 0:2:0 12:2:0}day, To
+
+{section: B | name: Điệp khúc | pattern: Quạt 4 phách | bass: mọi chỗ}
+[Am]{lead: 0:2:1 4:3:2 8:2:0 12:2:1}save us all from [G Em]{lead: 0:2:3 4:1:0 8:2:0 12:3:2}Satan's power When [Em D]{lead: 0:3:0 4:4:2 8:4:4 12:3:0}we were gone a- [D C]{lead: 0:3:2 8:3:0 12:3:2}stray. O
+[G]{lead: 0:2:0 8:2:1 12:2:0}tidings of [Em B7]{lead: 0:2:0 4:3:2 8:3:0 12:4:4}comfort and [Em]{lead: 0:4:2 8:3:0 10:4:4 12:4:2}joy, comfort and [D C]{lead: 0:3:2 8:3:0 12:3:2}joy, O
+[G C]{lead: 0:2:0 4:2:1 8:2:3 12:1:0}tidings of [Em B7]{lead: 0:2:0 4:3:2 8:3:0 12:4:4}comfort and [Em]{lead: 0:4:2}joy.
+
+{section: Kết | pattern: Quạt 4 phách | bass: tắt}
+[Em]{lead: 0:4:2}
+
+{form: Dạo, A, A′, B, Kết}

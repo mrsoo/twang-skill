@@ -1,0 +1,34 @@
+{twang: 1}
+{title: Funiculì, Funiculà}
+{artist: Luigi Denza (nhạc, †1922) – Peppino Turco (lời, †1903)}
+{source: Canzone napoletana 1880, hết bảo hộ. Giai điệu + lời Napoli chép từ bản LilyPond trong bài it.wikipedia.org/wiki/Funiculì_funiculà (Mi giáng trưởng 6/8), dịch giọng xuống Rê trưởng, đàn ở thế phím 0–4. Lời 1 + điệp khúc nguyên bản Napoli. Hợp âm tự đặt (phổ thông) theo bè đệm của bản LilyPond (điệp khúc) và giai điệu (phiên khúc)}
+{key: D}
+{tempo: 72}
+
+{section: Dạo | pattern: march_68 | bass: tắt}
+[G]{lead: 0:1:0 4:2:3 6:2:0 10:2:3} [A7]{lead: 0:3:2 4:4:4 6:4:4 10:3:0} [A7]{lead: 0:3:2 4:3:0 6:4:4 10:4:2} [D]{lead: 0:4:0 10:3:2}
+
+{section: A | name: Phiên khúc | pattern: quat_68_hai | bass: cuối vòng}
+Aissera, [D]{lead: 0:2:3} [D]{lead: 4:2:3 6:2:2 10:2:2}oje Nanninè, [A7]{lead: 0:3:2 4:3:2 6:2:0 10:2:0}me ne sagliette, [D]{lead: 0:4:4 6:4:4}
+[D A7]{lead: 4:4:4 6:4:2 10:4:0}tu saje addò? [D]{lead: 0:4:0}
+[D A7]{lead: 4:4:4 6:4:2 10:4:0}(Tu saje addò?) [D]{lead: 0:4:0}
+[D]{lead: 10:3:2}Addò [D]{lead: 0:2:3} [D]{lead: 4:2:3 6:2:2 10:2:2}'stu core [A7]{lead: 0:3:2 4:3:2 6:2:0 10:2:0}'ngrato cchiù dispietto [D]{lead: 0:4:4 6:4:4}
+[D A7]{lead: 4:4:4 6:4:2 10:4:0}farme nun [D]{lead: 0:4:0}pò!
+[D A7]{lead: 4:4:4 6:4:2 10:4:0}(Farme nun [D]{lead: 0:4:0}pò!)
+[D]{lead: 10:4:4}Addò [Bm]{lead: 0:4:4} [E7]{lead: 4:4:4 6:3:1 10:3:1}lu fuoco [E7]{lead: 0:4:4 4:4:4 6:3:1 10:3:1}coce, ma si [E7]{lead: 0:4:4 6:4:4}fuje
+[A]{lead: 4:5:4 6:5:4 10:5:4}te lassa [A]{lead: 0:5:4}sta!
+[A]{lead: 4:5:4 6:5:4 10:5:4}(Te lassa [A]{lead: 0:5:4}sta!)
+[A7]{lead: 10:3:2}E [A7]{lead: 0:3:2}nun [A7]{lead: 4:3:2 6:2:0 10:2:0}te corre appriesso, [A7]{lead: 0:3:2 4:3:2 6:2:0 10:2:0}nun te [A7]{lead: 0:3:2 6:3:2}struje
+[A7]{lead: 4:4:2 6:4:2 10:4:2}sulo a guardà! [A7]{lead: 0:4:2}
+[A7]{lead: 4:4:2 6:4:2 10:4:2}(Sulo a guardà!) [A7]{lead: 0:4:2} [A7]
+
+{section: B | name: Điệp khúc | pattern: march_68 | bass: mọi chỗ}
+[A7]{lead: 0:2:2 6:2:0}Jamme, [A7]{lead: 0:2:2 6:2:0}jamme, [A7]{lead: 0:2:3 4:2:2 6:2:0 10:2:3}'ncoppa, jamme [A7]{lead: 0:2:2}jà!
+[A7]{lead: 0:2:2 6:2:0}Jamme, [A7]{lead: 0:2:2 6:2:0}jamme, [A7]{lead: 0:2:3 4:2:2 6:2:0 10:2:3}'ncoppa, jamme
+[D]{lead: 0:3:2 4:4:4 6:4:4 10:4:4}jà! Funiculì, [F#7]{lead: 0:4:4 4:4:4 6:4:4 10:4:4}funiculà, [Bm]{lead: 0:4:4 4:4:4 6:4:4 10:4:4}funiculì, [F#7]{lead: 0:4:4 4:4:4 6:4:4 10:4:4}funiculà! [Bm]{lead: 0:2:3}
+[G]{lead: 0:1:0 4:2:3 6:2:0 10:2:3}'Ncoppa, jamme [A7]{lead: 0:3:2 4:4:4 6:4:4 10:3:0}jà! Funiculì, [A7]{lead: 0:3:2 4:3:0 6:4:4 10:4:2}funiculà! [D]{lead: 0:4:0}
+
+{section: Kết | pattern: quat_68_mot | bass: tắt}
+[D]{lead: 0:4:0 0:3:2 0:2:3}
+
+{form: Dạo, A, B, Kết}

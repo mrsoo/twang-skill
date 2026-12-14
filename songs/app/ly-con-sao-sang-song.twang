@@ -1,0 +1,30 @@
+{twang: 1}
+{title: Lý con sáo sang sông}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu, hợp âm và lời chép từ sheet vnguitar.net (vnguitar.net/threads/ly-con-sao-sang-song.1562/, ảnh hop-am-ly-con-sao-sang-song.jpg; ghi Rhythm: Rhumba); giữ tông gốc (màu La thứ có F♯, kết Rê), 2/4, ♩=79; hợp âm đúng sheet Am D A F♯m; bỏ nốt láy nhỏ; ảnh sheet mờ nên vài nốt dưới khuông (La trầm, Đô/Đô♯) đọc theo vị trí, chưa chắc tuyệt đối; khung 1./2. và "(Đôi ta về… 3 lần OUT)" trải ra: lượt 2 hát câu "Đôi ta về thành thị ơi" ba lần rồi vào khung 2}
+{key: Am}
+{tempo: 79}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[D]{lead: 0:4:2 4:4:4} [D]{lead: 0:4:0}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[Am]{lead: 4:3:2}Ơ… [Am]{lead: 0:3:2 6:3:2}ơ ai [Am]{lead: 0:3:2 2:3:0p 4:4:2 6:3:2}xuôi mà con [Am]{lead: 0:2:1 3:2:1 4:4:2 6:3:0}sáo cái nó sang [Am]{lead: 0:3:2 3:2:1 4:4:2 6:3:0}sông, cái nó sang [D]{lead: 0:3:2 2:4:4 3:3:2 4:4:4 6:4:4}sông ơ
+Cho [D]{lead: 0:4:4 3:4:2 4:5:3 6:3:2}nên cái mà con [Am]{lead: 0:2:1 2:3:2}sáo ơ [Am]{lead: 0:3:2 6:4:2 7:4:4h}ơ sỡ [D]{lead: 0:5:0 3:4:4 4:5:0 6:5:3 7:4:0}lồng cái kìa bay [Am]{lead: 0:4:2 3:4:4 4:5:0 6:5:4 7:4:0}xa,
+cái kia bay [A]{lead: 0:4:2 3:4:4 4:4:4 6:4:2}xa, cái lý song [F#m]{lead: 0:5:4 1:4:4 3:4:4 4:4:4 6:5:0}mã, cái lý xàng [A]{lead: 0:4:2 4:4:2 6:4:0 7:5:4}xê.
+Đôi ta [Am]{lead: 0:5:0 4:5:0 6:5:3 7:4:0}về thành thị [D]{lead: 0:4:2 4:4:4}ơi, sáo [D]{lead: 0:4:0}bay. [D]{lead: 4:3:2}Ơ…
+
+{section: A′ | name: Lượt 2 | pattern: Habanera | bass: tắt}
+[Am]{lead: 0:3:2 6:3:2}Ơ ai [Am]{lead: 0:3:2 2:3:0p 4:4:2 6:3:2}xuôi mà con [Am]{lead: 0:2:1 3:2:1 4:4:2 6:3:0}sáo cái nó sang [Am]{lead: 0:3:2 3:2:1 4:4:2 6:3:0}sông, cái nó sang [D]{lead: 0:3:2 2:4:4 3:3:2 4:4:4 6:4:4}sông ơ
+Cho [D]{lead: 0:4:4 3:4:2 4:5:3 6:3:2}nên cái mà con [Am]{lead: 0:2:1 2:3:2}sáo ơ [Am]{lead: 0:3:2 6:4:2 7:4:4h}ơ sỡ [D]{lead: 0:5:0 3:4:4 4:5:0 6:5:3 7:4:0}lồng cái kìa bay [Am]{lead: 0:4:2 3:4:4 4:5:0 6:5:4 7:4:0}xa,
+cái kia bay [A]{lead: 0:4:2 3:4:4 4:4:4 6:4:2}xa, cái lý song [F#m]{lead: 0:5:4 1:4:4 3:4:4 4:4:4 6:5:0}mã, cái lý xàng [A]{lead: 0:4:2 4:4:2 6:4:0 7:5:4}xê.
+Đôi ta [Am]{lead: 0:5:0 4:5:0 6:5:3 7:4:0}về thành thị [D]{lead: 0:4:2 4:4:4}ơi, sáo [D]{lead: 0:4:0}bay.
+[D]{lead: 4:4:2 6:4:0 7:5:4}Đôi ta [Am]{lead: 0:5:0 4:5:0 6:5:3 7:4:0}về thành thị [D]{lead: 0:4:2 4:4:4}ơi, sáo [D]{lead: 0:4:0}bay.
+
+{section: B | name: Đôi ta về (lần 3) | pattern: Rải 2/4 | bass: tắt}
+[D]{lead: 4:4:2 6:4:0 7:5:4}Đôi ta [Am]{lead: 0:5:0 4:5:0 6:5:3 7:4:0}về thành thị [D]{lead: 0:4:2 4:4:4}ơi, sáo [D]{lead: 0:4:0}ơi.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[D]
+
+{form: Dạo, A, A′, B, Kết}

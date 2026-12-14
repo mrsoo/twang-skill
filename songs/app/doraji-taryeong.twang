@@ -1,0 +1,25 @@
+{twang: 1}
+{title: Doraji Taryeong (도라지 타령 – Hoa cát cánh)}
+{artist: Dân ca Hàn Quốc}
+{source: Giai điệu chép từ bản nhạc trong ko.wikipedia.org/wiki/도라지타령 (Fa trưởng 9/8, 28 ô: 16 ô lời + 12 ô điệp khúc); dịch giọng sang Sol trưởng; 9/8 đổi thành 3/4 (một phách = 4 bước, dài–ngắn ghi 3+1 – gần đúng); quãng tám chọn theo mạch giai điệu (dấu ' của bản Wikipedia sau nốt La bị dư); đọc như sheet guitar, thế phím 0–3; dân ca Gyeonggi (신민요 khuyết danh, đầu thế kỷ 20), lời dân gian theo bản nhạc Wikipedia, Revised Romanization tự chuyển – hết bảo hộ; hợp âm tự đặt}
+{key: G}
+{tempo: 100}
+
+{section: Dạo | pattern: valse | bass: tắt}
+[Em]{lead: 0:3:2 3:2:0 4:2:0 8:2:0} [D]{lead: 0:3:2 3:2:0 4:3:2 7:3:0 8:4:2 9:4:0} [C]{lead: 0:4:2 4:3:0 8:4:2} [G]{lead: 0:4:0}
+
+{section: A | name: Lời | pattern: valse | bass: tắt}
+[G]{lead: 0:2:0 4:2:0 8:2:0}Doraji [Em]{lead: 0:2:0 7:3:2 8:3:0}doraji [G]{lead: 0:2:3 8:1:0 11:2:3}baekdo[G]{lead: 0:2:0 7:3:2 8:3:0}raji,
+[Em]{lead: 0:3:2 3:2:0 4:2:0}simsim [D]{lead: 0:3:2 3:2:0 4:3:2 7:3:0 8:4:2 9:4:0}sancheone [C]{lead: 0:4:2 4:3:0 11:4:2}baekdora[G]{lead: 0:4:0}ji.
+[G]{lead: 0:2:0 4:2:0}Handu [Em]{lead: 0:2:0 7:3:2 8:3:0}ppuriman [G]{lead: 0:2:3 8:1:0 11:2:3}kaeeo[G]{lead: 0:2:0 7:3:2 8:3:0}do
+[Em]{lead: 0:3:2 3:2:0 4:2:0 8:2:0}daebaguni [D]{lead: 0:3:2 3:2:0 4:3:2 7:3:0 8:4:2 9:4:0}cheolcheolcheol [C]{lead: 0:4:2 4:3:0 11:4:2}da neomneun[G]{lead: 0:4:0}da.
+
+{section: B | name: Điệp khúc | pattern: valse_d_dud | bass: tắt}
+[C]{lead: 0:4:2 4:4:2 7:3:0 8:4:0}Eheyo [Em]{lead: 0:4:2 4:4:2 7:3:0 8:4:0}eheyo [G]{lead: 0:3:0 4:3:0 11:3:2}ehe[G D]{lead: 0:3:0 8:3:2}yo,
+[G]{lead: 0:2:0 4:2:0 8:2:0}Eyara [Em]{lead: 0:2:0 7:3:2 8:3:0}nanda [G]{lead: 0:2:3 3:2:3 4:2:3 8:1:0 11:2:3}jihwaja [G]{lead: 0:2:0 7:3:2 8:3:0}jota,
+[Em]{lead: 0:3:2 3:2:0 4:2:0 8:2:0}eolssigu [D]{lead: 0:3:2 3:2:0 4:3:2 7:3:0 8:4:2 9:4:0}jokuna [C]{lead: 0:4:2 4:3:0 8:4:2}nae sarang[G]{lead: 0:4:0}a.
+
+{section: Kết | pattern: valse | bass: tắt}
+[G]{lead: 0:6:3 0:5:2 0:4:0 0:3:0 0:2:0 0:1:3}
+
+{form: Dạo, A, B, A, B, Kết}

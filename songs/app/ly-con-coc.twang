@@ -1,0 +1,30 @@
+{twang: 1}
+{title: Lý con cóc}
+{artist: Dân ca Hậu Giang}
+{source: Giai điệu và lời chép từ sheet vnguitar.net/threads/ly-con-coc-dan-ca-hau-giang.6685/ (ảnh ly-con-coc-jpg.7007; 2/4, một dấu giáng, kết Sol, lấy đà + 20 ô, dấu 𝄋 hát lại từ "Cóc chết…"); dịch lên một cung (kết Sol → kết La) cho giai điệu nằm thế đầu cần và hợp âm dễ; hợp âm tự đặt theo giai điệu, khớp bộ hợp âm hopamchuan.com/song/31410/ly-con-coc/ (Am C Dm G, capo 3) quy về giọng này (Em G Am D); bỏ nốt láy; watermark đè ô 7: nốt đầu nhóm "đầu" đọc là Fa (gốc), chưa chắc; "lắc" ô 5 đọc là La (gốc), có thể là Si giáng; sheet không ghi tempo (chọn 84)}
+{key: Am}
+{tempo: 84}
+
+{section: Dạo | pattern: nhip24_rai | bass: tắt}
+[Am]{lead: 0:3:2 2:2:0 4:3:0 5:3:2h 6:2:0} [Am]{lead: 0:3:2 6:1:3}
+
+{section: A | name: Cóc chết | pattern: nhip24_rai | bass: tắt}
+Cóc [Em]{lead: 0:1:3 3:2:0 4:1:3 6:2:0}chết nàng nhái mồ [Em]{lead: 0:1:0 4:1:0 6:1:3h}côi bấy [Em]{lead: 0:1:0 6:3:0}lâu.
+Chàng [G]{lead: 0:2:3 3:1:0 4:3:0 6:2:3}hiu nó bèn đi [Em]{lead: 0:3:0 2:1:0 4:2:0 6:2:0 7:1:0}hỏi,
+nhái lắc [Em]{lead: 0:4:2 3:2:3 4:4:2 6:2:0 7:2:3h}đầu lắc đầu hổng [Am]{lead: 0:3:2 3:2:0 4:3:0 5:3:2h 6:2:0}ưng lắc đầu hổng [Am]{lead: 0:3:2 6:3:0}ưng.
+Con [G]{lead: 0:2:0 3:4:0 4:4:0 5:2:0 6:3:2 7:3:0p}ếch ngồi ở sau [Am]{lead: 0:3:2 6:2:0}lưng,
+nó [G]{lead: 0:3:0 3:4:0 4:3:0 6:3:2}kêu là kêu cái [Em]{lead: 0:4:2 1:3:0 2:4:2 6:3:0 7:2:0}quệt,
+biểu [Am]{lead: 0:3:2 3:2:0 4:3:2 6:3:0}ưng biểu ưng cho [D]{lead: 0:4:0 3:2:0 4:3:2 6:3:0}rồi biểu ưng cho [G]{lead: 0:4:0 3:3:0 4:4:2 5:3:0 6:4:0}rồi,
+chứ bậu chờ [Am]{lead: 0:3:2 3:2:0 4:3:2 5:3:0p 6:4:0}ai, chứ ai chờ [Em]{lead: 0:4:2 3:3:0 4:4:2 5:3:0 6:4:0}bậu,
+chứ bậu chờ [Am]{lead: 0:3:2 2:2:0 4:3:0 5:3:2h 6:2:0}ai lấy chồng sướng [Am]{lead: 0:3:2}hơn.
+
+{section: B | name: Lần 1 | pattern: nhip24_rai | bass: tắt}
+[Am]{lead: 0:3:2 6:1:3}
+
+{section: C | name: Lần 2 | pattern: nhip24_rai | bass: tắt}
+[Am]{lead: 0:3:2}
+
+{section: Kết | pattern: nhip24_rai | bass: tắt}
+[Am]
+
+{form: Dạo, A, B, A, C, Kết}

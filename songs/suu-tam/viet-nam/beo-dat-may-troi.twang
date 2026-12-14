@@ -1,0 +1,21 @@
+{twang: 1}
+{title: Bèo dạt mây trôi}
+{artist: Dân ca quan họ Bắc Ninh}
+{source: Chép từ sheet piano tongkhosheetnhac.com (bản dễ, hợp âm theo sheet, bỏ bass đảo G/B → G); giai điệu đọc như sheet guitar}
+{key: C}
+{tempo: 70}
+
+{section: Dạo | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[F]{lead: 0:5:3 2:5:0 6:5:3} [Gadd9]{lead: 0:5:0 2:5:3 4:4:2 6:4:2 7:4:0} [C]{lead: 0:5:3} [G]{lead: 0:4:2 2:3:0 4:2:1 6:2:3}
+
+{section: A | name: Bèo dạt mây trôi | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[C]{lead: 4:5:3}Bèo [C]{lead: 0:5:3 4:3:0 5:4:3 6:4:2 7:4:3}dạt mây [G]{lead: 0:3:0 4:3:2 6:3:0}trôi chốn xa [Bbmaj7]{lead: 0:3:0 4:4:2 6:4:0}xôi
+Em [Am7]{lead: 0:4:2 4:4:2 5:4:0 6:4:2 7:3:0}ơi anh [Fmaj7]{lead: 0:5:3 2:4:2 4:4:0 6:5:3}vẫn đợi bèo [G]{lead: 0:6:3}dạt
+[C]{lead: 0:3:0 2:4:3 4:4:2p 6:4:3}Mây [G]{lead: 0:3:0 4:4:2 6:4:0}trôi chim [Am7]{lead: 0:4:2 4:4:2 5:4:0 6:4:2 7:3:0}ca tang tính [Fmaj7]{lead: 0:5:3 4:5:3 5:4:2 6:4:0 7:5:3}tình cá [G]{lead: 0:6:3}lội
+[Fmaj7]{lead: 0:5:0 2:5:3 4:5:3 6:4:0 7:4:2}Ngẫm một tin trông [Cadd9]{lead: 0:4:2 6:4:0} [Cadd9]{lead: 0:4:2 4:4:2 6:4:2 7:4:0}hai tin [Am7]{lead: 0:5:3 3:4:0 4:4:2 5:4:0 6:4:2 7:3:0}đợi ba bốn [F]{lead: 0:5:3 2:5:0 6:5:3}tin chờ
+Sao [Gadd9]{lead: 0:5:0 2:5:3 4:4:2 6:4:2 7:4:0}chẳng thấy [C]{lead: 0:5:3}đâu [G]{lead: 0:4:2 2:3:0 4:2:1 6:2:3}
+
+{section: Kết | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[C]{lead: 0:5:3 0:4:2 0:3:0 0:2:1 0:1:0}
+
+{form: Dạo, A x2, Kết}

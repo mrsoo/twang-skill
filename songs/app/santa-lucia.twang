@@ -1,0 +1,38 @@
+{twang: 1}
+{title: Santa Lucia}
+{artist: Dân ca Napoli – lời Ý Teodoro Cottrau (†1879)}
+{source: Barcarola Napoli, Teodoro Cottrau in bản lời Ý năm 1849 (Napoli, Girard), hết bảo hộ. Giai điệu chép từ file MIDI CC0 của Rabanus Flavus (Peter Gerloff) trên Wikimedia Commons (File:Santa_Lucia.mid, Si giáng trưởng 3/4), đối chiếu nhạc phổ thông, dịch lên Đô trưởng, thế phím 0–3. Hợp âm theo bè đệm của file MIDI (dịch giọng, gọn lại). Lời Ý của Cottrau, lời 1 và 2 lấy từ en.wikipedia.org/wiki/Santa_Lucia_(song)}
+{key: C}
+{tempo: 96}
+
+{section: Dạo | pattern: valse_rai | bass: tắt}
+[C]{lead: 0:1:0 2:2:1 4:2:1 6:3:0 8:3:0 10:4:2} [Dm]{lead: 0:4:3 2:2:3 4:2:3} [G7]{lead: 0:2:3 4:1:0 10:2:3} [C]{lead: 0:2:3 4:2:1}
+
+{section: A | name: Lời 1 | pattern: valse_rai | bass: cuối vòng}
+[C]{lead: 0:3:0 4:3:0 10:2:1}Sul mare [G7]{lead: 0:2:1 2:2:0 4:2:0}luccica [G7]{lead: 0:4:3 4:4:3 10:3:2}l'astro d'argento. [C]{lead: 0:3:2 4:3:0}
+[A7]{lead: 0:4:2 4:3:2 10:3:0}Placida [Dm]{lead: 0:3:0 2:4:4 4:4:3}è l'onda, [G7]{lead: 0:4:3 4:4:2 8:4:0}prospero [C]{lead: 0:3:2 4:3:0}il vento.
+
+{section: B | name: Điệp khúc 1 | pattern: Valse | bass: mọi chỗ}
+[C]{lead: 0:1:0 4:2:3 8:2:1}Venite [Dm6]{lead: 0:2:0 2:3:2 4:2:3}all'agile [G7]{lead: 0:2:3 4:2:1 8:3:2}barchetta [C]{lead: 0:4:4 2:3:0 4:2:1}mia!
+[C]{lead: 0:1:0 2:2:1 4:2:1 6:3:0 8:3:0 10:4:2}Santa Lucia! [Dm]{lead: 0:4:3 2:2:3 4:2:3}Santa [G7]{lead: 0:2:3 4:3:2 10:2:0}Lucia! [C]{lead: 0:2:3 4:2:1}
+
+{section: B′ | name: Điệp khúc 1 (lặp) | pattern: Valse | bass: mọi chỗ}
+[C]{lead: 0:1:0 4:2:3 8:2:1}Venite [Dm6]{lead: 0:2:0 2:3:2 4:2:3}all'agile [G7]{lead: 0:2:3 4:2:1 8:3:2}barchetta [C]{lead: 0:4:4 2:3:0 4:2:1}mia!
+[C]{lead: 0:1:0 2:2:1 4:2:1 6:3:0 8:3:0 10:4:2}Santa Lucia! [Dm]{lead: 0:4:3 2:2:3 4:2:3}Santa [G7]{lead: 0:2:3 4:1:0 10:2:3}Lucia! [C]{lead: 0:2:3 4:2:1}
+
+{section: C | name: Lời 2 | pattern: valse_rai | bass: cuối vòng}
+[C]{lead: 0:3:0 4:3:0 10:2:1}Con questo [G7]{lead: 0:2:1 2:2:0 4:2:0}zeffiro, [G7]{lead: 0:4:3 4:4:3 10:3:2}così soave, [C]{lead: 0:3:2 4:3:0}
+[A7]{lead: 0:4:2 4:3:2 10:3:0}Oh, com'è [Dm]{lead: 0:3:0 2:4:4 4:4:3}bello [G7]{lead: 0:4:3 4:4:2 8:4:0}star sulla [C]{lead: 0:3:2 4:3:0}nave!
+
+{section: D | name: Điệp khúc 2 | pattern: Valse | bass: mọi chỗ}
+[C]{lead: 0:1:0 4:2:3 8:2:1}Su passeggeri, [Dm6]{lead: 0:2:0 2:3:2 4:2:3} [G7]{lead: 0:2:3 4:2:1 8:3:2}venite [C]{lead: 0:4:4 2:3:0 4:2:1}via!
+[C]{lead: 0:1:0 2:2:1 4:2:1 6:3:0 8:3:0 10:4:2}Santa Lucia! [Dm]{lead: 0:4:3 2:2:3 4:2:3}Santa [G7]{lead: 0:2:3 4:3:2 10:2:0}Lucia! [C]{lead: 0:2:3 4:2:1}
+
+{section: D′ | name: Điệp khúc 2 (lặp) | pattern: Valse | bass: mọi chỗ}
+[C]{lead: 0:1:0 4:2:3 8:2:1}Su passeggeri, [Dm6]{lead: 0:2:0 2:3:2 4:2:3} [G7]{lead: 0:2:3 4:2:1 8:3:2}venite [C]{lead: 0:4:4 2:3:0 4:2:1}via!
+[C]{lead: 0:1:0 2:2:1 4:2:1 6:3:0 8:3:0 10:4:2}Santa Lucia! [Dm]{lead: 0:4:3 2:2:3 4:2:3}Santa [G7]{lead: 0:2:3 4:1:0 10:2:3}Lucia! [C]{lead: 0:2:3 4:2:1}
+
+{section: Kết | pattern: valse_rai | bass: tắt}
+[C]{lead: 0:4:2 0:2:1}
+
+{form: Dạo, A x2, B, B′, C x2, D, D′, Kết}

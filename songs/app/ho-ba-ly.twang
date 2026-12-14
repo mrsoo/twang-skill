@@ -1,0 +1,23 @@
+{twang: 1}
+{title: Hò ba lý}
+{artist: Dân ca Quảng Nam}
+{source: Giai điệu và lời chép từ sheet vnguitar.net/threads/ho-ba-ly-dan-ca-quang-nam.6700/ (ảnh ho-ba-ly-png.7030; 2/4 "Vừa phải", giọng Đô kết Đô, ô lấy đà + 30 ô); giữ giọng Đô như sheet; hợp âm tự đặt theo giai điệu, tham khảo hopamchuan.com/song/17931/ho-ba-ly/ (giọng G: G D7 Em Am) dịch về C (C G7 Am Dm); "lí tình" (La–Đô–Fa) đặt Dm thay Am cho khớp nốt Fa; tempo chọn 80}
+{key: C}
+{tempo: 80}
+
+{section: Dạo | pattern: nhip24_rai | bass: tắt}
+[G7]{lead: 0:1:0 2:2:3 4:3:0 6:3:2h} [C]{lead: 0:2:1}
+
+{section: A | name: Hò ba lý | pattern: nhip24_rai | bass: tắt}
+[C]{lead: 6:2:1}Ba [C]{lead: 0:2:1 2:1:0 4:2:3 7:2:1}lí tang [C]{lead: 0:3:0 4:3:2 6:3:0p 7:3:2h}tình mà [C]{lead: 0:2:1 6:3:0}nghe ta [G7]{lead: 0:4:0 6:3:0}hò ba [Dm]{lead: 0:3:2 2:2:1 4:4:3}lí tình [G7]{lead: 0:3:0 4:3:2}tang,
+ba [Dm]{lead: 0:3:2 2:2:1 4:4:3}lí tình [C]{lead: 0:3:0}tang.
+[G7]{lead: 4:2:1}Trèo [G7]{lead: 0:2:3 4:2:3 6:2:1p}lên trên [C]{lead: 0:2:1 2:1:0 4:2:3 6:2:1p}rẫy khoai [G7]{lead: 0:2:3 6:2:1}lang,
+ba [G7]{lead: 0:2:3 2:1:0 4:2:3 6:2:1}lí tang [C]{lead: 0:3:0 6:3:2}tình mà [C]{lead: 0:2:1 6:3:0}nghe, ta [G7]{lead: 0:4:0 6:3:2}hò ba [Dm]{lead: 0:3:2 2:2:1 4:4:3}lí tình [G7]{lead: 0:3:0 4:3:2}tang,
+ba [Dm]{lead: 0:3:2 2:2:1 4:4:3}lí tình [C]{lead: 0:3:0}tang.
+[C]{lead: 4:2:1 6:1:0}Chẻ [Dm]{lead: 0:2:3 2:2:1 4:2:3}tre mà đan [G7]{lead: 0:3:0 4:2:1 6:2:3h}sịa là [C]{lead: 0:1:0 4:2:3 6:2:1p}hố,
+cho [Am]{lead: 0:3:2 4:2:1 6:1:0}nàng phơi [G7]{lead: 0:2:3 2:2:3 6:1:0}khoai khoan hố [Dm]{lead: 0:2:3 4:2:1 6:2:3h}khoan là [G7]{lead: 0:1:0 2:2:3 4:3:0 6:3:2h}hố hò [C]{lead: 0:2:1}khoan. [C]
+
+{section: Kết | pattern: nhip24_rai | bass: tắt}
+[C]
+
+{form: Dạo, A x2, Kết}

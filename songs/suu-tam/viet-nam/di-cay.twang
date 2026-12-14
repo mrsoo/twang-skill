@@ -1,0 +1,41 @@
+{twang: 1}
+{title: Đi cấy}
+{artist: Dân ca Thanh Hoá}
+{source: Giai điệu và lời chép từ sheet vnguitar.net (vnguitar.net/threads/di-cay-dan-ca-thanh-hoa.7007/, ảnh di-cay.png, ghi "Dân ca Thanh Hoá", 2/4, "Vừa phải", 21 ô, giọng Sol ngũ cung); giữ tông gốc, cả bài phím 0–4; hợp âm tự đặt theo giai điệu (sheet chỉ có giai điệu); bỏ nốt láy ô 20 và dấu luyến; dấu ngân ô cuối thay bằng giữ trọn ô cuối + ô lấy đà của lượt sau; tempo đặt 72; dạo là 4 ô cuối; lượt 2 đàn không lời, lượt 3 hát lại lời 1}
+{key: G}
+{tempo: 72}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[C]{lead: 2:3:0 4:3:2 6:3:2} [G]{lead: 0:2:3 2:2:0} [Am]{lead: 0:3:2 4:3:2 5:3:0 6:4:2 7:3:0} [G]{lead: 0:4:2 2:3:0}
+
+{section: A | name: Lượt 1 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[G]{lead: 4:3:0}Lên [D]{lead: 0:4:0 2:4:0 3:4:2 4:4:0 6:4:0}chùa bẻ một cành [G]{lead: 0:3:0 4:3:0}sen.
+Lên [D]{lead: 0:4:0 2:4:0 3:4:2 4:4:0 6:4:0}chùa bẻ một cành [G]{lead: 0:3:0 2:3:0 4:3:0 6:4:0}sen.
+Ăn cơm bằng [G]{lead: 0:4:0 2:3:0 3:3:2 4:2:0 6:2:0 7:3:2}đèn đi cấy sáng [G]{lead: 0:3:0 4:3:0 6:3:2}trăng.
+Ba bốn [D]{lead: 0:3:0 2:3:2 4:4:4 6:4:4}cô có hẹn cùng [G D]{lead: 0:3:0 2:3:2 4:4:4 5:3:0 6:4:4}chăng,
+có bạn cùng [G]{lead: 0:3:0 4:2:0 7:3:2}chăng.
+Thắp [Em]{lead: 0:3:0 4:2:0 6:3:2 7:2:0}đèn ta [G]{lead: 0:2:3 4:2:0 6:2:3}sẽ chơi [Em]{lead: 0:2:0 4:3:2 6:2:0 7:3:2}trăng ngoài [G]{lead: 0:3:0 4:2:0 6:2:3}thềm,
+chơi [Em]{lead: 0:2:0 4:3:2 6:2:0 7:3:2}trăng ngoài [G]{lead: 0:3:0 3:2:0 4:3:0 6:3:0}thềm, í rằng cầu [D]{lead: 0:3:2}cho.
+[C]{lead: 2:3:0 4:3:2 6:3:2}Cầu cho trong [G]{lead: 0:2:3 2:2:0}ấm, [Am]{lead: 0:3:2 4:3:2 5:3:0 6:4:2 7:3:0}êm êm lại [G]{lead: 0:4:2 2:3:0}ngoài êm.
+
+{section: A′ | name: Lượt 2 (đàn) | pattern: Rải 2/4 | bass: tắt}
+[G]{lead: 4:3:0} [D]{lead: 0:4:0 2:4:0 3:4:2 4:4:0 6:4:0} [G]{lead: 0:3:0 4:3:0}
+[D]{lead: 0:4:0 2:4:0 3:4:2 4:4:0 6:4:0} [G]{lead: 0:3:0 2:3:0 4:3:0 6:4:0}
+[G]{lead: 0:4:0 2:3:0 3:3:2 4:2:0 6:2:0 7:3:2} [G]{lead: 0:3:0 4:3:0 6:3:2}
+[D]{lead: 0:3:0 2:3:2 4:4:4 6:4:4} [G D]{lead: 0:3:0 2:3:2 4:4:4 5:3:0 6:4:4}
+[G]{lead: 0:3:0 4:2:0 7:3:2}
+[Em]{lead: 0:3:0 4:2:0 6:3:2 7:2:0} [G]{lead: 0:2:3 4:2:0 6:2:3} [Em]{lead: 0:2:0 4:3:2 6:2:0 7:3:2} [G]{lead: 0:3:0 4:2:0 6:2:3}
+[Em]{lead: 0:2:0 4:3:2 6:2:0 7:3:2} [G]{lead: 0:3:0 3:2:0 4:3:0 6:3:0} [D]{lead: 0:3:2}
+[C]{lead: 2:3:0 4:3:2 6:3:2} [G]{lead: 0:2:3 2:2:0} [Am]{lead: 0:3:2 4:3:2 5:3:0 6:4:2 7:3:0} [G]{lead: 0:4:2 2:3:0}
+
+{section: A″ | name: Lượt 3 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[G]{lead: 4:3:0}Lên [D]{lead: 0:4:0 2:4:0 3:4:2 4:4:0 6:4:0}chùa bẻ một cành [G]{lead: 0:3:0 4:3:0}sen.
+Lên [D]{lead: 0:4:0 2:4:0 3:4:2 4:4:0 6:4:0}chùa bẻ một cành [G]{lead: 0:3:0 2:3:0 4:3:0 6:4:0}sen.
+Ăn cơm bằng [G]{lead: 0:4:0 2:3:0 3:3:2 4:2:0 6:2:0 7:3:2}đèn đi cấy sáng [G]{lead: 0:3:0 4:3:0 6:3:2}trăng.
+Ba bốn [D]{lead: 0:3:0 2:3:2 4:4:4 6:4:4}cô có hẹn cùng [G D]{lead: 0:3:0 2:3:2 4:4:4 5:3:0 6:4:4}chăng,
+có bạn cùng [G]{lead: 0:3:0 4:2:0 7:3:2}chăng.
+Thắp [Em]{lead: 0:3:0 4:2:0 6:3:2 7:2:0}đèn ta [G]{lead: 0:2:3 4:2:0 6:2:3}sẽ chơi [Em]{lead: 0:2:0 4:3:2 6:2:0 7:3:2}trăng ngoài [G]{lead: 0:3:0 4:2:0 6:2:3}thềm,
+chơi [Em]{lead: 0:2:0 4:3:2 6:2:0 7:3:2}trăng ngoài [G]{lead: 0:3:0 3:2:0 4:3:0 6:3:0}thềm, í rằng cầu [D]{lead: 0:3:2}cho.
+[C]{lead: 2:3:0 4:3:2 6:3:2}Cầu cho trong [G]{lead: 0:2:3 2:2:0}ấm, [Am]{lead: 0:3:2 4:3:2 5:3:0 6:4:2 7:3:0}êm êm lại [G]{lead: 0:4:2 2:3:0}ngoài êm.
+
+{form: Dạo, A, A′, A″}

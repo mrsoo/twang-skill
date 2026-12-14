@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Swing Low, Sweet Chariot}
+{artist: Wallace Willis (spiritual, sau 1865)}
+{source: The Public Domain Song Anthology (David Berger & Chuck Israels, 2020, CC0; commons.wikimedia.org/wiki/File:The_Public_Domain_Song_Anthology_with_Modern_and_Traditional_Harmonization.pdf, trang 306 (La giáng trưởng 4/4, điệp khúc + lời 1, lời theo bản in sớm nhất); đối chiếu bản Fisk Jubilee Singers 1873 (commons.wikimedia.org/wiki/File:SwingLowSweetChariot1873.jpg) và File:Swing_Low.mid; dịch giọng xuống Sol trưởng; hợp âm theo Anthology (B♭9 thành A7, C♭m thành Bm); spiritual của Wallace Willis (mất thập niên 1880), in 1872–1873, hết bảo hộ}
+{key: G}
+{tempo: 72}
+
+{section: Dạo | pattern: rai_ballad | bass: tắt}
+[G]{lead: 0:1:0 2:2:3 4:2:0 12:2:3} [C G]{lead: 0:3:0 6:3:0 8:4:2 10:4:0} [Am7 D7]{lead: 0:3:0 2:3:0 4:3:0 6:3:0 8:2:0 10:2:0 12:3:2} [G]{lead: 0:3:0}
+
+{section: A | name: Điệp khúc | pattern: ballad | bass: mọi chỗ}
+[G]{lead: 0:2:0 4:3:0 12:2:0}Swing low, sweet [C G]{lead: 0:3:0 6:3:0 8:4:2 10:4:0}chariot, [G]{lead: 0:3:0 2:3:0 4:3:0 6:3:0 8:2:0 10:2:3 12:2:3}coming for to carry me [Am7 D7]{lead: 0:2:3}home.
+[G]{lead: 0:1:0 2:2:3 4:2:0 12:2:3}Swing low, sweet [C G]{lead: 0:3:0 6:3:0 8:4:2 10:4:0}chariot, [Am7 D7]{lead: 0:3:0 2:3:0 4:3:0 6:3:0 8:2:0 10:2:0 12:3:2}coming for to carry me [G]{lead: 0:3:0 12:2:0}home. I
+
+{section: B | name: Lời 1 | pattern: rai_ballad | bass: mọi chỗ}
+[G A7]{lead: 0:2:3 2:3:0 6:4:2 8:3:0 12:3:0}looked over Jordan, and [C7 D7]{lead: 0:3:0 2:3:0 4:3:0 8:4:2 10:4:0}what did I see, [Em G]{lead: 0:3:0 2:3:0 4:3:0 6:3:0 8:2:0 10:2:3 12:2:3}coming for to carry me [Bm D7]{lead: 0:2:3 12:2:3}home? A
+[G Em]{lead: 0:1:0 2:2:3 4:2:0 8:2:0 12:3:0}band of angels [Am7 D7]{lead: 0:3:0 2:3:0 4:3:0 6:3:0 8:4:2 10:4:0}coming after me, [G D7]{lead: 0:3:0 2:3:0 4:3:0 6:3:0 8:2:0 10:2:0 12:3:2}coming for to carry me [G]{lead: 0:3:0}home.
+
+{section: A′ | name: Điệp khúc | pattern: ballad | bass: mọi chỗ}
+[G]{lead: 0:2:0 4:3:0 12:2:0}Swing low, sweet [C G]{lead: 0:3:0 6:3:0 8:4:2 10:4:0}chariot, [G]{lead: 0:3:0 2:3:0 4:3:0 6:3:0 8:2:0 10:2:3 12:2:3}coming for to carry me [Am7 D7]{lead: 0:2:3}home.
+[G]{lead: 0:1:0 2:2:3 4:2:0 12:2:3}Swing low, sweet [C G]{lead: 0:3:0 6:3:0 8:4:2 10:4:0}chariot, [Am7 D7]{lead: 0:3:0 2:3:0 4:3:0 6:3:0 8:2:0 10:2:0 12:3:2}coming for to carry me [G]{lead: 0:3:0}home.
+
+{section: Kết | pattern: rai_ballad | bass: tắt}
+[G]{lead: 0:6:3 0:5:2 0:4:0 0:3:0 0:2:0 0:1:3}
+
+{form: Dạo, A, B, A′, Kết}

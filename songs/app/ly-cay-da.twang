@@ -1,0 +1,41 @@
+{twang: 1}
+{title: Lý cây đa}
+{artist: Dân ca Quan họ Bắc Ninh}
+{source: Giai điệu và 3 lời chép từ sheet PDF vnguitar.net (vnguitar.net/threads/ly-cay-da-dan-ca-quan-ho-bac-ninh.2322/, file lycayda.pdf của Tiếng Hát Quê Hương); giữ tông gốc (Đô ngũ cung, kết Sol), 2/4, cả bài phím 0–3; hợp âm tự đặt theo giai điệu, tham khảo hopamchuan.com/song/6578 (G Am F C, bỏ B♭ thay bằng F); ô cuối (Sol ngân) của mỗi lời ghép với ô lấy đà của lời sau; lời đúng sheet, riêng "quấn dốc" in trên sheet sửa thành "quán dốc"; sheet không ghi tempo, đặt 76}
+{key: C}
+{tempo: 76}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[F]{lead: 0:2:1 2:2:1 3:3:2 4:3:0 6:3:2} [G]{lead: 0:3:0}
+
+{section: A | name: Trèo lên quán dốc | pattern: Rải 2/4 | bass: tắt}
+[G]{lead: 4:2:1}Trèo [G]{lead: 0:2:3 4:2:3 6:2:1p 7:2:3h}lên quán [Am]{lead: 0:1:0 4:2:3 6:2:1p 7:2:3h}dốc ngồi [C]{lead: 0:1:0 2:1:0 3:2:3 4:2:1 6:2:3}gốc ôi a cây [F]{lead: 0:2:1 2:2:1 4:2:3 6:2:1p 7:2:3h}đa
+rằng tôi [C]{lead: 0:1:0 2:1:0 3:2:3 4:2:1 6:2:3}lý ôi a cây [F]{lead: 0:2:1 2:2:1 4:2:3 6:2:1p 7:2:3h}đa
+rằng tôi [C]{lead: 0:1:0 2:1:0 3:2:3 4:2:1 6:2:3}lới ôi a cây [F]{lead: 0:2:1}đa. [C]{lead: 4:2:1 6:1:0}
+Ai [G]{lead: 0:2:3 3:2:3 4:2:1 6:1:0}xui ôi a tính [C]{lead: 0:2:3 2:2:1p 4:3:0 6:3:0}tang tình rằng,
+[F]{lead: 2:2:1 4:2:1 6:3:0}cho đôi mình [C]{lead: 0:3:0 6:2:1}gặp xem [C]{lead: 0:3:0 3:2:1 4:3:2 6:3:0}hội cái đêm hôm [F]{lead: 0:4:3 2:4:3 4:3:2 6:3:0p 7:3:2h}rằm
+rằng tôi [Am]{lead: 0:2:1 2:2:1 3:3:2 4:3:0 6:3:2}lý ôi a cây [C]{lead: 0:3:0 2:3:0 4:3:2 6:3:0p 7:3:2h}đa
+rằng tôi [F]{lead: 0:2:1 2:2:1 3:3:2 4:3:0 6:3:2}lới ôi a cây [G]{lead: 0:3:0}đa.
+
+{section: B | name: Chẻ tre đan nón | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[G]{lead: 4:2:1}Chẻ [G]{lead: 0:2:3 4:2:3 6:2:1p 7:2:3h}tre đan [Am]{lead: 0:1:0 4:2:3 6:2:1p 7:2:3h}nón đan [C]{lead: 0:1:0 2:1:0 3:2:3 4:2:1 6:2:3}nón ôi a ba [F]{lead: 0:2:1 2:2:1 4:2:3 6:2:1p 7:2:3h}tầm
+rằng tôi [C]{lead: 0:1:0 2:1:0 3:2:3 4:2:1 6:2:3}lý ôi a ba [F]{lead: 0:2:1 2:2:1 4:2:3 6:2:1p 7:2:3h}tầm
+rằng tôi [C]{lead: 0:1:0 2:1:0 3:2:3 4:2:1 6:2:3}lới ôi a ba [F]{lead: 0:2:1}tầm. [C]{lead: 4:2:1 6:1:0}
+Ai [G]{lead: 0:2:3 3:2:3 4:2:1 6:1:0}xui ôi a tính [C]{lead: 0:2:3 2:2:1p 4:3:0 6:3:0}tang tình rằng,
+[F]{lead: 2:2:1 4:2:1 6:3:0}cho cô mình [C]{lead: 0:3:0 6:2:1}đội, xem [C]{lead: 0:3:0 3:2:1 4:3:2 6:3:0}hội cái đêm hôm [F]{lead: 0:4:3 2:4:3 4:3:2 6:3:0p 7:3:2h}rằm
+rằng tôi [Am]{lead: 0:2:1 2:2:1 3:3:2 4:3:0 6:3:2}lý ôi a cây [C]{lead: 0:3:0 2:3:0 4:3:2 6:3:0p 7:3:2h}đa
+rằng tôi [F]{lead: 0:2:1 2:2:1 3:3:2 4:3:0 6:3:2}lới ôi a cây [G]{lead: 0:3:0}đa.
+
+{section: C | name: Vải nâu may áo | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[G]{lead: 4:2:1}Vải [G]{lead: 0:2:3 4:2:3 6:2:1p 7:2:3h}nâu may [Am]{lead: 0:1:0 4:2:3 6:2:1p 7:2:3h}áo may [C]{lead: 0:1:0 2:1:0 3:2:3 4:2:1 6:2:3}áo ôi a năm [F]{lead: 0:2:1 2:2:1 4:2:3 6:2:1p 7:2:3h}tà
+rằng tôi [C]{lead: 0:1:0 2:1:0 3:2:3 4:2:1 6:2:3}lý ôi a năm [F]{lead: 0:2:1 2:2:1 4:2:3 6:2:1p 7:2:3h}tà
+rằng tôi [C]{lead: 0:1:0 2:1:0 3:2:3 4:2:1 6:2:3}lới ôi a năm [F]{lead: 0:2:1}tà. [C]{lead: 4:2:1 6:1:0}
+Ai [G]{lead: 0:2:3 3:2:3 4:2:1 6:1:0}xui ôi a tính [C]{lead: 0:2:3 2:2:1p 4:3:0 6:3:0}tang tình rằng,
+[F]{lead: 2:2:1 4:2:1 6:3:0}cho cô mình [C]{lead: 0:3:0 6:2:1}mặc xem [C]{lead: 0:3:0 3:2:1 4:3:2 6:3:0}hội cái đêm hôm [F]{lead: 0:4:3 2:4:3 4:3:2 6:3:0p 7:3:2h}rằm
+rằng tôi [Am]{lead: 0:2:1 2:2:1 3:3:2 4:3:0 6:3:2}lý ôi a cây [C]{lead: 0:3:0 2:3:0 4:3:2 6:3:0p 7:3:2h}đa
+rằng tôi [F]{lead: 0:2:1 2:2:1 3:3:2 4:3:0 6:3:2}lới ôi a cây [G]{lead: 0:3:0}đa.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[G]
+
+{form: Dạo, A, B, C, Kết}

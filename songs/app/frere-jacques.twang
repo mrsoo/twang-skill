@@ -1,0 +1,20 @@
+{twang: 1}
+{title: Frère Jacques (Thầy Jacques ơi)}
+{artist: Dân ca Pháp}
+{source: Giai điệu và lời Pháp theo bản ký âm trên fr.wikipedia.org/wiki/Frère_Jacques_(chanson) (Sol trưởng 2/4, ghép hai ô 2/4 thành một ô 4/4); dân ca khuyết danh, bản chép tay sớm nhất khoảng 1780 (có giả thuyết của J.-Ph. Rameau †1764), in nhạc 1811, in cả lời 1869 (en.wikipedia.org/wiki/Frère_Jacques), hết bảo hộ; hợp âm tự đặt (G, D7), không theo bản phối hiện đại nào}
+{key: G}
+{tempo: 100}
+
+{section: Dạo | pattern: quat_den | bass: tắt}
+[G]{lead: 0:3:0 4:4:0 8:3:0} [G]{lead: 0:3:0 4:4:0 8:3:0}
+
+{section: A | name: Lời Pháp | pattern: quat_den | bass: tắt}
+[G]{lead: 0:3:0 4:3:2 8:2:0 12:3:0}Frère Jacques, [G]{lead: 0:3:0 4:3:2 8:2:0 12:3:0}frère Jacques,
+[G]{lead: 0:2:0 4:2:1 8:2:3}dormez-vous? [G]{lead: 0:2:0 4:2:1 8:2:3}Dormez-vous?
+[D7 G]{lead: 0:2:3 3:1:0 4:2:3 6:2:1 8:2:0 12:3:0}Sonnez les matines, [D7 G]{lead: 0:2:3 3:1:0 4:2:3 6:2:1 8:2:0 12:3:0}sonnez les matines,
+[G]{lead: 0:3:0 4:4:0 8:3:0}Ding, daing, dong. [G]{lead: 0:3:0 4:4:0 8:3:0}Ding, daing, dong.
+
+{section: Kết | pattern: quat_den | bass: tắt}
+[G]{lead: 0:4:0 0:3:0 0:2:0}
+
+{form: Dạo, A x2, Kết}

@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Furusato (故郷 – Quê hương)}
+{artist: Okano Teiichi – Takano Tatsuyuki}
+{source: Giai điệu chép từ bản nhạc trên ja.wikisource.org/wiki/故郷_(童謡) (Sol trưởng 3/4, 16 ô), đọc như sheet guitar, thế phím 0–4; nhạc Okano Teiichi (1878–1941), lời Takano Tatsuyuki (1876–1947), in trong 尋常小学唱歌 第六学年用 (1914) – hết bảo hộ; lượt 1 khổ 1, lượt 2 khổ 2; romaji tự chuyển; hợp âm tự đặt}
+{key: G}
+{tempo: 80}
+
+{section: Dạo | pattern: boston_rai_32132 | bass: tắt}
+[G]{lead: 0:2:3 4:2:3 8:2:3} [Em]{lead: 0:3:0 6:3:2 8:2:0} [D7]{lead: 0:2:1 4:2:1 8:3:2} [G]{lead: 0:3:0}
+
+{section: A | name: Lượt 1 | pattern: boston_rai_32132 | bass: tắt}
+[G]{lead: 0:3:0 4:3:0 8:3:0}Usagi [D]{lead: 0:3:2 6:2:0 8:3:2}oishi [G]{lead: 0:2:0 4:2:0 8:2:1}kano ya[D]{lead: 0:2:3}ma,
+[C]{lead: 0:2:1 4:2:3 8:1:0}kobuna [G]{lead: 0:2:0 6:2:1 8:2:0}tsurishi [D7]{lead: 0:3:2 4:3:2 8:4:4}kano ka[G]{lead: 0:3:0}wa.
+[D]{lead: 0:3:2 2:3:0 4:3:2 8:4:0}Yume wa [G]{lead: 0:3:0 2:3:2 4:2:0 8:2:0}ima mo [C]{lead: 0:2:1 2:2:0 4:2:1 10:1:0}megu[G]{lead: 0:2:3 2:2:1 4:2:0}rite,
+[G]{lead: 0:2:3 4:2:3 8:2:3}wasure [Em]{lead: 0:3:0 6:3:2 8:2:0}gataki [D7]{lead: 0:2:1 4:2:1 8:3:2}furusa[G]{lead: 0:3:0}to.
+
+{section: A′ | name: Lượt 2 | pattern: valse_rai | bass: tắt}
+[G]{lead: 0:3:0 4:3:0 8:3:0}Ika ni [D]{lead: 0:3:2 6:2:0 8:3:2}imasu [G]{lead: 0:2:0 4:2:0 8:2:1}chichi ha[D]{lead: 0:2:3}ha,
+[C]{lead: 0:2:1 4:2:3 8:1:0}tsutsuga[G]{lead: 0:2:0 6:2:1 8:2:0}nashi ya [D7]{lead: 0:3:2 4:3:2 8:4:4}tomoga[G]{lead: 0:3:0}ki.
+[D]{lead: 0:3:2 2:3:0 4:3:2 8:4:0}Ame ni [G]{lead: 0:3:0 2:3:2 4:2:0 8:2:0}kaze ni [C]{lead: 0:2:1 2:2:0 4:2:1 10:1:0}tsuke[G]{lead: 0:2:3 2:2:1 4:2:0}temo
+[G]{lead: 0:2:3 4:2:3 8:2:3}omoi [Em]{lead: 0:3:0 6:3:2 8:2:0}izuru [D7]{lead: 0:2:1 4:2:1 8:3:2}furusa[G]{lead: 0:3:0}to.
+
+{section: Kết | pattern: boston_rai_32132 | bass: tắt}
+[G]{lead: 0:6:3 0:5:2 0:4:0 0:3:0 0:2:0 0:1:3}
+
+{form: Dạo, A, A′, Kết}

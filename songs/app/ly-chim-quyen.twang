@@ -1,0 +1,37 @@
+{twang: 1}
+{title: Lý chim quyên}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu, hợp âm và lời chép từ ảnh sheet vnguitar.net (vnguitar.net/attachments/ly-chim-quyen-png.16167/, thread vnguitar.net/threads/ly-chim-quyen-pham-duy-suu-tap.5635/; không dùng trang sách Phạm Duy); giữ tông gốc Mi thứ (hoá biểu 2 thăng, có Đô♯), 2/4, 8 ô dạo + 24 ô lời đúng sheet; hợp âm đúng sheet, riêng ô 1 đổi E thành Em cho khớp nốt Sol bình; sheet không ghi tempo, đặt 70; lời đúng như sheet in (kể cả "quầy", "quay"); bài ngắn nên hát 2 lượt, lượt 2 đổi điệu}
+{key: Em}
+{tempo: 70}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[Em]{lead: 0:1:0 3:1:3 4:1:0 6:2:3} [Em]{lead: 0:2:0} [A]{lead: 0:3:2 3:2:0 4:3:2 6:3:0} [Em]{lead: 0:4:2}
+[Em]{lead: 0:2:0 3:1:0 4:2:0 5:3:2 6:3:0} [Am]{lead: 0:3:2 4:3:2 6:2:0} [Bm]{lead: 0:4:4 3:4:2 4:4:0 5:4:2 6:4:4} [Em]{lead: 0:4:2}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[Em]{lead: 0:1:0 4:1:0 6:2:3}Chim Quyên [Em]{lead: 0:2:0}quầy [Em]{lead: 0:1:0 4:1:0 6:1:3h}ăn trái [Em]{lead: 0:1:0}quay
+[Em]{lead: 0:2:0 2:1:0 4:2:2 6:2:0p}nhãn [A]{lead: 0:3:2 4:3:0p}lồng [A]{lead: 0:2:0 2:1:0 4:2:2 6:2:0p}nhãn [A]{lead: 0:3:2 4:1:0 6:1:0}lồng ơi anh [A]{lead: 0:2:3 2:1:0 4:3:2 6:2:0}bạn mình [Em]{lead: 0:1:0 4:1:0 6:1:0}ơi,
+Ơi anh [Em]{lead: 0:2:3 2:1:0 4:3:2 6:2:0}bạn mình [Em]{lead: 0:1:0}ơi.
+[Em]{lead: 0:1:0 2:1:0 4:1:0 6:1:0 7:2:3}Chim ơi chim xa [Em]{lead: 0:2:0 6:2:0}rừng,
+Thì [Em]{lead: 0:1:0 2:1:0 4:1:3 6:1:0 7:1:3h}chim thương núi nhớ [Em]{lead: 0:1:0}non.
+[Em]{lead: 0:2:0 2:1:0 4:2:2 6:2:0p}Người cách xa [A]{lead: 0:3:2 4:3:0p}người,
+[A]{lead: 0:2:0 2:1:0 4:2:2 6:2:0p}người cách xa [A]{lead: 0:3:2 4:1:0 6:1:0}người.
+Ôi đâu [A]{lead: 0:2:3 2:1:0 4:3:2 6:2:0}còn có gì buồn [Em]{lead: 0:1:0 4:1:0 6:1:0}hơn,
+ôi đâu [Em]{lead: 0:2:3 2:1:0 4:3:2 6:2:0}còn có gì buồn [Em]{lead: 0:1:0}hơn.
+
+{section: A′ | name: Lượt 2 | pattern: Bolero 2/4 | bass: tắt}
+[Em]{lead: 0:1:0 4:1:0 6:2:3}Chim Quyên [Em]{lead: 0:2:0}quầy [Em]{lead: 0:1:0 4:1:0 6:1:3h}ăn trái [Em]{lead: 0:1:0}quay
+[Em]{lead: 0:2:0 2:1:0 4:2:2 6:2:0p}nhãn [A]{lead: 0:3:2 4:3:0p}lồng [A]{lead: 0:2:0 2:1:0 4:2:2 6:2:0p}nhãn [A]{lead: 0:3:2 4:1:0 6:1:0}lồng ơi anh [A]{lead: 0:2:3 2:1:0 4:3:2 6:2:0}bạn mình [Em]{lead: 0:1:0 4:1:0 6:1:0}ơi,
+Ơi anh [Em]{lead: 0:2:3 2:1:0 4:3:2 6:2:0}bạn mình [Em]{lead: 0:1:0}ơi.
+[Em]{lead: 0:1:0 2:1:0 4:1:0 6:1:0 7:2:3}Chim ơi chim xa [Em]{lead: 0:2:0 6:2:0}rừng,
+Thì [Em]{lead: 0:1:0 2:1:0 4:1:3 6:1:0 7:1:3h}chim thương núi nhớ [Em]{lead: 0:1:0}non.
+[Em]{lead: 0:2:0 2:1:0 4:2:2 6:2:0p}Người cách xa [A]{lead: 0:3:2 4:3:0p}người,
+[A]{lead: 0:2:0 2:1:0 4:2:2 6:2:0p}người cách xa [A]{lead: 0:3:2 4:1:0 6:1:0}người.
+Ôi đâu [A]{lead: 0:2:3 2:1:0 4:3:2 6:2:0}còn có gì buồn [Em]{lead: 0:1:0 4:1:0 6:1:0}hơn,
+ôi đâu [Em]{lead: 0:2:3 2:1:0 4:3:2 6:2:0}còn có gì buồn [Em]{lead: 0:1:0}hơn.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[Em]
+
+{form: Dạo, A, A′, Kết}

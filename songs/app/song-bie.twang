@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Sòng Bié (送別 – Tiễn biệt)}
+{artist: John P. Ordway – Lý Thúc Đồng (李叔同)}
+{source: Giai điệu chép từ bản nhạc trong zh.wikisource.org/wiki/送別_(李叔同) (Đô trưởng 4/4, 16 ô), đọc như sheet guitar, thế phím 0–3; nhạc gốc "Dreaming of Home and Mother" của John P. Ordway (1824–1880, in 1868), lời Hán văn của Lý Thúc Đồng / 李叔同 (Hoằng Nhất, 1880–1942), công bố 1915 – nhạc và lời hết bảo hộ; lượt 1 khổ 1, lượt 2 khổ 2; Hanyu pinyin tự chuyển (綠, 縷 viết "lü" không dấu thanh vì font app thiếu chữ ǚ); hợp âm tự đặt. Thay cho "Mò Lì Huā" (lời phổ biến là bản soạn lại 1957)}
+{key: C}
+{tempo: 76}
+
+{section: Dạo | pattern: rai_ballad | bass: tắt}
+[C]{lead: 0:3:0 4:4:2 6:3:0 8:2:1 14:2:0} [F C]{lead: 0:3:2 4:2:1 8:3:0} [G7]{lead: 0:3:0 4:4:0 6:4:2 8:4:3 14:5:2} [C]{lead: 0:5:3}
+
+{section: A | name: Lượt 1 | pattern: rai_ballad | bass: tắt}
+[C]{lead: 0:3:0 4:4:2 6:3:0 8:2:1}Cháng tíng wài, [F C]{lead: 0:3:2 4:2:1 8:3:0}gǔ dào biān, [C]{lead: 0:3:0 4:5:3 6:4:0 8:4:2 12:4:0 14:5:3}fāng cǎo bì lián [G]{lead: 0:4:0}tiān.
+[C]{lead: 0:3:0 4:4:2 6:3:0 8:2:1 14:2:0}Wǎn fēng fú liǔ [F C]{lead: 0:3:2 4:2:1 8:3:0}dí shēng cán, [G7]{lead: 0:3:0 4:4:0 6:4:2 8:4:3 14:5:2}xī yáng shān wài [C]{lead: 0:5:3}shān.
+[F]{lead: 0:3:2 4:2:1 8:2:1}Tiān zhī yá, [G C]{lead: 0:2:0 4:3:2 6:2:0 8:2:1}dì zhī jiǎo, [F C]{lead: 0:3:2 2:2:0 4:2:1 6:3:2 8:3:2 10:3:0 12:4:2 14:5:3}zhī jiāo bàn líng [G]{lead: 0:4:0}luò.
+[C]{lead: 0:3:0 4:4:2 6:3:0 8:2:1 14:2:0}Yì piáo zhuó jiǔ [F C]{lead: 0:3:2 4:2:1 8:3:0}jìn yú huān, [G7]{lead: 0:3:0 4:4:0 6:4:2 8:4:3 14:5:2}jīn xiāo bié mèng [C]{lead: 0:5:3}hán.
+
+{section: A′ | name: Lượt 2 | pattern: rai_ballad_2 | bass: tắt}
+[C]{lead: 0:3:0 4:4:2 6:3:0 8:2:1}Cǎo bì sè, [F C]{lead: 0:3:2 4:2:1 8:3:0}shuǐ lü bō, [C]{lead: 0:3:0 4:5:3 6:4:0 8:4:2 12:4:0 14:5:3}nán pǔ shāng rú [G]{lead: 0:4:0}hé.
+[C]{lead: 0:3:0 4:4:2 6:3:0 8:2:1 14:2:0}Rén shēng nán dé [F C]{lead: 0:3:2 4:2:1 8:3:0}shì huān jù, [G7]{lead: 0:3:0 4:4:0 6:4:2 8:4:3 14:5:2}wéi yǒu bié lí [C]{lead: 0:5:3}duō.
+[F]{lead: 0:3:2 4:2:1 8:2:1}Qíng qiān lü, [G C]{lead: 0:2:0 4:3:2 6:2:0 8:2:1}jiǔ yì bēi, [F C]{lead: 0:3:2 2:2:0 4:2:1 6:3:2 8:3:2 10:3:0 12:4:2 14:5:3}shēng shēng lí dí [G]{lead: 0:4:0}cuī.
+[C]{lead: 0:3:0 4:4:2 6:3:0 8:2:1 14:2:0}Wèn jūn cǐ qù [F C]{lead: 0:3:2 4:2:1 8:3:0}jǐ shí huán, [G7]{lead: 0:3:0 4:4:0 6:4:2 8:4:3 14:5:2}lái shí mò pái [C]{lead: 0:5:3}huái.
+
+{section: Kết | pattern: rai_ballad | bass: tắt}
+[C]{lead: 0:5:3 0:4:2 0:3:0 0:2:1 0:1:0}
+
+{form: Dạo, A, A′, Kết}

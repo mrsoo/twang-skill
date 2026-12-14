@@ -1,0 +1,21 @@
+{twang: 1}
+{title: Sarabande, HWV 437 (Sarabande của Handel)}
+{artist: George Frideric Handel}
+{source: Handel (†1759), Suite Rê thứ HWV 437, chương 4 Sarabande, in lần đầu trong "Suites de pièces pour le clavecin, second volume" (Walsh, London, 1733) (hết bảo hộ). Tự đọc và chép chủ đề 16 ô (bỏ hai biến tấu) từ chính bản in 1733: bản quét của Royal College of Music trên archive.org/details/h321-images (trang 27 của tập hai); không dùng bản chuyển soạn nào. Tự chuyển cho guitar: dịch xuống quãng 4 sang La thứ (Rê thứ thành La thứ) cho vừa thế bấm đầu cần; giữ giai điệu bè trên và một nốt bè dưới của tay phải, bè trầm tay trái, bỏ bớt nốt giữa trong các hợp âm dày; bè trầm thấp hơn Mi trầm nâng một quãng tám (nên mất bước nhảy quãng tám ở ô 1, 5, 9, 16), ô 7 bè trầm nâng một quãng tám cho dễ bấm; nhịp 3/2 ghi thành 3/4 (một phách app = một nốt trắng gốc); hợp âm theo hoà âm bản gốc}
+{key: Am}
+{tempo: 50}
+{one guitar: yes}
+
+{section: A | name: Chủ đề, câu 1 | pattern: Valse rải | bass: tắt}
+[Am]{lead: 0:2:1 0:3:2 0:4:2 0:5:0 4:2:1 4:3:2 4:4:2 10:2:3 10:3:4} [E]{lead: 0:2:0 0:3:1 0:4:2 0:6:0 4:2:0 4:3:1 4:4:2 6:6:1 8:6:0 10:4:0}
+[C]{lead: 0:1:0 0:2:1 0:5:3 4:1:0 4:2:1 4:5:3 10:1:1 10:2:3} [G A7]{lead: 0:2:3 0:3:4 0:6:3 4:2:3 4:3:4 6:6:3 8:6:1 10:1:0 10:2:2 10:6:0}
+[Dm]{lead: 0:1:1 0:2:3 0:4:0 4:1:1 4:2:3 4:4:0 8:4:0 10:1:3 10:2:5} [Am G]{lead: 0:1:0 0:2:1 0:5:0 4:1:0 4:2:1 4:5:0 10:1:0 10:6:3}
+[F]{lead: 0:1:5 0:2:5 0:4:3 4:1:5 4:2:3 4:4:3 10:1:7} [E]{lead: 0:1:4 0:2:5 0:4:2 4:1:4 4:2:5 4:6:0 6:4:0 8:5:3 10:5:2}
+
+{section: B | name: Chủ đề, câu 2 | pattern: Valse rải | bass: tắt}
+[Am]{lead: 0:2:1 0:3:2 0:4:2 0:5:0 4:2:1 4:3:2 4:4:2 4:5:0 10:2:3 10:3:4} [E]{lead: 0:2:0 0:3:1 0:4:2 0:6:0 4:2:0 4:3:1 4:4:2 6:6:1 8:6:0 10:4:0}
+[C]{lead: 0:1:0 0:2:1 0:5:3 4:1:0 4:2:1 4:5:3 10:1:1 10:2:3} [G A7]{lead: 0:2:3 0:3:4 0:6:3 4:2:3 4:3:4 6:6:3 8:6:1 10:1:0 10:2:2 10:6:0}
+[Dm G7]{lead: 0:1:1 0:2:3 0:4:0 2:4:0 4:1:1 4:2:3 4:5:2 6:4:0 8:6:3 10:1:3 10:5:2} [C E7]{lead: 0:1:0 0:2:1 0:5:3 6:1:0 6:5:0 8:1:5 8:4:3 10:1:4}
+[Dm E]{lead: 0:1:5 0:4:0 2:1:7 4:1:8 4:5:7 8:1:7 8:6:0 10:1:5} [Am]{lead: 0:1:5 0:2:5 0:5:0 4:1:5 4:2:5 4:5:0}
+
+{form: A, B, A, B}

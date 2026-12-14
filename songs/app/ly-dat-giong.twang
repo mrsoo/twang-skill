@@ -1,0 +1,38 @@
+{twang: 1}
+{title: Lý đất giồng}
+{artist: Dân ca Nam Bộ}
+{source: Còn gọi Lý tình tang. Giai điệu và lời chép từ sheet vnguitar.net/threads/ly-dat-giong-dan-ca-nam-bo.10417/ (ảnh vnguitar.net/attachments/ly-dat-giong-png.11500/, 2/4, 30 ô). Giữ tông gốc Mi thứ (hoá biểu 2 thăng, ngũ cung kết Mi). Hợp âm tự đặt (sheet chỉ có giai điệu; hopamchuan.com/song/5027 ghi Am, điệu Ballad — tham khảo). Sheet không ghi tempo, chọn 80. Bài ngắn nên hát 2 lượt cùng lời, lượt 2 đổi sang quạt}
+{key: Em}
+{tempo: 80}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[Em B7]{lead: 0:5:2 2:4:0 4:4:4 5:4:2p 6:4:4 7:3:2} [Em]{lead: 0:4:2}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[Em]{lead: 0:2:0 6:3:2}Trên đất [D]{lead: 0:4:4 2:4:2 4:4:4 6:3:2}giồng mình trồng khoai [Em]{lead: 0:2:0}lang,
+[Em]{lead: 0:2:0 6:3:2}Trên đất [D]{lead: 0:4:4 2:4:2 4:4:4 6:3:2}giồng mình trồng dưa [Em]{lead: 0:2:0 4:2:0 5:2:3h}gang.
+Hỡi [G]{lead: 0:2:0 4:2:0 6:2:3h}cô gánh [G]{lead: 0:2:3 4:4:0}nước đường [D]{lead: 0:3:2 6:4:0}xa,
+còn [Am]{lead: 0:3:2 4:3:2 6:3:4 7:3:2p}bao bao gánh [B7]{lead: 0:4:4 2:2:0 6:4:4}nữa, để [Em]{lead: 0:4:2 2:4:0p 4:4:2 6:4:4}qua qua gánh [G]{lead: 0:5:2 6:4:0}dùm.
+Tang [Em B7]{lead: 0:5:2 2:4:0 4:4:4 5:4:2p 6:4:4 7:3:2}tình tang tính tính [Em]{lead: 0:4:2}tang.
+[Em]{lead: 0:2:0 6:3:2}Tang tính [D]{lead: 0:4:4 2:4:2 4:4:4 6:3:2}tình là tang tính [Em]{lead: 0:2:0}tang,
+[G]{lead: 0:2:0 6:3:2}tang tính [D]{lead: 0:4:4 2:4:2 4:4:4 6:3:2}tình là tang tính [Em]{lead: 0:2:0 4:2:0 5:2:3h}tang.
+Tủi [G]{lead: 0:2:0 4:2:0}thân con [Em]{lead: 0:2:0 2:2:3h 4:2:0}khỉ ở [G]{lead: 0:4:0 6:2:0}lùm,
+cuốc [D]{lead: 0:3:2 2:4:0 6:3:2}không mà lo, [B7]{lead: 0:3:2 2:3:4h 6:4:4}cuốc lo [G]{lead: 0:5:2 2:4:0 4:5:2 6:4:0}dùm lo dùm người [Em]{lead: 0:4:2 6:4:0}ta.
+Tang [Em B7]{lead: 0:5:2 2:4:0 4:4:4 5:4:2p 6:4:4 7:3:2}tình tang tính tính [Em]{lead: 0:4:2}tang.
+
+{section: A′ | name: Lượt 2 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[Em]{lead: 0:2:0 6:3:2}Trên đất [D]{lead: 0:4:4 2:4:2 4:4:4 6:3:2}giồng mình trồng khoai [Em]{lead: 0:2:0}lang,
+[Em]{lead: 0:2:0 6:3:2}Trên đất [D]{lead: 0:4:4 2:4:2 4:4:4 6:3:2}giồng mình trồng dưa [Em]{lead: 0:2:0 4:2:0 5:2:3h}gang.
+Hỡi [G]{lead: 0:2:0 4:2:0 6:2:3h}cô gánh [G]{lead: 0:2:3 4:4:0}nước đường [D]{lead: 0:3:2 6:4:0}xa,
+còn [Am]{lead: 0:3:2 4:3:2 6:3:4 7:3:2p}bao bao gánh [B7]{lead: 0:4:4 2:2:0 6:4:4}nữa, để [Em]{lead: 0:4:2 2:4:0p 4:4:2 6:4:4}qua qua gánh [G]{lead: 0:5:2 6:4:0}dùm.
+Tang [Em B7]{lead: 0:5:2 2:4:0 4:4:4 5:4:2p 6:4:4 7:3:2}tình tang tính tính [Em]{lead: 0:4:2}tang.
+[Em]{lead: 0:2:0 6:3:2}Tang tính [D]{lead: 0:4:4 2:4:2 4:4:4 6:3:2}tình là tang tính [Em]{lead: 0:2:0}tang,
+[G]{lead: 0:2:0 6:3:2}tang tính [D]{lead: 0:4:4 2:4:2 4:4:4 6:3:2}tình là tang tính [Em]{lead: 0:2:0 4:2:0 5:2:3h}tang.
+Tủi [G]{lead: 0:2:0 4:2:0}thân con [Em]{lead: 0:2:0 2:2:3h 4:2:0}khỉ ở [G]{lead: 0:4:0 6:2:0}lùm,
+cuốc [D]{lead: 0:3:2 2:4:0 6:3:2}không mà lo, [B7]{lead: 0:3:2 2:3:4h 6:4:4}cuốc lo [G]{lead: 0:5:2 2:4:0 4:5:2 6:4:0}dùm lo dùm người [Em]{lead: 0:4:2 6:4:0}ta.
+Tang [Em B7]{lead: 0:5:2 2:4:0 4:4:4 5:4:2p 6:4:4 7:3:2}tình tang tính tính [Em]{lead: 0:4:2}tang.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[Em]{lead: 0:4:2 0:6:0}
+
+{form: Dạo, A, A′, Kết}

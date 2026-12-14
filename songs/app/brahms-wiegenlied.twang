@@ -1,0 +1,30 @@
+{twang: 1}
+{title: Wiegenlied – Guten Abend, gut' Nacht (Brahms' Lullaby)}
+{artist: Johannes Brahms (nhạc) · lời dân gian Đức}
+{source: Giai điệu theo bản ký âm Brahms op. 49 số 4 trên de.wikipedia.org/wiki/Guten_Abend,_gut’_Nacht (Mi giáng trưởng 3/4), hạ nửa cung sang Rê trưởng cho thế đầu cần, bỏ nốt dựa và nốt hoa mỹ; nhạc J. Brahms (†1897), công bố 1868; lời khổ 1 dân gian (Des Knaben Wunderhorn 1808), khổ 2 của Georg Scherer (†1909, in 1849, bản Brahms dùng) theo cùng trang; hết bảo hộ; không dùng lời Anh "Lullaby and goodnight"; hợp âm tự đặt (D, G, A7)}
+{key: D}
+{tempo: 66}
+
+{section: Dạo | pattern: valse_rai | bass: tắt}
+[G]{lead: 0:2:3 8:2:0 10:3:0} [D]{lead: 0:3:2 8:4:4 10:4:0} [A7]{lead: 0:3:0 4:4:4 8:4:2} [D]{lead: 0:4:0 8:4:4 10:4:4}
+
+{section: A | name: Khổ 1 | pattern: valse_rai | bass: tắt}
+Guten [D]{lead: 0:3:2 6:4:4 8:4:4}Abend, gut' [D]{lead: 0:3:2 8:4:4 10:3:2}Nacht,
+mit [A7]{lead: 0:2:3 4:2:2 10:2:0}Rosen be[A7]{lead: 0:2:0 4:3:2 8:4:2 10:4:4}dacht,
+mit [A7]{lead: 0:3:0 4:4:2 8:4:2 10:4:4}Näglein be[A7]{lead: 0:3:0 8:4:2 10:3:0}steckt,
+schlupf [A7]{lead: 0:2:2 2:2:0 4:3:2 8:2:2}unter die [D]{lead: 0:2:3 8:4:0 10:4:0}Deck':
+Morgen [G]{lead: 0:2:3 8:2:0 10:3:0}früh, wenn Gott [D]{lead: 0:3:2 8:4:4 10:4:0}will, wirst du [A7]{lead: 0:3:0 4:3:2 8:2:0}wieder ge[D]{lead: 0:3:2 8:4:0 10:4:0}weckt,
+morgen [G]{lead: 0:2:3 8:2:0 10:3:0}früh, wenn Gott [D]{lead: 0:3:2 8:4:4 10:4:0}will, wirst du [A7]{lead: 0:3:0 4:4:4 8:4:2}wieder ge[D]{lead: 0:4:0 8:4:4 10:4:4}weckt.
+
+{section: A′ | name: Khổ 2 | pattern: valse_rai | bass: tắt}
+Guten [D]{lead: 0:3:2 6:4:4 8:4:4}Abend, gut' [D]{lead: 0:3:2 8:4:4 10:3:2}Nacht,
+von [A7]{lead: 0:2:3 4:2:2 10:2:0}Englein be[A7]{lead: 0:2:0 4:3:2 8:4:2 10:4:4}wacht,
+die [A7]{lead: 0:3:0 4:4:2 8:4:2 10:4:4}zeigen im [A7]{lead: 0:3:0 8:4:2 10:3:0}Traum
+dir [A7]{lead: 0:2:2 2:2:0 4:3:2 8:2:2}Christkindleins [D]{lead: 0:2:3 8:4:0 10:4:0}Baum.
+Schlaf nun [G]{lead: 0:2:3 8:2:0 10:3:0}selig und [D]{lead: 0:3:2 8:4:4 10:4:0}süß, schau im [A7]{lead: 0:3:0 4:3:2 8:2:0}Traum ’s Para[D]{lead: 0:3:2 8:4:0 10:4:0}dies,
+schlaf nun [G]{lead: 0:2:3 8:2:0 10:3:0}selig und [D]{lead: 0:3:2 8:4:4 10:4:0}süß, schau im [A7]{lead: 0:3:0 4:4:4 8:4:2}Traum ’s Para[D]{lead: 0:4:0}dies.
+
+{section: Kết | pattern: valse_rai | bass: tắt}
+[D]{lead: 0:4:0 0:3:2 0:2:3}
+
+{form: Dạo, A, A′, Kết}

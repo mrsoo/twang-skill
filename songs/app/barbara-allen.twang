@@ -1,0 +1,30 @@
+{twang: 1}
+{title: Barbara Allen}
+{artist: Ballad dân gian Anh}
+{source: Giai điệu + lời chép từ bản in "Barbara Allen" (Old English), The National Song Book, C. V. Stanford biên soạn, Boosey, London 1906, trang 10 (Rê trưởng 3/4, "In flowing time"), bản quét archive.org/details/nationalsongbook00stan_0; ballad dân gian khuyết danh (bản in broadside thế kỷ 17, giai điệu có trong Chappell, Popular Music of the Olden Time 1859), Stanford †1924. Hết bảo hộ. Hợp âm tự đặt; dùng lời 1, 2, 4, 5 của bản 1906; thế phím 0–3}
+{key: D}
+{tempo: 100}
+
+{section: Dạo | pattern: Valse rải | bass: tắt}
+[G]{lead: 0:2:3 2:2:0 4:3:0 8:3:2 10:2:0} [D]{lead: 0:3:2 2:4:4 4:4:0 10:4:2} [Bm A7]{lead: 0:4:4 2:3:2 4:2:0 8:3:2} [D]{lead: 0:4:4 2:4:0 10:4:0}
+
+{section: A | name: Lời 1 | pattern: Valse rải | bass: mọi chỗ}
+In [D]{lead: 0:4:4 2:3:0 4:3:2 10:3:0}Scarlet town, where [D]{lead: 0:4:4 2:4:2 4:4:0 10:4:2}I was born, There [D E7]{lead: 0:4:4 2:3:2 4:2:3 8:2:3}was a fair maid [A]{lead: 0:2:2 2:3:2 10:2:2}dwellin', Made
+[G]{lead: 0:2:3 2:2:0 4:3:0 8:3:2 10:2:0}every youth cry [D]{lead: 0:3:2 2:4:4 4:4:0 10:4:2}"Well-a-day," Her [Bm A7]{lead: 0:4:4 2:3:2 4:2:0 8:3:2}name was Barb'ra [D]{lead: 0:4:4 2:4:0 10:4:0}Allen. All
+
+{section: A′ | name: Lời 2 | pattern: Valse | bass: mọi chỗ}
+[D]{lead: 0:4:4 2:3:0 4:3:2 10:3:0}in the merry [D]{lead: 0:4:4 2:4:2 4:4:0 10:4:2}month of May, When [D E7]{lead: 0:4:4 2:3:2 4:2:3 8:2:3}green buds they were [A]{lead: 0:2:2 2:3:2 10:2:2}swellin', Young
+[G]{lead: 0:2:3 2:2:0 4:3:0 8:3:2 10:2:0}Jemmy Grove on his [D]{lead: 0:3:2 2:4:4 4:4:0 10:4:2}death-bed lay, For [Bm A7]{lead: 0:4:4 2:3:2 4:2:0 8:3:2}love of Barb'ra [D]{lead: 0:4:4 2:4:0 10:4:0}Allen. So
+
+{section: A″ | name: Lời 3 | pattern: Valse rải | bass: mọi chỗ}
+[D]{lead: 0:4:4 2:3:0 4:3:2 10:3:0}slowly, slowly [D]{lead: 0:4:4 2:4:2 4:4:0 10:4:2}she came up, And [D E7]{lead: 0:4:4 2:3:2 4:2:3 8:2:3}slowly she came [A]{lead: 0:2:2 2:3:2 10:2:2}nigh him; And
+[G]{lead: 0:2:3 2:2:0 4:3:0 8:3:2 10:2:0}all she said, when there [D]{lead: 0:3:2 2:4:4 4:4:0 10:4:2}she came, "Young man, [Bm A7]{lead: 0:4:4 2:3:2 4:2:0 8:3:2}I think you're [D]{lead: 0:4:4 2:4:0 10:4:0}dying." When
+
+{section: B | name: Lời 4 | pattern: Valse | bass: mọi chỗ}
+[D]{lead: 0:4:4 2:3:0 4:3:2 10:3:0}he was dead and [D]{lead: 0:4:4 2:4:2 4:4:0 10:4:2}laid in grave, Her [D E7]{lead: 0:4:4 2:3:2 4:2:3 8:2:3}heart was struck with [A]{lead: 0:2:2 2:3:2 10:2:2}sorrow; "O
+[G]{lead: 0:2:3 2:2:0 4:3:0 8:3:2 10:2:0}mother, mother, make [D]{lead: 0:3:2 2:4:4 4:4:0 10:4:2}my bed, For [Bm A7]{lead: 0:4:4 2:3:2 4:2:0 8:3:2}I shall die to-[D]{lead: 0:4:4 2:4:0}morrow."
+
+{section: Kết | pattern: Valse rải | bass: tắt}
+[D]
+
+{form: Dạo, A, A′, A″, B, Kết}

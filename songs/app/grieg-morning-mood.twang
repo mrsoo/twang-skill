@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Morgenstemning (Morning Mood – Buổi sáng)}
+{artist: Edvard Grieg}
+{source: Grieg (†1907), Peer Gynt Suite số 1 Op. 46 số 1 "Morgenstemning" (nhạc cho kịch 1875, tổ khúc in 1888), hết bảo hộ. Chép từ bản piano do chính Grieg chuyển soạn, in Schirmer 1899/1900 (L. Oesterle duyệt) archive.org/details/31761045200615, trang 3; tự chuyển cho guitar, không dùng bản chuyển soạn guitar nào. Đã chép: ô 1–12 (sáo ở Mi trưởng, oboe đáp, sáo sang Sol thăng trưởng); đoạn Kết nhắc lại ô 1–4 (lựa chọn chuyển soạn để khép bài ở giọng chủ), ô 4 ngân dài và một ô hợp âm kết tự thêm; bỏ ô 13 trở đi. Hạ Mi trưởng xuống Đô trưởng (Sol thăng trưởng thành Mi trưởng), giai điệu hạ một quãng tám theo cao độ guitar, riêng câu oboe đáp (ô 5–8, bản gốc thấp hơn một quãng tám) giữ cùng vùng tiếng với sáo; bỏ nốt láy; đệm gọn: nốt trầm và một nốt đôi hợp âm thay cho hợp âm rải của piano; hợp âm tự đặt theo bè trái}
+{key: C}
+{tempo: 60}
+{one guitar: yes}
+
+{section: A | name: Sáo: chủ đề | pattern: rai_68 | bass: tắt}
+[C]{lead: 0:1:3 0:5:3 2:1:0 4:2:3 6:2:1 6:3:0 6:4:2 8:2:3 10:1:0} [C]{lead: 0:1:3 0:5:3 2:1:0 4:2:3 6:2:1 6:3:0 6:4:2 8:2:3 9:1:0 10:2:3 11:1:0}
+[C F]{lead: 0:1:3 0:5:3 2:1:0 2:3:0 2:4:2 4:1:3 6:1:5 6:6:1 8:1:0 8:3:2 8:4:3 10:1:5} [C G7]{lead: 0:1:3 0:5:3 2:1:0 2:3:0 2:4:2 4:2:3 6:2:1 6:6:3 8:3:4 8:4:3}
+
+{section: A′ | name: Kèn oboe đáp | pattern: rai_68 | bass: tắt}
+[Am]{lead: 0:1:3 0:5:0 2:1:0 4:2:3 6:2:1 6:3:2 6:4:2 8:2:3 10:1:0} [Am]{lead: 0:1:3 0:5:0 2:1:0 4:2:3 6:2:1 6:3:2 6:4:2 8:2:3 9:1:0 10:2:3 11:1:0}
+[Am Dm]{lead: 0:1:3 0:5:0 2:1:0 2:3:2 2:4:2 4:1:3 6:1:5 6:4:0 8:1:0 8:3:2 8:4:3 10:1:5} [B7 E]{lead: 0:1:7 0:6:7 2:2:9 2:4:7 2:5:9 4:2:7 6:1:0 6:6:0 8:2:0 8:4:6}
+
+{section: B | name: Sáo: chuyển giọng | pattern: rai_68 | bass: tắt}
+[E]{lead: 0:1:7 0:6:0 2:1:4 4:2:7 6:1:0 6:3:4 6:4:6 8:2:7 10:1:4} [E]{lead: 0:1:7 0:6:0 2:1:4 4:2:7 6:1:0 6:3:4 6:4:6 8:2:7 9:1:4 10:2:7 11:1:4}
+[E A]{lead: 0:1:7 0:6:0 2:2:9 2:5:7 4:1:7 6:1:9 6:5:0 8:2:9 8:3:6 8:4:7 10:1:9} [E B7]{lead: 0:1:7 0:6:0 2:2:9 2:5:7 4:2:7 6:1:0 6:6:7 8:4:7 8:5:9}
+
+{section: Kết | name: Kết | pattern: rai_68 | bass: tắt}
+[C]{lead: 0:1:3 0:5:3 2:1:0 4:2:3 6:2:1 6:3:0 6:4:2 8:2:3 10:1:0} [C]{lead: 0:1:3 0:5:3 2:1:0 4:2:3 6:2:1 6:3:0 6:4:2 8:2:3 9:1:0 10:2:3 11:1:0}
+[C F]{lead: 0:1:3 0:5:3 2:1:0 2:3:0 2:4:2 4:1:3 6:1:5 6:6:1 8:1:0 8:3:2 8:4:3 10:1:5} [C G7]{lead: 0:1:3 0:5:3 2:1:0 2:3:0 2:4:2 4:2:3 6:2:1 6:6:3 8:3:4 8:4:3}
+[C]{lead: 0:2:1 0:5:3 2:3:0 2:4:2}
+
+{form: A, A′, B, Kết}

@@ -1,0 +1,32 @@
+{twang: 1}
+{title: Träumerei (Mơ mộng)}
+{artist: Robert Schumann}
+{source: Schumann (†1856), Kinderszenen Op. 15 số 7 "Träumerei", in 1839, hết bảo hộ. Chép đủ 24 ô (ô 1–8 lặp lại) từ bản LilyPond mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No07 (public domain); tự chuyển cho guitar, không dùng bản chuyển soạn nào. Hạ Fa trưởng xuống Mi trưởng (bè trầm Fa thành Mi dây buông); tay phải hạ thêm một quãng tám theo cao độ guitar, tay trái giữ cao độ (nốt dưới Mi trầm nâng một quãng tám: ô 13, ô cuối). Giữ giai điệu và bè trầm, chỉ giữ một bè giữa (tenor) ở chỗ đàn được; bỏ phần lớn bè giữa tay phải và hợp âm rải, bỏ nốt hoa mỹ; ô 4 bỏ hợp âm Đô–Mi–Sol tay phải, ô 12 bỏ bè tenor để không cắt giai điệu, ô cuối gọn lại thành Đô 7 → Fa (Si 7 → Mi sau khi chuyển giọng); nhịp lấy đà ghi trong ô đầu (12 bước nghỉ); hợp âm tự đặt theo bè trầm}
+{key: E}
+{tempo: 66}
+{one guitar: yes}
+
+{section: Dạo | name: Nhịp lấy đà | pattern: Rải Ballad | bass: tắt}
+[-]{lead: 12:5:2}
+
+{section: A | name: Chủ đề | pattern: Rải Ballad | bass: tắt}
+[E]{lead: 0:4:2 0:6:0 4:3:1 10:4:1 12:4:2 14:3:1} [A]{lead: 0:2:0 2:1:0 4:1:0 4:4:2 4:5:0 12:2:4 12:3:4 14:2:2 14:3:2}
+[E B]{lead: 0:2:0 0:3:1 0:5:2 2:1:0 4:3:2 4:4:4 6:3:1 8:3:2 8:4:4 10:2:2 12:4:2 12:6:4 14:4:4 14:5:2} [E B7]{lead: 0:3:1 0:4:2 2:2:0 4:4:4 4:5:2 6:5:4 8:5:2 10:5:0 12:6:2 14:6:4}
+[E]{lead: 0:4:2 0:6:0 4:3:1 10:4:1 12:4:2 14:3:1} [G#7]{lead: 0:2:0 2:1:4 4:1:4 4:4:4 4:5:3 10:1:2 12:1:0 14:2:4}
+[C#m F#m]{lead: 0:1:0 0:5:4 2:1:4 4:2:2 6:1:0 6:4:2 8:2:4 8:4:4 14:2:3 14:3:1} [F#7 B7]{lead: 0:2:2 0:3:3 0:6:2 4:2:4 4:3:1 6:3:3 8:2:0 8:5:2 10:5:4 12:5:0 14:5:2 14:6:2}
+
+{section: B | name: Đoạn giữa | pattern: Rải Ballad | bass: tắt}
+[E]{lead: 0:4:2 0:6:0 4:3:1 10:4:1 12:4:2 14:3:1} [C#7]{lead: 0:2:0 2:2:3 2:5:2 4:2:3 4:4:3 4:5:4 6:3:1 12:2:2 14:2:0}
+[F#m C#7]{lead: 0:3:2 0:6:2 2:2:2 6:3:1 6:4:3 6:5:2 8:3:2 8:5:4 14:3:1 14:4:0} [F#m B7]{lead: 0:4:4 0:5:4 6:5:4 12:6:2 14:4:2 14:6:4}
+[A]{lead: 0:3:2 0:5:0 4:4:2 10:3:1 12:3:2 14:2:2} [G#7]{lead: 0:1:0 2:1:5 2:6:2 4:1:5 4:3:5 4:6:4 6:2:4 12:1:4 14:1:2}
+[C#m G#7]{lead: 0:1:0 0:5:4 2:1:4 6:2:4 6:6:2 8:1:0 8:6:4 14:2:4 14:5:0} [C#m B7]{lead: 0:2:2 0:6:4 6:3:1 6:5:0 8:5:4 12:4:4 12:5:2 14:5:2}
+
+{section: A′ | name: Chủ đề trở lại | pattern: Rải Ballad | bass: tắt}
+[E]{lead: 0:4:2 0:6:0 4:3:1 10:4:1 12:4:2 14:3:1} [A]{lead: 0:2:0 2:1:0 4:1:0 4:4:2 4:5:0 12:2:4 12:3:4 14:2:2 14:3:2}
+[E B]{lead: 0:2:0 0:3:1 0:5:2 2:1:0 4:3:2 4:4:4 6:3:1 8:3:2 8:4:4 10:2:2 12:4:2 12:6:4 14:4:4 14:5:2} [E B7]{lead: 0:3:1 0:4:2 2:2:0 4:4:4 4:5:2 6:5:4 8:5:2 10:5:0 12:6:2 14:6:4}
+
+{section: Kết | name: Kết | pattern: Rải Ballad | bass: tắt}
+[E]{lead: 0:4:2 0:6:0 4:3:1 10:4:1 12:4:2 14:3:1} [F#7]{lead: 0:2:0 2:1:4 4:1:4 4:2:2 4:5:1 4:6:2 10:1:2 12:1:0}
+[E B]{lead: 0:2:0 0:3:1 0:5:2 2:1:0 4:3:2 4:4:4 6:3:1 8:3:2 8:4:4 10:2:2 12:4:4 12:5:0 14:3:1 14:5:4} [B7 E]{lead: 0:3:2 0:4:4 0:5:2 2:2:2 4:5:4 6:4:1 8:3:1 8:4:2 8:6:0}
+
+{form: Dạo, A x2, B, A′, Kết}

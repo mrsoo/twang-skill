@@ -1,0 +1,28 @@
+{twang: 1}
+{title: Lý cây xanh}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu và hợp âm C/F chép từ sheet vnguitar.net (vnguitar.net/threads/ly-cay-xanh-dan-ca-nam-bo.6682/, bản PDF ly-cay-xanh-pdf.12324, 2/4 tempo 105, giọng Đô kết Sol); Dạo lấy 5 ô dạo + nốt "Cái" của bản PDF ly-cay-xanh-pdf.12325 (bỏ 3 ô dạo của bản 12324); chỉ lời 1 truyền thống; giữ nguyên cao độ (nốt nằm thế đầu cần, Dạo ở thế 3–5); thêm G ở hai chữ "lo" (tham khảo hopamchuan.com/song/47724); bỏ dấu luyến}
+{key: C}
+{tempo: 105}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[C]{lead: 6:1:5} [C]{lead: 0:1:3 2:1:5 4:1:3 6:1:5} [C]{lead: 0:1:3 2:1:5 4:1:3 6:1:5} [G]{lead: 0:1:0 2:1:3 4:1:0 6:2:3} [C]{lead: 0:2:1 4:2:1 4:5:3 6:2:1 6:5:3}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[C]{lead: 0:2:1 0:5:3 6:3:2}Cái [C]{lead: 0:3:0 4:3:0}cây xanh [C]{lead: 0:3:0 6:4:2}xanh thì [F]{lead: 0:2:1 4:3:2}lá cũng [C]{lead: 0:3:0 6:3:0}xanh,
+chim [C]{lead: 0:4:2 2:3:0 4:4:2 6:4:0}đậu trên [C]{lead: 0:5:3 6:3:0}cành,
+chim [F]{lead: 0:2:1 4:3:2 6:3:0 7:3:2}hót líu [G]{lead: 0:3:0 6:3:2}lo,
+líu [C]{lead: 0:3:0 2:4:2 4:3:0 6:3:2}lo là líu [G]{lead: 0:3:0 6:3:2}lo,
+líu [C]{lead: 0:3:0 2:4:2 4:3:0 6:3:2}lo là líu [C]{lead: 0:3:0 6:3:2}lo. Cái
+
+{section: A′ | name: Lượt 2 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[C]{lead: 0:3:0 4:3:0}cây xanh [C]{lead: 0:3:0 6:4:2}xanh thì [F]{lead: 0:2:1 4:3:2}lá cũng [C]{lead: 0:3:0 6:3:0}xanh,
+chim [C]{lead: 0:4:2 2:3:0 4:4:2 6:4:0}đậu trên [C]{lead: 0:5:3 6:3:0}cành,
+chim [F]{lead: 0:2:1 4:3:2 6:3:0 7:3:2}hót líu [G]{lead: 0:3:0 6:3:2}lo,
+líu [C]{lead: 0:3:0 2:4:2 4:3:0 6:3:2}lo là líu [G]{lead: 0:3:0 6:3:2}lo,
+líu [C]{lead: 0:3:0 2:4:2 4:3:0 6:3:2}lo là líu [C]{lead: 0:3:0}lo.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[C]
+
+{form: Dạo, A, A′, Kết}

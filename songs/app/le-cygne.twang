@@ -1,0 +1,31 @@
+{twang: 1}
+{title: Le Cygne (Thiên nga)}
+{artist: Camille Saint-Saëns}
+{source: Saint-Saëns, Le Carnaval des animaux, XIII. Le Cygne (soạn 1886; bản cello và piano in riêng năm 1887 tại Durand & Schoenewerk, D.S. 3767; cả tập in 1922; Saint-Saëns †1921, hết bảo hộ). Tự chuyển cho guitar từ bản in gốc 1887 (ảnh quét BnF Gallica bpt6k319529z trên Wikimedia Commons, commons.wikimedia.org/wiki/File:Le_Cygne,_extrait_du_Carnaval_des_animaux…_bpt6k319529z_(03_of_12).jpg và các trang 07–09); không dùng bản chuyển soạn guitar nào. Chép đủ 28 ô: giai điệu cello giữ đúng cao độ thật, giọng Sol trưởng như gốc; bè trầm lấy nốt đầu mỗi nửa ô của tay trái piano; bỏ chuỗi rải móc kép tay phải (để điệu đệm của app đàn thay), ô 1 lấy dòng rải tay trái làm dạo, ô 28 thành hợp âm Sol ngân. Nhịp 6/4 tách thành hai ô 3/4 (mỗi nửa ô gốc một ô app). Hợp âm tự đặt theo bè trầm và tay phải piano, đọc từ ảnh quét nên một số hợp âm (ô 7, 12, 13, 25) là ước lượng}
+{key: G}
+{tempo: 66}
+{one guitar: yes}
+
+{section: Dạo | name: Mở đầu | pattern: Valse rải | bass: tắt}
+[G]{lead: 0:6:3 2:4:0 4:2:0 6:4:0 8:3:0 10:4:0} [G]{lead: 0:6:3 2:4:0 4:2:0 6:4:0 8:3:0 10:4:0}
+{section: A | name: Câu 1 | pattern: Valse rải | bass: tắt}
+[G]{lead: 0:1:3 0:6:3 4:1:2 8:2:0} [G]{lead: 0:1:0 0:6:3 4:2:3 8:3:0} [Am7]{lead: 0:3:2 0:6:3 10:2:0} [Am7]{lead: 0:2:1 0:6:3}
+[Am7]{lead: 0:4:2 0:6:3 8:4:4 10:3:0} [D7]{lead: 0:3:2 0:6:3 2:2:0 4:2:1 6:2:3 8:1:0 10:1:2} [G]{lead: 0:1:7 0:6:3} [G]{lead: 0:6:3}
+{section: A′ | name: Câu 2 (sang Si thứ) | pattern: Valse rải | bass: tắt}
+[G]{lead: 0:1:3 0:6:3 4:1:2 8:2:0} [G]{lead: 0:1:0 0:6:3 4:2:3 8:3:0} [C#dim]{lead: 0:3:3 0:6:3 10:2:0} [C#dim]{lead: 0:2:2 0:6:3}
+[Bm]{lead: 0:4:4 0:6:2 6:3:1 8:3:3 10:3:4} [F#7]{lead: 0:3:6 2:2:3 4:2:5 6:2:7 8:1:4 10:1:6} [Bm]{lead: 0:1:10 0:6:7} [Bm]{lead: 0:6:7}
+{section: B | name: Đoạn giữa | pattern: Valse rải | bass: tắt}
+[G]{lead: 0:1:10 0:6:7 4:1:7 8:2:8} [C#dim]{lead: 0:2:5 0:6:6 4:2:7 8:2:8} [D7]{lead: 0:2:3 0:5:0 10:1:0} [D7]{lead: 0:1:2 0:4:0}
+[F]{lead: 0:1:8 0:6:8 4:1:5 8:2:6} [Bb7]{lead: 0:3:7 0:6:6 4:2:5 8:2:6} [C7]{lead: 0:2:1 0:6:3 10:2:3} [C7]{lead: 0:1:0 0:5:3}
+[Fmaj7]{lead: 0:1:0 0:6:1 4:3:2 8:2:0} [Am]{lead: 0:2:1 0:6:0 8:2:3 10:1:0} [D]{lead: 0:1:2 0:4:0} [Am]{lead: 0:1:0 0:6:0}
+[Fmaj7]{lead: 0:1:0 0:6:1 4:3:2 8:2:0} [A]{lead: 0:2:2 0:6:0 8:2:3 10:1:0} [Dm]{lead: 0:1:1 0:4:0} [D7]{lead: 0:1:2 0:5:3}
+{section: A″ | name: Tái hiện | pattern: Valse rải | bass: tắt}
+[G]{lead: 0:1:3 0:6:3 4:1:2 8:2:0} [G]{lead: 0:1:0 0:6:3 4:2:3 8:3:0} [Am7]{lead: 0:3:2 0:6:3 10:2:0} [Am7]{lead: 0:2:1 0:6:3}
+[Am7]{lead: 0:4:2 0:6:3 8:4:4 10:3:0} [D7]{lead: 0:3:2 0:6:3 2:2:0 4:2:1 6:2:3 8:1:0 10:1:2} [G7]{lead: 0:1:7 0:6:3} [E]{lead: 0:6:0}
+{section: Kết | name: Đoạn kết | pattern: Valse rải | bass: tắt}
+[Am]{lead: 0:1:7 0:6:5 4:1:5 8:2:5} [D7]{lead: 0:1:3 0:5:0 4:1:2 8:2:1} [G]{lead: 0:1:0 0:6:3 4:2:3 8:3:0} [C]{lead: 0:3:2 0:5:3 4:2:0 8:3:0}
+[G]{lead: 0:2:0 0:4:0} [G]{lead: 0:2:1 0:4:0 4:2:3 8:2:0} [Em]{lead: 0:1:0 0:6:3} [D7]{lead: 0:1:0 0:4:0 4:1:2 8:2:3}
+[G]{lead: 0:1:3 0:6:3} [G]{lead: 0:6:3} [G]{lead: 0:1:3 0:6:3} [G]{lead: 0:6:3}
+[G]{lead: 0:2:0 0:3:0 0:4:0 0:5:2 0:6:3}
+
+{form: Dạo, A, A′, B, A″, Kết}

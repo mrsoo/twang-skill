@@ -1,0 +1,35 @@
+{twang: 1}
+{title: Early One Morning}
+{artist: Dân ca Anh}
+{source: Giai điệu + lời chép từ bản in "Early One Morning" (Old English), The National Song Book, C. V. Stanford biên soạn, Boosey, London 1906, trang 13 (Mi giáng trưởng 2/4, "Fairly quick"), bản quét archive.org/details/nationalsongbook00stan_0; dân ca Anh khuyết danh (có trong Chappell, Popular Music of the Olden Time 1855–59), Stanford †1924. Hết bảo hộ. Dịch xuống nửa cung sang Rê trưởng cho thế đầu cần; lời 2 và 4 dùng nhịp nốt phụ in sẵn trong bản (móc đơn chấm + móc kép) và nốt đà; hợp âm tự đặt; dùng lời 1, 2, 4}
+{key: D}
+{tempo: 96}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[D]{lead: 0:4:0 2:4:4 4:3:2 7:2:3} [G]{lead: 0:2:3 2:2:0 4:3:2 6:3:0} [D A7]{lead: 0:4:4 2:4:2 4:4:0 6:5:4} [D]{lead: 0:4:0}
+
+{section: A | name: Lời 1 | pattern: Rải 2/4 | bass: mọi chỗ}
+[D]{lead: 0:4:0 4:4:0 6:4:0}Early one [D]{lead: 0:4:0 2:4:4 4:3:2 6:3:2}morning, just [G]{lead: 0:2:0 2:3:0 4:4:2 6:4:0}as the sun was [A]{lead: 0:5:4 2:4:2 4:5:0 6:5:0}rising, I
+[D]{lead: 0:4:0 4:4:0 6:4:0}heard a maid [D]{lead: 0:4:0 2:4:4 4:3:2 6:3:2}sing in the [G A]{lead: 0:2:0 2:3:0 4:4:2 6:5:4}valley be[D]{lead: 0:4:0}low:
+[A7]{lead: 0:4:2 4:4:4 6:3:0}"O don't de[D]{lead: 0:3:2 2:4:4 4:4:0}ceive me,
+[A7]{lead: 0:4:2 4:4:4 6:3:0}O never [D]{lead: 0:3:2 2:4:4 4:4:0}leave me!
+[D]{lead: 0:4:0 2:4:4 4:3:2 7:2:3}How could you [G]{lead: 0:2:3 2:2:0 4:3:2 6:3:0}use a [D A7]{lead: 0:4:4 2:4:2 4:4:0 6:5:4}poor maiden [D]{lead: 0:4:0 6:4:0}so?" Re
+
+{section: A′ | name: Lời 2 | pattern: Quạt 2/4 bùm–chát | bass: mọi chỗ}
+[D]{lead: 0:4:0 3:4:0 4:4:0 6:4:0}member the [D]{lead: 0:4:0 2:4:4 4:3:2 6:3:2}vows that you [G]{lead: 0:2:0 2:3:0 4:4:2 6:4:0}made to your [A]{lead: 0:5:4 2:4:2 4:5:0 6:5:0}Mary, Re
+[D]{lead: 0:4:0 3:4:0 4:4:0 6:4:0}member the [D]{lead: 0:4:0 2:4:4 4:3:2 6:3:2}bow'r where you [G A]{lead: 0:2:0 2:3:0 4:4:2 6:5:4}vowed to be [D]{lead: 0:4:0}true;
+[A7]{lead: 0:4:2 4:4:4 6:3:0}"O don't de[D]{lead: 0:3:2 2:4:4 4:4:0}ceive me,
+[A7]{lead: 0:4:2 4:4:4 6:3:0}O never [D]{lead: 0:3:2 2:4:4 4:4:0}leave me!
+[D]{lead: 0:4:0 2:4:4 4:3:2 7:2:3}How could you [G]{lead: 0:2:3 2:2:0 4:3:2 6:3:0}use a [D A7]{lead: 0:4:4 2:4:2 4:4:0 6:5:4}poor maiden [D]{lead: 0:4:0 6:4:0}so?" Thus
+
+{section: A″ | name: Lời 3 | pattern: Rải 2/4 | bass: mọi chỗ}
+[D]{lead: 0:4:0 3:4:0 4:4:0 6:4:0}sung the poor [D]{lead: 0:4:0 2:4:4 4:3:2 6:3:2}maiden, her [G]{lead: 0:2:0 2:3:0 4:4:2 6:4:0}sorrows be[A]{lead: 0:5:4 2:4:2 4:5:0 6:5:0}wailing, Thus
+[D]{lead: 0:4:0 3:4:0 4:4:0 6:4:0}sung the poor [D]{lead: 0:4:0 2:4:4 4:3:2 6:3:2}maid in the [G A]{lead: 0:2:0 2:3:0 4:4:2 6:5:4}valley be[D]{lead: 0:4:0}low:
+[A7]{lead: 0:4:2 4:4:4 6:3:0}"O don't de[D]{lead: 0:3:2 2:4:4 4:4:0}ceive me,
+[A7]{lead: 0:4:2 4:4:4 6:3:0}O never [D]{lead: 0:3:2 2:4:4 4:4:0}leave me!
+[D]{lead: 0:4:0 2:4:4 4:3:2 7:2:3}How could you [G]{lead: 0:2:3 2:2:0 4:3:2 6:3:0}use a [D A7]{lead: 0:4:4 2:4:2 4:4:0 6:5:4}poor maiden [D]{lead: 0:4:0}so?"
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[D]
+
+{form: Dạo, A, A′, A″, Kết}

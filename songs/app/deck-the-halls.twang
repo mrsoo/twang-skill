@@ -1,0 +1,24 @@
+{twang: 1}
+{title: Deck the Hall (Deck the Halls)}
+{artist: Giai điệu dân gian xứ Wales (Nos Galan)}
+{source: Giai điệu "Nos Galan" dân gian xứ Wales (in 1794) và lời Anh bản 1877 (Pennsylvania School Journal, khuyết danh, sửa từ lời Thomas Oliphant †1873 in 1862), hết bảo hộ. Chép từ ảnh trang nhạc 1877 "Deck the hall with boughs of holly – Welsh Air" (Wikimedia Commons, dẫn trong en.wikipedia.org/wiki/Deck_the_Halls), bè trên, dịch từ Fa trưởng lên Sol trưởng. Bản 1877 không có câu "fa la la" thứ ba như bản ngày nay (14 ô một lời). Hợp âm tự đặt (phổ thông)}
+{key: G}
+{tempo: 110}
+
+{section: Dạo | pattern: Country bùm-chát-ta | bass: tắt}
+[C D7]{lead: 0:1:0 2:1:0 4:1:0 6:1:0 8:2:3 14:2:1} [G]{lead: 0:2:0 4:3:2 8:3:0}
+
+{section: A | name: Lời 1 | pattern: Country bùm-chát-ta | bass: mọi chỗ}
+[G]{lead: 0:2:3 6:2:1 8:2:0 12:3:2}Deck the hall with [G]{lead: 0:3:0 4:3:2 8:2:0 12:3:0}boughs of holly, [D7]{lead: 0:3:2 2:2:0 4:2:1 6:3:2 8:2:0 14:3:2}Fa la la la la la [D7 G]{lead: 0:3:0 4:4:4 8:3:0}la la la!
+[G]{lead: 0:2:3 6:2:1 8:2:0 12:3:2}'Tis the season [G]{lead: 0:3:0 4:3:2 8:2:0 12:3:0}to be jolly, [D7]{lead: 0:3:2 2:2:0 4:2:1 6:3:2 8:2:0 14:3:2}Fa la la la la la [D7 G]{lead: 0:3:0 4:4:4 8:3:0}la la la!
+[D7]{lead: 0:3:2 6:2:0 8:2:1 12:3:2}Don we now our [G]{lead: 0:2:0 6:2:1 8:2:3 12:2:0}gay apparel, [G]{lead: 0:2:3 6:2:1 8:2:0 12:3:2}Troll the ancient [G]{lead: 0:3:0 4:3:2 8:2:0 12:3:0}Christmas carol, [C D7]{lead: 0:1:0 2:1:0 4:1:0 6:1:0 8:2:3 14:2:1}Fa la la la la la [G]{lead: 0:2:0 4:3:2 8:3:0}la la la.
+
+{section: A′ | name: Lời 2 | pattern: Country bùm-chát-ta | bass: mọi chỗ}
+[G]{lead: 0:2:3 6:2:1 8:2:0 12:3:2}See the blazing [G]{lead: 0:3:0 4:3:2 8:2:0 12:3:0}yule before us, [D7]{lead: 0:3:2 2:2:0 4:2:1 6:3:2 8:2:0 14:3:2}Fa la la la la la [D7 G]{lead: 0:3:0 4:4:4 8:3:0}la la la!
+[G]{lead: 0:2:3 6:2:1 8:2:0 12:3:2}Strike the harp and [G]{lead: 0:3:0 4:3:2 8:2:0 12:3:0}join the chorus, [D7]{lead: 0:3:2 2:2:0 4:2:1 6:3:2 8:2:0 14:3:2}Fa la la la la la [D7 G]{lead: 0:3:0 4:4:4 8:3:0}la la la!
+[D7]{lead: 0:3:2 6:2:0 8:2:1 12:3:2}Follow me in [G]{lead: 0:2:0 6:2:1 8:2:3 12:2:0}merry measure, [G]{lead: 0:2:3 6:2:1 8:2:0 12:3:2}While I tell of [G]{lead: 0:3:0 4:3:2 8:2:0 12:3:0}Christmas treasure, [C D7]{lead: 0:1:0 2:1:0 4:1:0 6:1:0 8:2:3 14:2:1}Fa la la la la la [G]{lead: 0:2:0 4:3:2 8:3:0}la la la.
+
+{section: Kết | pattern: Country bùm-chát-ta | bass: tắt}
+[G]{lead: 0:3:0}
+
+{form: Dạo, A, A′, Kết}

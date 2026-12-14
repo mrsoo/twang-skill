@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Jingle Bells}
+{artist: James Lord Pierpont}
+{source: Giai điệu và hợp âm chép từ sheet + TAB guitarcommand.com/jingle-bells-chords/ (bản Sol trưởng 4/4: ảnh "Verse" 16 ô và "Chorus" 16 ô, tab đã viết theo cao độ guitar nên giữ nguyên dây/phím); đối chiếu điệp khúc với TAB traditionalsongs.org/jingle-bells.html (cùng cao độ, khác dây ở nốt Si); lời James Lord Pierpont (1857, hết bảo hộ) theo guitarcommand.com: khổ 1 + điệp khúc hát hai lần; tempo hạ từ 180 của traditionalsongs xuống 120 cho dễ đàn}
+{key: G}
+{tempo: 120}
+
+{section: Dạo | pattern: Country bùm-chát | bass: tắt}
+[C]{lead: 0:2:1 4:2:1 8:2:1 14:2:1} [G]{lead: 0:2:1 4:2:0 8:2:0 12:2:0 14:2:0} [D7]{lead: 0:2:3 4:2:3 8:2:1 12:3:2} [G]{lead: 0:3:0}
+
+{section: A | name: Phiên khúc | pattern: Country bùm-chát | bass: mọi chỗ}
+[G]{lead: 0:4:0 4:2:0 8:3:2 12:3:0}Dashing through the [G]{lead: 0:4:0 12:4:0 14:4:0}snow, in a [G]{lead: 0:4:0 4:2:0 8:3:2 12:3:0}one-horse open [C]{lead: 0:4:2}sleigh,
+[C]{lead: 0:4:2 4:2:1 8:2:0 12:3:2}O'er the fields we [D]{lead: 0:4:4}go, [D7]{lead: 0:2:3 4:2:3 8:2:1 12:3:2}laughing all the [G]{lead: 0:2:0}way.
+[G]{lead: 0:4:0 4:2:0 8:3:2 12:3:0}Bells on bobtail [G]{lead: 0:4:0}ring, [G]{lead: 0:4:0 4:2:0 8:3:2 12:3:0}making spirits [C]{lead: 0:4:2 12:4:2}bright,
+what [Am]{lead: 0:4:2 4:2:1 8:2:0 12:3:2}fun it is to [D]{lead: 0:2:3 4:2:3 8:2:3 12:2:3}ride and sing a [D7]{lead: 0:1:0 4:2:3 8:2:1 12:3:2}sleighing song to[G D7]{lead: 0:3:0 8:2:3}night! Oh!
+
+{section: B | name: Điệp khúc | pattern: Country bùm-chát-ta | bass: mọi chỗ}
+[G]{lead: 0:2:0 4:2:0 8:2:0}Jingle bells, [G]{lead: 0:2:0 4:2:0 8:2:0}jingle bells, [G]{lead: 0:2:0 4:2:3 8:3:0 14:3:2}jingle all the [G]{lead: 0:2:0}way.
+[C]{lead: 0:2:1 4:2:1 8:2:1 14:2:1}Oh, what fun it [G]{lead: 0:2:1 4:2:0 8:2:0 12:2:0 14:2:0}is to ride in a [A7]{lead: 0:2:0 4:3:2 8:3:2 12:2:0}one-horse open [D D7]{lead: 0:3:2 8:2:3}sleigh, hey!
+[G]{lead: 0:2:0 4:2:0 8:2:0}Jingle bells, [G]{lead: 0:2:0 4:2:0 8:2:0}jingle bells, [G]{lead: 0:2:0 4:2:3 8:3:0 14:3:2}jingle all the [G]{lead: 0:2:0}way.
+[C]{lead: 0:2:1 4:2:1 8:2:1 14:2:1}Oh, what fun it [G]{lead: 0:2:1 4:2:0 8:2:0 12:2:0 14:2:0}is to ride in a [D7]{lead: 0:2:3 4:2:3 8:2:1 12:3:2}one-horse open [G]{lead: 0:3:0}sleigh.
+
+{section: Kết | pattern: Country bùm-chát | bass: tắt}
+[G]{lead: 0:6:3 0:3:0 0:2:0}
+
+{form: Dạo, A, B x2, Kết}

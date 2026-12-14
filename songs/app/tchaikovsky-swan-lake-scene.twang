@@ -1,0 +1,25 @@
+{twang: 1}
+{title: Swan Lake, Scène No. 10 (Hồ Thiên Nga)}
+{artist: Pyotr Ilyich Tchaikovsky}
+{source: Tchaikovsky (†1893), ballet Hồ Thiên Nga Op. 20, màn II số 10 "Scène" (Moderato), viết 1875–76, tổng phổ in 1895–96 (Jurgenson), hết bảo hộ. Chép giai điệu kèn oboe từ tổng phổ Jurgenson archive.org/details/imslp-lake-ballet-op20-tchaikovsky-pyotr (tệp Swan_Lake_-_No._10.pdf, trang 223–226); tự chuyển cho guitar, không dùng bản chuyển soạn nào. Đã chép: ô 1 (hạc cầm) và chủ đề oboe ô 2–10, hai ô đầu đoạn cả dàn nhạc ff (ô 11–12, bè sáo); bỏ phần sau. Chủ đề (ô 2–10) chơi hai lần cho đủ độ dài, lần lặp là lựa chọn chuyển soạn, không có trong bản gốc ở chỗ này. Hạ Si thứ xuống La thứ, giai điệu hạ một quãng tám theo cao độ guitar. Ô dạo: hạc cầm rải liên ba đổi thành hợp âm rải móc đơn một chiều lên–xuống; đệm gọn: nốt trầm nốt trắng và nốt đôi hợp âm phách 2, 4 thay cho tremolo đàn dây và hạc cầm; ô kết hợp âm La thứ tự thêm cho trọn câu; hợp âm tự đặt}
+{key: Am}
+{tempo: 72}
+{one guitar: yes}
+
+{section: Dạo | name: Hạc cầm mở đầu | pattern: Rải Ballad | bass: tắt}
+[Am]{lead: 0:4:7 0:5:0 2:3:5 4:1:0 6:1:5 8:1:8 10:1:5 12:1:0 14:3:5}
+
+{section: A | name: Chủ đề thiên nga | pattern: Rải Ballad | bass: tắt}
+[Am]{lead: 0:1:0 0:5:0 4:4:2 4:5:3 8:3:2 8:6:0 10:2:0 12:2:1 12:4:2 12:5:3 14:2:3} [Am]{lead: 0:1:0 0:5:0 4:4:2 4:5:3 6:2:1 8:1:0 8:6:0 12:4:2 12:5:3 14:2:1}
+[Am F]{lead: 0:1:0 0:5:0 4:4:2 4:5:3 6:3:2 8:2:1 8:6:1 10:3:2 12:4:3 12:5:3 14:2:1} [Dm E7]{lead: 0:3:2 0:4:0 4:4:3 4:5:5 8:3:2 8:6:0 10:2:3 12:2:1 12:3:1 12:4:0 14:2:0}
+
+{section: B | name: Câu tiếp | pattern: Rải Ballad | bass: tắt}
+[Am]{lead: 0:1:0 0:5:0 4:4:2 4:5:3 8:3:2 8:6:0 10:2:0 12:2:1 12:4:2 12:5:3 14:2:3} [C]{lead: 0:1:3 0:5:3 4:4:2 4:5:3 6:1:1 8:1:0 8:6:3 12:1:1 12:4:2 12:5:3 14:1:3}
+[F]{lead: 0:1:5 0:6:1 4:4:3 4:5:3 6:1:3 8:1:1 8:5:3 12:1:3 12:4:3 12:5:3 14:1:5} [E Am]{lead: 0:1:7 0:6:0 4:4:6 4:5:2 6:1:5 8:1:0 8:5:0 10:3:5 12:2:0 12:4:2 12:5:3 14:3:2}
+[E7 Dm]{lead: 0:2:0 0:6:0 4:2:1 4:3:1 4:4:0 8:2:3 8:4:0 12:1:0 12:4:3 12:5:5 14:1:1}
+
+{section: Kết | name: Kết | pattern: Rải Ballad | bass: tắt}
+[Am Dm]{lead: 0:2:1 0:5:0 4:4:2 4:5:3 8:2:3 8:4:0 12:4:3 12:5:5} [E]{lead: 0:1:0 0:6:0 4:3:1 4:5:2}
+[Am]{lead: 0:3:2 0:5:0 4:4:2 4:5:3}
+
+{form: Dạo, A, B, A, B, Kết}

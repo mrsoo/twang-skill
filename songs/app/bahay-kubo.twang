@@ -1,0 +1,29 @@
+{twang: 1}
+{title: Bahay Kubo (Căn nhà tranh)}
+{artist: Dân ca Philippines}
+{source: Giai điệu chép từ file MIDI "Bahay Kubo" (Traditional Filipino, Đô trưởng 3/4) trên flutetunes.com/tunes.php?id=617, đọc như sheet guitar, thế phím 0–3; nốt đà Sol đặt cuối ô trước; dân ca Tagalog in lần đầu trong tuyển tập dân ca của Emilia S. Cavan (1924) – không phải sáng tác của Felipe P. de León (ông chỉ phối sau); lời dân gian Tagalog – hết bảo hộ; hợp âm tự đặt; một khổ lời, phát hai lượt}
+{key: C}
+{tempo: 116}
+
+{section: Dạo | pattern: valse | bass: tắt}
+[F]{lead: 0:3:2 4:3:2 8:3:2} [G7]{lead: 0:2:0 4:2:0 8:2:0} [G7]{lead: 0:2:0 2:2:0 4:3:2 8:2:0} [C]{lead: 0:2:1 8:3:0}
+
+{section: A | name: Bahay kubo | pattern: valse | bass: tắt}
+Ba[C]{lead: 0:2:1 8:2:3}hay ku[G7]{lead: 0:2:0 8:3:0}bo, ka[F]{lead: 0:3:2 8:2:1}hit mun[C]{lead: 0:3:0 8:4:2 10:4:3}ti, ang ha[C]{lead: 0:3:0 4:3:2 8:3:0}laman do[G7]{lead: 0:4:3 8:2:0 10:2:1}on ay sa[G7]{lead: 0:2:3 4:1:0 8:2:3}ri-sari.
+[C]{lead: 0:2:1 8:3:0 10:3:0}Singkamas [F]{lead: 0:2:1 8:2:3 10:2:1}at talong, [G7]{lead: 0:2:0 8:2:3 10:2:1}sigaril[F]{lead: 0:3:2 2:3:2 4:2:0 8:3:2}yas at mani,
+[C]{lead: 0:3:0 8:3:0}sitaw, [F]{lead: 0:3:2 8:3:2}bataw, [G7]{lead: 0:2:0 6:3:2 8:3:0}pata[C]{lead: 0:2:1}ni. [C]{lead: 8:3:0}
+
+{section: B′ | name: Kundol, patola | pattern: valse_d_dud | bass: tắt}
+Kun[C]{lead: 0:2:1 6:2:3 8:2:1}dol, pato[G7]{lead: 0:2:0 8:3:0}la, u[F]{lead: 0:3:2 4:3:2 6:2:0 8:3:2}po't kalaba[C]{lead: 0:3:0 8:4:2 10:4:3}sa, at sa[C]{lead: 0:3:0 4:3:2 8:3:0}ka mayro[G7]{lead: 0:4:3 8:2:0 10:2:1}on pang la[G7]{lead: 0:2:3 4:1:0 8:2:3}banos,
+mus[C]{lead: 0:2:1 6:3:0 8:3:0}tasa, si[C]{lead: 0:2:1 6:2:3 8:2:1}buyas, ka[G7]{lead: 0:2:0 8:2:0}matis, [F]{lead: 0:3:2 4:3:2 8:2:0}bawang at [C]{lead: 0:3:0 8:3:0 10:3:0}luya,
+sa [F]{lead: 0:3:2 4:3:2 8:3:2}paligid-[G7]{lead: 0:2:0 4:2:0 8:2:0}ligid ay [G7]{lead: 0:2:0 2:2:0 4:3:2 8:2:0}puno ng lin[C]{lead: 0:2:1 8:3:0}ga.
+
+{section: B | name: Kundol, patola (cuối) | pattern: valse_d_dud | bass: tắt}
+Kun[C]{lead: 0:2:1 6:2:3 8:2:1}dol, pato[G7]{lead: 0:2:0 8:3:0}la, u[F]{lead: 0:3:2 4:3:2 6:2:0 8:3:2}po't kalaba[C]{lead: 0:3:0 8:4:2 10:4:3}sa, at sa[C]{lead: 0:3:0 4:3:2 8:3:0}ka mayro[G7]{lead: 0:4:3 8:2:0 10:2:1}on pang la[G7]{lead: 0:2:3 4:1:0 8:2:3}banos,
+mus[C]{lead: 0:2:1 6:3:0 8:3:0}tasa, si[C]{lead: 0:2:1 6:2:3 8:2:1}buyas, ka[G7]{lead: 0:2:0 8:2:0}matis, [F]{lead: 0:3:2 4:3:2 8:2:0}bawang at [C]{lead: 0:3:0 8:3:0 10:3:0}luya,
+sa [F]{lead: 0:3:2 4:3:2 8:3:2}paligid-[G7]{lead: 0:2:0 4:2:0 8:2:0}ligid ay [G7]{lead: 0:2:0 2:2:0 4:3:2 8:2:0}puno ng lin[C]{lead: 0:2:1}ga.
+
+{section: Kết | pattern: valse | bass: tắt}
+[C]{lead: 0:5:3 0:4:2 0:3:0 0:2:1 0:1:0}
+
+{form: Dạo, A, B′, A, B, Kết}

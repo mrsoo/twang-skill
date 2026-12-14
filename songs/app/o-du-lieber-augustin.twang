@@ -1,0 +1,26 @@
+{twang: 1}
+{title: O du lieber Augustin (Ôi Augustin thân mến)}
+{artist: Dân ca Áo (Wiener Volkslied)}
+{source: Giai điệu "Alte Volksweise" chép từ ảnh trang sách "Liederbuch für die Deutschen in Österreich" (bản in cũ, hết bảo hộ) trên Wikimedia Commons, đoạn "Geld ist weg" theo hình minh hoạ cấu trúc a-a-b-a trong bài Wikipedia "O du lieber Augustin" (en.wikipedia.org/wiki/O_du_lieber_Augustin); lời dân gian Vienna, công bố khoảng 1800, hết bảo hộ. Hợp âm G/D7 tự đặt (phổ thông); bỏ nốt láy (Vorschlag) ở "'s Geld ist hin"; giọng Sol trưởng như bản in}
+{key: G}
+{tempo: 120}
+
+{section: Dạo | pattern: Valse | bass: tắt}
+[G]{lead: 0:2:3 6:1:0 8:2:3 10:2:1} [G]{lead: 0:2:0 4:3:0 8:3:0} [D7]{lead: 0:3:2 4:4:0 8:4:0} [G]{lead: 0:3:0}
+
+{section: A | name: Lời 1 | pattern: Valse | bass: mọi chỗ}
+[G]{lead: 0:2:3 6:1:0 8:2:3 10:2:1}O du lieber [G]{lead: 0:2:0 4:3:0 8:3:0}Augustin, [D7]{lead: 0:3:2 4:4:0 8:4:0}Augustin, [G]{lead: 0:2:0 4:3:0 8:3:0}Augustin,
+[G]{lead: 0:2:3 6:1:0 8:2:3 10:2:1}O du lieber [G]{lead: 0:2:0 4:3:0 8:3:0}Augustin, [D7]{lead: 0:3:2 4:4:0 8:4:0}alles ist [G]{lead: 0:3:0}hin.
+
+{section: B | name: Lời 2 | pattern: Valse | bass: mọi chỗ}
+[D7]{lead: 0:3:2 4:4:0 8:4:0}Geld ist weg, [G]{lead: 0:2:0 4:3:0 8:3:0}Mäd'l ist weg, [D7]{lead: 0:3:2 4:4:0 8:4:0}alles hin, [G]{lead: 0:2:0 4:3:0 8:3:0}Augustin.
+[G]{lead: 0:2:3 6:1:0 8:2:3 10:2:1}O du lieber [G]{lead: 0:2:0 4:3:0 8:3:0}Augustin, [D7]{lead: 0:3:2 4:4:0 8:4:0}alles ist [G]{lead: 0:3:0}hin.
+
+{section: C | name: Lời 3 | pattern: Valse | bass: mọi chỗ}
+[D7]{lead: 0:3:2 4:4:0 8:4:0}Rock ist weg, [G]{lead: 0:2:0 4:3:0 8:3:0}Stock ist weg, [D7]{lead: 0:3:2 4:4:0 8:4:0}Augustin liegt [G]{lead: 0:2:0 4:3:0 8:3:0}im Dreck,
+[G]{lead: 0:2:3 6:1:0 8:2:3 10:2:1}O du lieber [G]{lead: 0:2:0 4:3:0 8:3:0}Augustin, [D7]{lead: 0:3:2 4:4:0 8:4:0}alles ist [G]{lead: 0:3:0}hin.
+
+{section: Kết | pattern: Valse | bass: tắt}
+[D7]{lead: 0:3:2 4:4:0 8:4:0} [G]{lead: 0:3:0}
+
+{form: Dạo, A, B, C, Kết}

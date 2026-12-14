@@ -1,0 +1,39 @@
+{twang: 1}
+{title: Lý ngựa ô}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu chép từ sheet vnguitar.net (vnguitar.net/threads/ly-ngua-o-dan-ca-mien-nam.6688/, ghi "Dân ca miền Nam"), chỉ lời 1; tông gốc 3 giáng kết Bb, dịch lên quãng 3 trưởng (kết D, nốt trong thế đầu cần); hợp âm tự đặt theo giai điệu, tham khảo hopamchuan.com/song/3546 (Dm Am C G F, ở đây dịch thành Am Em G D C); bỏ dấu luyến, ô lặp 1.2/3 viết thẳng}
+{key: Am}
+{tempo: 96}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[C]{lead: 0:2:1 2:2:3h 4:3:0} [D]{lead: 0:2:3}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[G]{lead: 4:2:3 6:2:0}Khớp con [Em]{lead: 0:4:2 2:3:0 4:4:2 6:3:0}ngựa ngựa [Am]{lead: 0:3:2}ô. [Am]
+[G]{lead: 4:2:3 6:2:0}Khớp con [Em]{lead: 0:4:2 2:3:0 4:4:2 6:3:0}ngựa ngựa [Am]{lead: 0:3:2 6:4:2 7:3:0}ô.
+Ngựa [Am]{lead: 0:3:2 4:3:2}ô anh [G]{lead: 0:2:3 6:3:2}khớp, anh [Em]{lead: 0:2:3 2:2:0 4:4:2 6:3:0}khớp cái kiệu [Am]{lead: 0:3:2}vàng.
+[Em]{lead: 0:2:0 2:3:2 4:3:0 6:2:0}Ư... [Am]{lead: 0:3:2 6:3:2}ư?
+Anh [Am]{lead: 0:3:2 4:2:3}tra khớp [Em]{lead: 0:4:2 2:3:0 6:4:2 7:3:0}bạc lục [Em G]{lead: 0:4:2 2:3:0 4:4:0}lạc đồng [Am]{lead: 0:3:2 6:3:2}đen,
+búp [Am]{lead: 0:3:2 4:2:3}sen lá [Em]{lead: 0:4:2 2:3:0 6:3:2}dặm, giây [Am D]{lead: 0:3:2 2:3:0 4:4:0}cương nhuộm [G]{lead: 0:2:0 4:2:3 6:3:2}thấm, cán roi [D]{lead: 2:4:4 4:4:2 5:3:0 6:4:0}anh bịt đồng [D]{lead: 0:4:0}thỏa.
+[Am]{lead: 4:3:2}Là [Am]{lead: 0:1:0 4:1:5 6:1:3}đưa ý a [Em]{lead: 2:1:0 6:2:3}đưa [Am]{lead: 0:3:2 6:1:0}nàng, đưa [Am]{lead: 0:1:0 2:2:3 4:3:2}nàng.
+[C]{lead: 4:1:0 6:2:3}Anh đưa [C]{lead: 0:2:1 2:2:3h 4:3:0}nàng về [D]{lead: 0:2:3}dinh.
+[Am]{lead: 4:3:2}Là [Am]{lead: 0:1:0 4:1:5 6:1:3}đưa ý a [Em]{lead: 2:1:0 6:2:3}đưa [Am]{lead: 0:3:2 6:1:0}nàng, đưa [Am]{lead: 0:1:0 2:2:3 4:3:2}nàng.
+[C]{lead: 4:1:0 6:2:3}Anh đưa [C]{lead: 0:2:1 2:2:3h 4:3:0}nàng về [D]{lead: 0:2:3}dinh. [D]
+[D]{lead: 4:2:3 6:2:0}Khớp con
+
+{section: A′ | name: Lượt 2 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[Em]{lead: 0:4:2 2:3:0 4:4:2 6:3:0}ngựa ngựa [Am]{lead: 0:3:2}ô. [Am]
+[G]{lead: 4:2:3 6:2:0}Khớp con [Em]{lead: 0:4:2 2:3:0 4:4:2 6:3:0}ngựa ngựa [Am]{lead: 0:3:2 6:4:2 7:3:0}ô.
+Ngựa [Am]{lead: 0:3:2 4:3:2}ô anh [G]{lead: 0:2:3 6:3:2}khớp, anh [Em]{lead: 0:2:3 2:2:0 4:4:2 6:3:0}khớp cái kiệu [Am]{lead: 0:3:2}vàng.
+[Em]{lead: 0:2:0 2:3:2 4:3:0 6:2:0}Ư... [Am]{lead: 0:3:2 6:3:2}ư?
+Anh [Am]{lead: 0:3:2 4:2:3}tra khớp [Em]{lead: 0:4:2 2:3:0 6:4:2 7:3:0}bạc lục [Em G]{lead: 0:4:2 2:3:0 4:4:0}lạc đồng [Am]{lead: 0:3:2 6:3:2}đen,
+búp [Am]{lead: 0:3:2 4:2:3}sen lá [Em]{lead: 0:4:2 2:3:0 6:3:2}dặm, giây [Am D]{lead: 0:3:2 2:3:0 4:4:0}cương nhuộm [G]{lead: 0:2:0 4:2:3 6:3:2}thấm, cán roi [D]{lead: 2:4:4 4:4:2 5:3:0 6:4:0}anh bịt đồng [D]{lead: 0:4:0}thỏa.
+[Am]{lead: 4:3:2}Là [Am]{lead: 0:1:0 4:1:5 6:1:3}đưa ý a [Em]{lead: 2:1:0 6:2:3}đưa [Am]{lead: 0:3:2 6:1:0}nàng, đưa [Am]{lead: 0:1:0 2:2:3 4:3:2}nàng.
+[C]{lead: 4:1:0 6:2:3}Anh đưa [C]{lead: 0:2:1 2:2:3h 4:3:0}nàng về [D]{lead: 0:2:3}dinh.
+[Am]{lead: 4:3:2}Là [Am]{lead: 0:1:0 4:1:5 6:1:3}đưa ý a [Em]{lead: 2:1:0 6:2:3}đưa [Am]{lead: 0:3:2 6:1:0}nàng, đưa [Am]{lead: 0:1:0 2:2:3 4:3:2}nàng.
+[C]{lead: 4:1:0 6:2:3}Anh đưa [C]{lead: 0:2:1 2:2:3h 4:3:0}nàng về [D]{lead: 0:2:3}dinh.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[D]
+
+{form: Dạo, A, A′, Kết}

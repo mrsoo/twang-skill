@@ -1,0 +1,27 @@
+{twang: 1}
+{title: Kalinka (Калинка)}
+{artist: Ivan Larionov (1830–1889)}
+{source: Nhạc và lời Ivan Larionov (†1889), viết 1860, hết bảo hộ. Giai điệu chép từ MIDI bản sáo flutetunes.com/tunes.php?id=798 (La thứ, 2/2 → ghi 4/4, mỗi ô giữ nguyên trường độ), chỉ lấy nốt giai điệu; lời gốc tiếng Nga theo en.wikipedia.org/wiki/Kalinka_(1860_song), phiên âm Latinh tự chuyển. Hợp âm tự đặt (phổ thông). Đoạn lời ở bản sáo ngân dài, lời đặt theo câu; 8 ô cuối đoạn lời để đàn không lời}
+{key: Am}
+{tempo: 140}
+
+{section: Dạo | pattern: Country bùm-chát | bass: tắt}
+[G]{lead: 0:2:3 4:2:3 8:2:0 12:2:1} [G]{lead: 0:2:3 8:2:0 12:2:1} [E7]{lead: 0:2:3 8:2:1 12:2:0} [Am]{lead: 0:3:2 8:1:0}
+
+{section: A | name: Điệp khúc | pattern: Country bùm-chát | bass: mọi chỗ}
+Ka[G]{lead: 0:2:3 8:2:0 12:2:1}linka, [G]{lead: 0:2:3 8:2:0 12:2:1}kalinka, [E7]{lead: 0:2:3 8:2:1 12:2:0}kalinka [Am]{lead: 0:3:2 8:1:0 12:1:0}moya!
+[G]{lead: 0:2:3 4:2:3 8:2:0 12:2:1}V sadu yagoda [G]{lead: 0:2:3 8:2:0 12:2:1}malinka, [E7]{lead: 0:2:3 8:2:1 12:2:0}malinka [Am]{lead: 0:3:2 8:1:0}moya!
+Ka[G]{lead: 0:2:3 8:2:0 12:2:1}linka, [G]{lead: 0:2:3 8:2:0 12:2:1}kalinka, [E7]{lead: 0:2:3 8:2:1 12:2:0}kalinka [Am]{lead: 0:3:2 8:1:0 12:1:0}moya!
+[G]{lead: 0:2:3 4:2:3 8:2:0 12:2:1}V sadu yagoda [G]{lead: 0:2:3 8:2:0 12:2:1}malinka, [E7]{lead: 0:2:3 8:2:1 12:2:0}malinka [Am]{lead: 0:3:2}moya!
+
+{section: B | name: Lời 1 | pattern: Quạt 4 phách | bass: cuối vòng}
+[C]{lead: 0:1:0 8:1:3}Akh, pod sosnoyu, [G7]{lead: 0:1:1 8:1:0 12:2:3}pod zelenoyu, [C]{lead: 0:2:1} [G7]{lead: 0:3:0}
+[C]{lead: 0:1:0 8:1:3}Spat' polozhite [G7]{lead: 0:1:1 8:1:0 12:2:3}vy menya! [C]{lead: 0:2:1} [G7]{lead: 0:3:0}
+[Am]{lead: 0:3:2 8:3:2 12:2:0}Ay-lyuli, lyuli, [Dm]{lead: 0:2:3 4:2:1 8:2:0 12:3:2}ay-lyuli, [G7]{lead: 0:3:0 8:4:3}lyuli, [E7]{lead: 0:4:2 8:1:0}
+[C]{lead: 0:1:0 8:1:3}Spat' polozhite [G7]{lead: 0:1:1 8:1:0 12:2:3}vy menya. [C]{lead: 0:2:1} [G7]{lead: 0:3:0}
+[C]{lead: 0:1:0 8:1:3} [G7]{lead: 0:1:1 8:1:0 12:2:3} [C]{lead: 0:2:1} [G7]{lead: 0:3:0} [Am]{lead: 0:3:2 8:3:2 12:2:0} [Dm]{lead: 0:2:3 4:2:1 8:2:0 12:3:2} [G7]{lead: 0:1:3 8:1:1} [E7]{lead: 0:1:0 8:1:0}
+
+{section: Kết | pattern: Country bùm-chát | bass: tắt}
+[E7]{lead: 0:2:3 8:2:1 12:2:0} [Am]{lead: 0:3:2}
+
+{form: Dạo, A, B, A, Kết}

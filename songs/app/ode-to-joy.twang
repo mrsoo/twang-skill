@@ -1,0 +1,34 @@
+{twang: 1}
+{title: Ode to Joy}
+{artist: Ludwig van Beethoven}
+{source: Giai điệu chép từ sheet + TAB singing-bell.com/ode-to-joy-guitar-sheet-music-chords-tabs/ (bản Đô trưởng 4/4, 16 ô, tab đã viết theo cao độ guitar, chỉ chép bè giai điệu, bỏ bè bass); hợp âm theo cùng sheet, riêng ô 12 sheet ghi Am–D–G (ba hợp âm), ở đây gộp thành D7 G vì app chỉ chia đôi ô; lời Anh của Henry van Dyke (viết 1907, in 1911, mất 1933, hết bảo hộ) theo hymnary.org và Wikipedia, giữ chữ Thee/Thy của bản gốc: lượt 1 khổ 1, lượt 2 khổ 2}
+{key: C}
+{tempo: 100}
+
+{section: Dạo | pattern: Rải Ballad | bass: tắt}
+[C]{lead: 0:1:0 4:1:0 8:1:1 12:1:3} [F]{lead: 0:1:3 4:1:1 8:1:0 12:2:3} [C]{lead: 0:2:1 4:2:1 8:2:3 12:1:0} [G C]{lead: 0:2:3 6:2:1 8:2:1}
+
+{section: A | name: Lượt 1 | pattern: Rải Ballad | bass: mọi chỗ}
+[C]{lead: 0:1:0 4:1:0 8:1:1 12:1:3}Joyful, joyful, [G]{lead: 0:1:3 4:1:1 8:1:0 12:2:3}we adore Thee,
+[C]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}God of glory, [G]{lead: 0:1:0 6:2:3 8:2:3}Lord of love;
+[C]{lead: 0:1:0 4:1:0 8:1:1 12:1:3}Hearts unfold like [F]{lead: 0:1:3 4:1:1 8:1:0 12:2:3}flow'rs before Thee,
+[C]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}Op'ning to the [G C]{lead: 0:2:3 6:2:1 8:2:1}sun above.
+[G C]{lead: 0:2:3 4:2:3 8:1:0 12:2:1}Melt the clouds of [G C]{lead: 0:2:3 4:1:0 6:1:1 8:1:0 12:2:1}sin and sadness;
+[G E]{lead: 0:2:3 4:1:0 6:1:1 8:1:0 12:2:3}Drive the dark of [D7 G]{lead: 0:2:1 4:2:3 8:3:0}doubt away;
+[C]{lead: 0:1:0 4:1:0 8:1:1 12:1:3}Giver of im[F]{lead: 0:1:3 4:1:1 8:1:0 12:2:3}mortal gladness,
+[C]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}Fill us with the [G C]{lead: 0:2:3 6:2:1 8:2:1}light of day!
+
+{section: A′ | name: Lượt 2 | pattern: Ballad | bass: mọi chỗ}
+[C]{lead: 0:1:0 4:1:0 8:1:1 12:1:3}All Thy works with [G]{lead: 0:1:3 4:1:1 8:1:0 12:2:3}joy surround Thee,
+[C]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}Earth and heav'n re[G]{lead: 0:1:0 6:2:3 8:2:3}flect Thy rays,
+[C]{lead: 0:1:0 4:1:0 8:1:1 12:1:3}Stars and angels [F]{lead: 0:1:3 4:1:1 8:1:0 12:2:3}sing around Thee,
+[C]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}Center of un[G C]{lead: 0:2:3 6:2:1 8:2:1}broken praise.
+[G C]{lead: 0:2:3 4:2:3 8:1:0 12:2:1}Field and forest, [G C]{lead: 0:2:3 4:1:0 6:1:1 8:1:0 12:2:1}vale and mountain,
+[G E]{lead: 0:2:3 4:1:0 6:1:1 8:1:0 12:2:3}Flow'ry meadow, [D7 G]{lead: 0:2:1 4:2:3 8:3:0}flashing sea,
+[C]{lead: 0:1:0 4:1:0 8:1:1 12:1:3}Chanting bird and [F]{lead: 0:1:3 4:1:1 8:1:0 12:2:3}flowing fountain
+[C]{lead: 0:2:1 4:2:1 8:2:3 12:1:0}call us to re[G C]{lead: 0:2:3 6:2:1 8:2:1}joice in Thee.
+
+{section: Kết | pattern: Ballad | bass: tắt}
+[C]{lead: 0:5:3 0:3:0 0:2:1}
+
+{form: Dạo, A, A′, Kết}

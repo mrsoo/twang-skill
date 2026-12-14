@@ -1,0 +1,29 @@
+{twang: 1}
+{title: La Paloma (Con chim bồ câu)}
+{artist: Sebastián Iradier (nhạc và lời, †1865)}
+{source: Canción habanera của Sebastián de Iradier (soạn khoảng 1860, in ở Madrid/Paris thập niên 1860), hết bảo hộ. Giai điệu + lời Tây Ban Nha chép từ bản in 1906 Century Music, New York (La paloma : the dove, canción americana – archive.org/details/lapalomadovecanc00yrad, giọng Đô trưởng 2/4), giữ giọng, thế phím 0–4. Liên ba móc đơn làm tròn về bước 0-1-3; láy và nốt hoa mỹ bỏ bớt. Chỉ lấy lời Tây Ban Nha gốc (bỏ lời Anh M.H.R. của bản 1906). Hợp âm C–G7 theo bè bass của bản in}
+{key: C}
+{tempo: 72}
+
+{section: Dạo | pattern: habanera | bass: tắt}
+[G7]{lead: 0:2:3 1:1:0 2:2:1 3:2:3 4:2:0 6:2:1} [G7]{lead: 0:3:2 1:2:0 3:2:1 4:2:3 6:2:3} [G7]{lead: 0:4:0 1:4:2 3:4:3 4:3:2 5:3:2 6:3:0} [C]{lead: 0:4:2 7:3:0}
+
+{section: A | name: Lời 1 | pattern: habanera | bass: cuối vòng}
+Cuando [C]{lead: 0:3:0} [C]{lead: 0:3:0 1:4:2 3:4:3 4:3:0 6:3:2}salí de la Habana, [G7]{lead: 0:2:0 1:2:1 3:3:2 4:2:0 6:3:0}¡válgame [G7]{lead: 0:4:3}Dios!
+[G7]{lead: 7:2:3}Nadie [G7]{lead: 0:2:3} [G7]{lead: 0:2:3 1:1:0 3:2:1 4:2:3 6:2:0}me ha visto salir [G7]{lead: 0:2:1 1:2:0 3:3:2 4:3:0 6:4:3}si no fui [C]{lead: 0:4:2}yo.
+[C]{lead: 7:3:0}Y una [C]{lead: 0:3:0} [C]{lead: 0:3:0 1:4:2 3:4:3 4:3:0 6:3:2}linda guachinanga [G7]{lead: 0:2:0 1:2:1 3:3:2 4:2:0 6:3:0}allá voy [G7]{lead: 0:4:3}yo,
+[G7]{lead: 7:2:3}que [G7]{lead: 0:2:3}se [G7]{lead: 0:2:3 1:1:0 3:2:1 4:2:3 6:2:0}vino tras de [G7]{lead: 0:2:1 1:2:0 3:3:2 4:3:0 6:4:3}mí, que sí señor. [C]{lead: 0:4:2}
+
+{section: B | name: Điệp khúc | pattern: habanera | bass: mọi chỗ}
+[C]{lead: 0:2:1 1:2:1 3:2:1 4:2:1 6:2:0}Si a tu ventana [C]{lead: 0:2:3 1:2:3 3:2:1 4:2:0 6:3:2}llega una paloma, [G7]{lead: 0:3:2 2:3:0} [G7]{lead: 0:3:0}
+[G7]{lead: 0:2:0 1:2:0 3:2:0 4:2:0 6:3:2}trátala con cariño [G7]{lead: 0:3:2 1:3:0 3:3:0 4:3:0 6:3:2}que es mi [C]{lead: 0:3:0 1:4:3 2:4:2}persona; [C]{lead: 0:4:2}
+[C]{lead: 0:2:1 1:2:1 3:2:1 4:2:1 6:2:0}cuéntale tus amores, [C]{lead: 0:2:3 1:2:3 3:2:1 4:2:0 6:3:2}bien de mi [G7]{lead: 0:3:2 2:3:0}vida, [G7]{lead: 0:3:0}
+[G7]{lead: 0:2:0 1:2:0 3:2:0 4:2:0 6:3:2}corónala de [G7]{lead: 0:3:2 1:3:0 3:3:0 4:3:0 6:3:2}flores que es cosa [C]{lead: 0:3:0 1:4:3 2:4:2}mía.
+[C]{lead: 0:4:2 1:3:0 3:3:0 4:3:0 5:3:2 7:4:4}¡Ay, chinita que [C]{lead: 0:3:0}sí!
+[C]{lead: 1:3:0 3:3:0 4:3:0 5:3:0 7:3:2}¡Ay, que dame tu amor! [G7]{lead: 0:2:0 4:2:3}¡Ay!
+[G7]{lead: 0:2:3 1:1:0 2:2:1 3:2:3 4:2:0 6:2:1}Que vente conmigo, [G7]{lead: 0:3:2 1:2:0 3:2:1 4:2:3 6:2:3}chinita, a [G7]{lead: 0:4:0 1:4:2 3:4:3 4:3:2 5:3:2 6:3:0}donde vivo [C]{lead: 0:4:2}yo!
+
+{section: Kết | pattern: habanera | bass: tắt}
+[G7] [C]{lead: 0:4:2 0:3:0 0:2:1}
+
+{form: Dạo, A, B, Kết}

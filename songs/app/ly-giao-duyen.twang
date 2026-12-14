@@ -1,0 +1,22 @@
+{twang: 1}
+{title: Lý giao duyên}
+{artist: Dân ca Bình Trị Thiên}
+{source: Giai điệu chép từ sheet vnguitar.net/threads/ly-giao-duyen-dan-ca-binh-tri-thien.7781/ (Đặng Nguyễn ghi âm); giữ giọng Đô, nhịp 2/4 như sheet; sheet không ghi tempo (chọn 72); dạo 8 ô lấy nguyên đoạn "Dạo nhạc" trên sheet; ngoặc vuông trên sheet là dấu nối nhóm, không phải chùm ba, mọi ô vừa đủ 2/4 nên không phải làm tròn; hợp âm tự đặt (sheet chỉ có giai điệu)}
+{key: C}
+{tempo: 72}
+
+{section: Dạo | pattern: nhip24_rai | bass: tắt}
+[C]{lead: 4:4:2 7:4:0p} [C]{lead: 0:6:3 4:4:2 7:4:0p} [C G]{lead: 0:5:3 2:6:3 4:4:3 6:3:0 7:4:0} [C]{lead: 0:5:3}
+[C]{lead: 0:5:3 2:5:3 6:5:3 7:4:0} [F]{lead: 0:4:3 4:3:0 6:2:1} [F]{lead: 0:3:2 3:3:0p 4:4:3 6:3:0} [C]{lead: 0:5:3}
+
+{section: A | name: Phá Tam Giang | pattern: nhip24_rai | bass: tắt}
+[C]{lead: 4:2:1}cách [F]{lead: 0:4:3 6:3:0}Phá [Am]{lead: 0:2:1 4:2:1}Tam (hay) [Dm]{lead: 0:3:2 4:3:2 7:3:0p}hò Giang [F]{lead: 0:4:3 4:3:2 6:3:2}(hờ),
+Em sang [Am]{lead: 0:3:2 6:3:0p 7:2:1}ngang [F G]{lead: 0:3:2 3:3:0p 4:4:3 6:3:0}không (hờ) [C]{lead: 0:5:3}đăng. [C Am]{lead: 4:3:2 6:3:0p}
+Ngoắt [F]{lead: 0:4:3 4:3:0 6:2:1}với [Am]{lead: 0:3:2 4:2:1 5:3:2 6:3:0p}ơi [Dm C]{lead: 0:4:3 2:3:0 4:5:3}(hờ) chàng, [Dm]{lead: 0:4:0 4:2:1}
+Ngoắt [F]{lead: 2:4:3 6:3:0 7:2:1}với [Am]{lead: 0:3:2 4:2:1 5:3:2 6:3:0p}ơi (ư…) [F]{lead: 0:4:3 6:3:0}chàng [C G]{lead: 0:4:2 2:4:0p 4:6:3 6:3:0}hờ nghĩa [C]{lead: 0:5:3 6:3:0}nặng [C]{lead: 0:4:2 3:4:0p 4:5:3 6:4:0}tình (hờ… [Dm]{lead: 0:4:3 2:3:0 4:3:2 6:3:0p}hờ) thâm [F]{lead: 0:4:3 4:3:0 6:2:1}(hờ).
+[Am]{lead: 0:3:2 4:3:2 6:3:0p}Ngoắt với [Dm G]{lead: 0:4:0 2:3:0 4:4:3 5:3:0 6:4:0}ơi [C]{lead: 0:5:3 6:4:0}chàng [F C]{lead: 0:4:3 2:3:0 4:5:3 6:3:0}mà nghĩa [Dm G]{lead: 0:4:0 4:6:3}(hờ) nặng [G]{lead: 2:5:3 3:4:0 4:4:3 5:3:0 6:4:0}tình thâm [C]{lead: 0:5:3}(hờ…).
+
+{section: Kết | pattern: nhip24_rai | bass: tắt}
+[C]
+
+{form: Dạo, A x2, Kết}

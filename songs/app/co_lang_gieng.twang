@@ -1,0 +1,45 @@
+{twang: 1}
+{title: Cô láng giềng}
+{artist: Hoàng Quý}
+{source: Giai điệu chép từ sheet cungtapnhac.com (Rê thứ 4/4, 47 ô), dịch xuống quãng 4 sang La thứ, đọc như sheet guitar (hạ một quãng tám), thế bấm phím 0–3; chùm ba móc đơn ghi bằng luyến lên–xuống, chùm ba móc kép rút còn hai nốt. Chỉ lời 1 của Hoàng Quý (không dùng lời 2 Tô Vũ viết thêm); chữ theo sheet, "cùng đứng" và "ngây thơ" theo hopamchuan. Hợp âm theo hopamchuan.com (Am), gọn còn Am F C E E7: G → C (ô "cô còn nhớ đến"), Dm → Am (ô "Em nói rằng"), F lướt trong ô "xưa khi tôi bước chân ra" bỏ, ô C "phương trời" dời xuống ô sau, ô "tôi" của "chờ đợi tôi" đổi E7 → E để tập hợp âm mới}
+{key: Am}
+{tempo: 70}
+
+{section: Dạo | pattern: Bolero rải | bass: tắt}
+[Am]{lead: 0:3:2 6:4:2 8:5:3 12:5:0 14:5:2} [E7]{lead: 0:6:0 4:6:4 8:5:2 12:4:2}
+
+{section: A | name: Lời 1 | pattern: Bolero rải | bass: mọi chỗ}
+Hôm [Am]{lead: 0:4:2 6:5:0 8:5:3 10:5:3 14:4:0}nay trời xuân bao tươi [Am]{lead: 0:4:2 12:4:2}thắm.
+Dừng [F]{lead: 0:3:2 6:4:2 8:5:3 10:5:0 12:5:2 13:5:3h 15:5:2p}bước phiêu linh về thăm [Am]{lead: 0:5:0 12:4:2}nhà.
+Chân [F]{lead: 0:3:2 6:4:2 8:5:3 10:5:0 14:5:2}bước trên đường đầy hoa [Am]{lead: 0:5:0 2:5:2h 4:4:2 12:5:2}đào rơi.
+Tôi [F E7]{lead: 0:5:3 6:6:0 8:5:2 10:4:0 12:5:3 14:5:2}đã hình dung nét ai đang [Am]{lead: 0:5:0 12:4:2}cười.
+Tôi [Am]{lead: 0:4:2 6:5:0 8:5:3 10:5:3 14:4:0}mơ trời xuân bao tươi [Am]{lead: 0:4:2 12:4:2}thắm.
+Đôi [F]{lead: 0:3:2 6:4:2 8:5:3 10:5:0 12:5:2 13:5:3h 15:5:2p}mắt trong đen màu hạt [Am]{lead: 0:5:0 12:4:2}huyền.
+Làn [F]{lead: 0:3:2 6:4:2 8:5:3 10:5:0 14:5:2}tóc mây chiều cùng gió [Am]{lead: 0:5:0 4:5:3 6:4:0 8:4:2}ngàn dâng sóng,
+[E7]{lead: 4:5:2 6:5:3 8:5:0 12:6:0}xao xuyến nỗi niềm [Am]{lead: 0:5:0}yêu.
+
+{section: B | name: Cô láng giềng ơi | pattern: Bolero quạt | bass: mọi chỗ}
+[E7]{lead: 4:2:0 8:2:1 12:4:2}{insert: bolero_bass_e7_am}Cô láng giềng [Am]{lead: 0:3:2 12:3:0 14:3:2}ơi,
+không biết [C]{lead: 0:3:0 6:5:3 8:3:0 12:3:0}cô còn nhớ đến [C]{lead: 0:4:2 12:4:2}tôi,
+đến [Am]{lead: 0:3:2 6:4:2 8:5:3 10:5:0 14:5:2}phút êm đềm ngày xưa [Am]{lead: 0:5:3 6:5:2 8:5:0 12:5:2 13:5:3h 15:5:2p}kia khi còn ngây [Am]{lead: 0:4:2}thơ.
+[E7]{lead: 4:2:0 8:2:1 12:4:2}{insert: bolero_bass_e7_am}Cô láng giềng [Am]{lead: 0:3:2 12:2:0 14:2:1}ơi,
+tuy cách [F]{lead: 0:3:2 6:3:0 8:4:2 10:3:0 14:4:3}xa phương trời tôi không [C]{lead: 0:4:2 12:4:2}hề quên
+[Am]{lead: 0:3:2 6:4:2 8:5:3 10:5:0 14:5:2}bóng ai bên bờ đường [Am]{lead: 0:4:2 12:4:2}quê.
+Đôi [F E7]{lead: 0:3:2 6:4:2 8:5:3 10:5:0 14:5:2 15:5:3h}mắt đăm đăm chờ tôi [Am]{lead: 0:5:0 12:4:2}về.
+
+{section: C | name: Năm xưa | pattern: Bolero rải | bass: mọi chỗ}
+Năm [Am]{lead: 0:4:2 4:3:2 6:2:0 8:2:1 10:2:0 14:3:2}xưa khi tôi bước chân ra [Am]{lead: 0:3:2}đi,
+[Am]{lead: 2:3:0 4:3:0 6:4:2 8:3:2 10:4:2 12:5:3 14:5:0}đôi ta cùng đứng bên hàng tường [C]{lead: 0:4:2}vi.
+[Am]{lead: 2:4:0 4:4:2 6:5:3 8:4:0 10:4:2 12:6:0 14:5:0}Em nói rằng em sẽ chờ đợi [E]{lead: 0:5:2}tôi,
+[E7]{lead: 2:6:3 6:5:2 8:5:3 12:5:2 13:5:3h 15:5:2p}đừng nói đến phân [Am]{lead: 0:5:0}ly.
+
+{section: B′ | name: Cô láng giềng ơi (cuối) | pattern: Bolero quạt | bass: mọi chỗ}
+[E7]{lead: 4:2:0 8:2:1 12:4:2}{insert: bolero_bass_e7_am}Cô láng giềng [Am]{lead: 0:3:2 12:2:0 14:2:1}ơi,
+nay bóng [F]{lead: 0:3:2 6:3:0 8:4:2 10:3:0 14:4:3}hoa bên thềm đã thắm [C]{lead: 0:4:2 12:4:2}rồi.
+Chân [Am]{lead: 0:3:2 6:4:2 8:5:3 10:5:0 14:5:2}bước vui bên bờ đường [Am]{lead: 0:4:2 12:4:2}quê.
+Em [F E7]{lead: 0:3:2 6:4:2 8:5:3 10:5:0 14:5:2 15:5:3h}có hay chăng giờ tôi [Am]{lead: 0:5:0}về.
+
+{section: Kết | pattern: Bolero quạt | bass: tắt}
+[Am]{lead: 0:5:0 0:4:2 0:3:2}
+
+{form: Dạo, A, B, C, B′, Kết}

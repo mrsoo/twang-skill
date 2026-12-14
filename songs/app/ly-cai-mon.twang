@@ -1,0 +1,30 @@
+{twang: 1}
+{title: Lý cái mơn}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu chép từ sheet Trần Kiết Tường sưu tập & ký âm (cungtapnhac.com/sheet-nhac/ly-cai-mon-8845, = vnguitar 4958); giữ tông gốc (ngũ cung D F G A C, kết D → Dm), 2/4, 21 ô; hợp âm tự đặt (sheet chỉ có giai điệu); lời truyền thống in trên sheet; bỏ dấu luyến}
+{key: Dm}
+{tempo: 76}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[F C]{lead: 0:3:2 2:2:1 4:3:0 6:4:3} [Dm]{lead: 0:2:3}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[Dm]{lead: 0:4:0 4:4:0 6:4:3h}Nhớ nhớ [C]{lead: 0:3:0 6:4:3}ai nhớ [C]{lead: 0:3:0 4:3:0 6:3:2h}ai vắng [Dm]{lead: 0:2:3}bóng
+[Dm]{lead: 4:2:3}Tiếng [F]{lead: 0:2:3 4:3:2}trống xa [C]{lead: 0:3:0 6:3:0}xa như [F]{lead: 0:4:3 2:3:2 4:3:0 5:3:2h 6:4:3}là kêu điệu chồng [C]{lead: 0:3:0 4:3:2 5:2:1 6:3:2}ta
+Chốn giang [Am]{lead: 0:3:2 3:3:0p 4:4:3 6:3:0}biên người có [Dm]{lead: 0:3:2 2:3:2 4:3:0 5:4:3 6:4:0 7:4:3h}biết có hay chăng [Dm]{lead: 0:4:0}là
+[F]{lead: 4:3:2 6:2:1}Lý tương [Dm]{lead: 0:2:3 2:2:3 3:1:1 4:3:2 6:2:1}tư lý phận Hằng [Dm]{lead: 0:2:3 4:3:2 6:3:2 7:2:1}Nga ô
+Thước [Am]{lead: 0:3:2 4:3:2 6:3:0p}qua sông [C]{lead: 0:3:0 4:2:1}Ngân
+Thương [G]{lead: 0:3:0 2:2:3 4:2:1 6:2:1 7:2:3h}nào để cho loan [F C]{lead: 0:3:2 2:2:1 4:3:0 6:4:3}phượng dầm [Dm]{lead: 0:2:3}sương. [Dm]
+
+{section: A′ | name: Lượt 2 | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[Dm]{lead: 0:4:0 4:4:0 6:4:3h}Nhớ nhớ [C]{lead: 0:3:0 6:4:3}ai nhớ [C]{lead: 0:3:0 4:3:0 6:3:2h}ai vắng [Dm]{lead: 0:2:3}bóng
+[Dm]{lead: 4:2:3}Tiếng [F]{lead: 0:2:3 4:3:2}trống xa [C]{lead: 0:3:0 6:3:0}xa như [F]{lead: 0:4:3 2:3:2 4:3:0 5:3:2h 6:4:3}là kêu điệu chồng [C]{lead: 0:3:0 4:3:2 5:2:1 6:3:2}ta
+Chốn giang [Am]{lead: 0:3:2 3:3:0p 4:4:3 6:3:0}biên người có [Dm]{lead: 0:3:2 2:3:2 4:3:0 5:4:3 6:4:0 7:4:3h}biết có hay chăng [Dm]{lead: 0:4:0}là
+[F]{lead: 4:3:2 6:2:1}Lý tương [Dm]{lead: 0:2:3 2:2:3 3:1:1 4:3:2 6:2:1}tư lý phận Hằng [Dm]{lead: 0:2:3 4:3:2 6:3:2 7:2:1}Nga ô
+Thước [Am]{lead: 0:3:2 4:3:2 6:3:0p}qua sông [C]{lead: 0:3:0 4:2:1}Ngân
+Thương [G]{lead: 0:3:0 2:2:3 4:2:1 6:2:1 7:2:3h}nào để cho loan [F C]{lead: 0:3:2 2:2:1 4:3:0 6:4:3}phượng dầm [Dm]{lead: 0:2:3}sương. [Dm]
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[Dm]
+
+{form: Dạo, A, A′, Kết}

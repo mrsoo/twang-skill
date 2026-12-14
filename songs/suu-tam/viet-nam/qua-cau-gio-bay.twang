@@ -1,0 +1,35 @@
+{twang: 1}
+{title: Qua cầu gió bay}
+{artist: Dân ca quan họ Bắc Ninh}
+{source: Giai điệu và lời 1 chép từ sheet PDF vnguitar.net (vnguitar.net/threads/qua-cau-gio-bay-dan-ca-viet-nam.2024/, file vnguitar.net-quacaugiobay.pdf, ghi "Dân ca Việt Nam – Phạm Duy sưu tầm", 2/4, "Brightly", Rê thứ ngũ cung, ô lấy đà + 16 ô); dạo là 3 ô cuối; bỏ lời Anh của Phạm Quang Tuấn in kèm; lời 2 ("cởi nhẫn… đánh rơi") theo hopamchuan.com/song/4361 (ghi "Dân ca quan họ"); dịch xuống quãng 4 (Rê thứ → La thứ) cho hợp âm thế mở và nốt phím 0–3; hợp âm theo sheet (Dm Am F → Am Em C); bỏ nốt láy ô 6 và dấu luyến; ô cuối (La ngân) ghép với ô lấy đà của lượt sau; tempo đặt 80; lượt 2 đàn không lời}
+{key: Am}
+{tempo: 80}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[C]{lead: 0:4:2 6:5:0} [Am]{lead: 0:5:0 2:5:0 4:4:2 5:4:0 6:4:2 7:3:0} [C]{lead: 0:4:2}
+
+{section: A | name: Cởi áo | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[Em]{lead: 6:3:2}Yêu [Am]{lead: 0:3:2 6:3:0 7:3:2}nhau cởi [Em]{lead: 0:2:0 2:3:2 4:3:0 6:2:0}áo ối a cho [Am]{lead: 0:3:2 6:4:2 7:4:0}nhau.
+Về [C]{lead: 0:4:2 6:3:0}nhà dối [Em]{lead: 0:4:2 4:3:0 6:3:2}rằng cha dối [Am]{lead: 0:4:2 4:3:2 5:3:0 6:3:2 7:2:0}mẹ a à a á [Am]{lead: 0:3:2 6:4:0}a.
+Rằng [C]{lead: 0:4:2 2:3:0 4:4:2 5:4:0 6:4:2 7:3:0}a ối a qua [Am]{lead: 0:5:0 6:4:0}cầu.
+Rằng [C]{lead: 0:4:2 2:3:0 4:4:2 5:4:0 6:4:2 7:3:0}a ối a qua [Am]{lead: 0:5:0 6:5:0}cầu.
+Tình [Am]{lead: 0:5:0 2:5:0 4:4:2 5:4:0 6:4:2 7:3:0}tình tình gió [C]{lead: 0:4:2 6:5:0}bay.
+Tình [Am]{lead: 0:5:0 2:5:0 4:4:2 5:4:0 6:4:2 7:3:0}tình tình gió [C]{lead: 0:4:2}bay.
+
+{section: A′ | name: Đàn | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[Em]{lead: 6:3:2} [Am]{lead: 0:3:2 6:3:0 7:3:2} [Em]{lead: 0:2:0 2:3:2 4:3:0 6:2:0} [Am]{lead: 0:3:2 6:4:2 7:4:0}
+[C]{lead: 0:4:2 6:3:0} [Em]{lead: 0:4:2 4:3:0 6:3:2} [Am]{lead: 0:4:2 4:3:2 5:3:0 6:3:2 7:2:0} [Am]{lead: 0:3:2 6:4:0}
+[C]{lead: 0:4:2 2:3:0 4:4:2 5:4:0 6:4:2 7:3:0} [Am]{lead: 0:5:0 6:4:0}
+[C]{lead: 0:4:2 2:3:0 4:4:2 5:4:0 6:4:2 7:3:0} [Am]{lead: 0:5:0 6:5:0}
+[Am]{lead: 0:5:0 2:5:0 4:4:2 5:4:0 6:4:2 7:3:0} [C]{lead: 0:4:2 6:5:0}
+[Am]{lead: 0:5:0 2:5:0 4:4:2 5:4:0 6:4:2 7:3:0} [C]{lead: 0:4:2}
+
+{section: A″ | name: Cởi nhẫn | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[Em]{lead: 6:3:2}Yêu [Am]{lead: 0:3:2 6:3:0 7:3:2}nhau cởi [Em]{lead: 0:2:0 2:3:2 4:3:0 6:2:0}nhẫn ối a cho [Am]{lead: 0:3:2 6:4:2 7:4:0}nhau.
+Về [C]{lead: 0:4:2 6:3:0}nhà dối [Em]{lead: 0:4:2 4:3:0 6:3:2}rằng cha dối [Am]{lead: 0:4:2 4:3:2 5:3:0 6:3:2 7:2:0}mẹ a à a á [Am]{lead: 0:3:2 6:4:0}a.
+Rằng [C]{lead: 0:4:2 2:3:0 4:4:2 5:4:0 6:4:2 7:3:0}a ối a qua [Am]{lead: 0:5:0 6:4:0}cầu.
+Rằng [C]{lead: 0:4:2 2:3:0 4:4:2 5:4:0 6:4:2 7:3:0}a ối a qua [Am]{lead: 0:5:0 6:5:0}cầu.
+Tình [Am]{lead: 0:5:0 2:5:0 4:4:2 5:4:0 6:4:2 7:3:0}tình tình đánh [C]{lead: 0:4:2 6:5:0}rơi.
+Tình [Am]{lead: 0:5:0 2:5:0 4:4:2 5:4:0 6:4:2 7:3:0}tình tình đánh [C]{lead: 0:4:2}rơi. [Em]
+
+{form: Dạo, A, A′, A″}

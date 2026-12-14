@@ -1,0 +1,26 @@
+{twang: 1}
+{title: Arirang (아리랑)}
+{artist: Dân ca Hàn Quốc}
+{source: Giai điệu (bản "Bonjo Arirang" phổ biến từ phim Arirang 1926 của Na Woon-gyu, 1902–1937) chép từ bản nhạc trong en.wikipedia.org/wiki/Arirang (Fa trưởng 9/8, 16 ô); dịch giọng sang Sol trưởng; 9/8 đổi thành 3/4 (một phách = 4 bước, nhịp đôi dài–ngắn trong phách ghi 3+1, ba móc đơn ghi 0/1/3 – gần đúng); đọc như sheet guitar, thế phím 0–3; lời dân gian (khổ 1 và khổ 2 như bản nhạc Wikipedia), Revised Romanization tự chuyển – hết bảo hộ; hợp âm tự đặt}
+{key: G}
+{tempo: 84}
+
+{section: Dạo | pattern: valse_rai | bass: tắt}
+[G]{lead: 0:3:0 7:3:2 8:3:0 11:3:2} [Em]{lead: 0:2:0 3:3:2 4:3:0 7:4:2 8:4:0 11:4:2} [C D]{lead: 0:3:0 7:3:2 8:3:0} [G]{lead: 0:3:0}
+
+{section: A | name: Lượt 1 | pattern: valse_rai | bass: tắt}
+[G]{lead: 0:4:0 7:4:2 8:4:0 11:4:2}Arirang [G]{lead: 0:3:0 7:3:2 8:3:0 11:3:2}arirang [Em]{lead: 0:2:0 4:3:2 5:2:0 7:3:2 8:3:0 11:4:2}arari[D]{lead: 0:4:0 7:4:2 8:4:0 9:4:2}yo,
+[G]{lead: 0:3:0 7:3:2 8:3:0 11:3:2}Arirang [Em]{lead: 0:2:0 3:3:2 4:3:0 7:4:2 8:4:0 11:4:2}gogaero [C D]{lead: 0:3:0 7:3:2 8:3:0}neomeogan[G]{lead: 0:3:0}da.
+[G]{lead: 0:2:3 8:2:3}Nareul [D]{lead: 0:2:3 4:2:0 8:3:2}beorigo [Em]{lead: 0:2:0 4:3:2 7:2:0 8:3:0 11:4:2}gasineun nim[D]{lead: 0:4:0 7:4:2 8:4:0 9:4:2}eun
+[G]{lead: 0:3:0 7:3:2 8:3:0 11:3:2}simnido [Em]{lead: 0:2:0 3:3:2 4:3:0 7:4:2 8:4:0 11:4:2}motgaseo [C D]{lead: 0:3:0 7:3:2 8:3:0}balbyeong nan[G]{lead: 0:3:0}da.
+
+{section: A′ | name: Lượt 2 | pattern: valse_bass_hop_bass | bass: tắt}
+[G]{lead: 0:4:0 7:4:2 8:4:0 11:4:2}Arirang [G]{lead: 0:3:0 7:3:2 8:3:0 11:3:2}arirang [Em]{lead: 0:2:0 4:3:2 5:2:0 7:3:2 8:3:0 11:4:2}arari[D]{lead: 0:4:0 7:4:2 8:4:0 9:4:2}yo,
+[G]{lead: 0:3:0 7:3:2 8:3:0 11:3:2}Arirang [Em]{lead: 0:2:0 3:3:2 4:3:0 7:4:2 8:4:0 11:4:2}gogaero [C D]{lead: 0:3:0 7:3:2 8:3:0}neomeogan[G]{lead: 0:3:0}da.
+[G]{lead: 0:2:3 8:2:3}Cheongcheon [D]{lead: 0:2:3 4:2:0 8:3:2}haneuren [Em]{lead: 0:2:0 4:3:2 7:2:0 8:3:0 11:4:2}byeoldo man[D]{lead: 0:4:0 7:4:2 8:4:0 9:4:2}ko,
+[G]{lead: 0:3:0 7:3:2 8:3:0 11:3:2}urine [Em]{lead: 0:2:0 3:3:2 4:3:0 7:4:2 8:4:0 11:4:2}gaseumen [C D]{lead: 0:3:0 7:3:2 8:3:0}kkumdo man[G]{lead: 0:3:0}ta.
+
+{section: Kết | pattern: valse_rai | bass: tắt}
+[G]{lead: 0:6:3 0:5:2 0:4:0 0:3:0 0:2:0 0:1:3}
+
+{form: Dạo, A, A′, Kết}

@@ -1,0 +1,28 @@
+{twang: 1}
+{title: Lý kéo chài}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu, hợp âm (Am C Em G) và 2 lời chép từ sheet PDF vnguitar.net/attachments/ly-keo-chai-pdf.12302/ (thread ly-keo-chai-dan-ca-nam-bo-tran-kiet-tuong.7776); chữ trong PDF lỗi font VNI nên đã giải mã lại dấu (hopamviet chặn tải). Giữ tông gốc La thứ. Ô 1/4 và 2/4 gộp thành ô 2/4 (chữ "Gió lên" thành nhịp lấy đà). Bỏ nốt láy nhỏ; ô "không ai chống chèo, ô hò" trên sheet thừa/thiếu một móc kép nên đã san lại cho đủ ô; sheet ♩=133, để 120 cho dễ đàn; hợp âm theo sheet, thêm vài chỗ tự đặt}
+{key: Am}
+{tempo: 120}
+
+{section: Dạo | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[Em]{lead: 0:4:2 2:4:0 4:4:2 6:3:0} [Am]{lead: 0:3:2}
+
+{section: A | name: Lời 1 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[Am]{lead: 4:2:1 6:3:2}Gió lên [Am]{lead: 0:4:2 2:3:2 4:4:2 6:3:2}rồi căng buồm cho [Am]{lead: 0:2:1 4:2:1 6:4:2}khoái,
+Gác chèo [C]{lead: 0:3:2 2:3:2 3:3:0p 4:3:2 5:2:1 6:2:0p 7:3:0}lên ta nướng khô [Am]{lead: 0:3:2 4:5:0}khoai, hò [Am]{lead: 0:3:2 6:5:0}hô!
+Nhậu [C]{lead: 0:4:2 2:4:2 4:3:0 6:3:0}cho tiêu hết mấy [Em]{lead: 0:4:2 4:4:0 6:4:2h}chai,
+khoan hỡi [Am]{lead: 0:5:3 2:5:0 6:4:2}khoan hò, bỏ [Am Em]{lead: 0:5:5 1:5:3p 2:5:5h 4:4:2}ghe mà nghiêng ngửa, [Em Am]{lead: 0:4:2 2:5:3 4:6:3 6:5:0}ớ ô là hò.
+[G]{lead: 0:3:0 4:3:0 6:3:2}Không ai chống [Em]{lead: 0:4:2 3:3:2 4:3:2 6:3:0}chèo, không ai chống [Am]{lead: 0:4:2 4:3:2 7:3:0p}chèo, ô [Am]{lead: 0:4:2 4:3:2 7:3:0p}hò ô [Em]{lead: 0:4:2 2:4:0 4:4:2 6:3:0}hò là hò ô [Am]{lead: 0:3:2}hô.
+
+{section: A′ | name: Lời 2 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[Am]{lead: 4:2:1 6:3:2}Bớ anh [Am]{lead: 0:4:2 2:3:2 4:4:2 6:3:2}chàng say mèm say [Am]{lead: 0:2:1 4:2:1 6:4:2}khướt,
+Tối ngày [C]{lead: 0:3:2 2:3:2 3:3:0p 4:3:2 5:2:1 6:2:0p 7:3:0}lo vui với ma [Am]{lead: 0:3:2 4:5:0}men, hò [Am]{lead: 0:3:2 6:5:0}hô!
+Nhậu [C]{lead: 0:4:2 2:4:2 4:3:0 6:3:0}cho năm hết tháng [Em]{lead: 0:4:2 4:4:0 6:4:2h}qua,
+khoan hỡi [Am]{lead: 0:5:3 2:5:0 6:4:2}khoan hò, biển [Am Em]{lead: 0:5:5 1:5:3p 2:5:5h 4:4:2}khơi mà dong ruổi, [Em Am]{lead: 0:4:2 2:5:3 4:6:3 6:5:0}ớ ô là hò.
+[G]{lead: 0:3:0 4:3:0 6:3:2}Không lo chết [Em]{lead: 0:4:2 3:3:2 4:3:2 6:3:0}chìm, không lo đói [Am]{lead: 0:4:2 4:3:2 7:3:0p}nghèo, ô [Am]{lead: 0:4:2 4:3:2 7:3:0p}hò ô [Em]{lead: 0:4:2 2:4:0 4:4:2 6:3:0}hò là hò ô [Am]{lead: 0:3:2}hô.
+
+{section: Kết | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[Am]{lead: 0:3:2 0:5:0}
+
+{form: Dạo, A, A′, Kết}

@@ -1,0 +1,33 @@
+{twang: 1}
+{title: Người ơi người ở đừng về}
+{artist: Dân ca quan họ Bắc Ninh}
+{source: Giai điệu và lời chép từ sheet vnguitar.net (vnguitar.net/threads/nguoi-oi-nguoi-o-dung-ve-dan-ca-quan-ho-bac-ninh.6644/, ảnh nguoi-o-dung-ve.png, ghi "Dân Ca Quan Họ Bắc Ninh", 2/4, 62 ô, 7 ô đầu "tự do – tha thiết", từ ô 8 "vào nhịp"); dịch lên một cung (Fa → Sol) cho hợp âm thế mở, cả bài phím 0–3; đàn đều nhịp cả đoạn tự do; hợp âm tự đặt theo giai điệu, tham khảo hopamchuan.com/song/8961 (G D Em C Bm Am, bỏ Bm); nốt chấm–móc ba ô 28 viết thành bốn móc kép đều; bỏ dấu luyến; tempo đặt 60; dạo là 4 ô cuối}
+{key: G}
+{tempo: 60}
+
+{section: Dạo | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[C]{lead: 0:1:3 6:1:0} [G]{lead: 0:2:3 6:2:3} [D]{lead: 0:3:2 2:2:3 4:2:0 6:3:2} [G]{lead: 0:3:0}
+
+{section: A | name: Người ơi | pattern: Rải 2/4 tám tiếng | bass: tắt}
+[G]{lead: 4:3:0 6:3:2}Người [G]{lead: 0:2:0 2:2:0 4:3:2 5:2:3 6:2:0 7:3:2}ơi người ở đừng [G]{lead: 0:3:0 4:2:3 6:1:0}về!
+Người [C]{lead: 0:1:3 6:1:0}ơi! [G]{lead: 0:2:3 6:2:3}
+Người [D]{lead: 0:3:2 2:2:3 4:2:0 6:3:2}ở đừng [G]{lead: 0:3:0 6:3:2}về.
+Người [Am]{lead: 0:3:2 4:2:3 6:1:0}về anh [C]{lead: 0:3:2 2:2:3 4:1:0 5:2:3 6:2:1 7:1:0}vẫn i [G]{lead: 0:2:3 3:1:0 4:2:3} [C]{lead: 0:1:0 1:2:3 2:1:0 3:1:3 4:1:0 6:2:3}có mấy [G]{lead: 0:2:0 4:3:2 5:2:3 6:2:0 7:3:2}trông i [Em]{lead: 0:2:0}theo.
+[G]{lead: 0:2:0 2:3:2 3:2:3 4:2:0}Trông i [D C]{lead: 0:3:2 2:3:0 4:4:2 6:3:0}nước tình [C]{lead: 0:3:2 2:3:0 3:3:2 4:2:0 5:3:2 6:3:0 7:3:2}chung là như nước [Em]{lead: 0:4:2 4:4:0 6:4:0}chảy mà này
+[Am]{lead: 0:4:2 2:3:2 3:2:0 4:3:2 6:3:0}cũng có a trông [G]{lead: 0:4:0 6:3:0}bèo,
+trông [Em]{lead: 0:4:0 2:4:2 4:4:0 5:5:2 6:4:0 7:4:2}bèo là bèo [G]{lead: 0:3:0 6:3:0 7:3:2}trôi.
+Người [G]{lead: 0:2:0 2:2:0 4:3:2 5:2:3 6:2:0 7:3:2}ơi người ở đừng [G]{lead: 0:3:0}về. [D]{lead: 6:3:2}
+Người [Am]{lead: 0:3:2 4:2:3 6:1:0}về em [C]{lead: 0:3:2 2:2:3 4:1:0 5:2:3 6:2:1 7:1:0}vẫn i [G]{lead: 0:2:3 3:1:0 4:2:3} [C]{lead: 0:1:0 1:2:3 2:1:0 3:1:3 4:1:0 6:2:3}có mấy [G]{lead: 0:2:0 4:3:2 5:2:3 6:2:0 7:3:2}khóc i [G]{lead: 0:3:0}thầm.
+[G]{lead: 0:2:0 2:3:2 3:2:3 4:2:0}Đôi a [D C]{lead: 0:3:2 2:3:0 4:4:2 6:3:0}bên là [C]{lead: 0:3:2 2:3:2 3:2:0 4:2:0 5:3:2 6:3:0 7:3:2}bên sóng như vạt [G]{lead: 0:2:0 4:4:0 6:4:0}áo mà này
+[Em]{lead: 0:4:2 2:2:0 4:3:2 6:3:0}cũng có a ướt [D]{lead: 0:4:0 6:3:0}đẫm,
+ướt [G]{lead: 0:4:0 2:3:0 4:2:0 5:2:3 6:2:0 7:3:2}đẫm như [G]{lead: 0:3:0 6:3:0 7:3:2}mưa.
+Người [G]{lead: 0:2:0 2:2:0 4:3:2 5:2:3 6:2:0 7:3:2}ơi người ở đừng [G]{lead: 0:3:0}về. [D]{lead: 6:3:2}
+Người [Am]{lead: 0:3:2 4:2:3 6:1:0 7:2:3}về em [C]{lead: 0:3:2 2:2:3 4:1:0 5:2:3 6:2:1 7:1:0}dặn i [G]{lead: 0:2:3 3:1:0 4:2:3} [C]{lead: 0:1:0 2:2:3 3:1:3 4:1:0 6:2:3}có mấy [G]{lead: 0:2:0 4:3:2 5:2:3 6:2:0 7:3:2}tái i [Em]{lead: 0:3:0}hồi.
+[G]{lead: 0:2:0 2:3:2 3:2:3 4:2:0 6:3:2}Yêu i a [D C]{lead: 0:3:2 2:3:0 4:4:2 6:3:0}em thời [C]{lead: 0:3:2 2:2:0 4:2:0 5:3:2 6:3:0 7:3:2}em mong anh gìn [G]{lead: 0:2:0 4:4:0 6:4:0}giữ mà này
+[Em]{lead: 0:4:2 2:2:0 4:3:2 6:3:0}cũng có a đừng [D]{lead: 0:4:0 6:3:0}ngồi,
+đừng [G]{lead: 0:4:0 2:3:0 4:3:2 5:2:3 6:2:0 7:3:2}ngồi với [G]{lead: 0:3:0 6:3:0 7:3:2}ai.
+Người [G]{lead: 0:2:0 2:2:0 4:3:2 5:2:3 6:2:0 7:3:2}ơi người ở đừng [G]{lead: 0:3:0}về [G]{lead: 4:2:3 6:1:0}
+Người [C]{lead: 0:1:3 6:1:0}ớ ơ [G]{lead: 0:2:3 6:2:3}ơi!
+Người [D]{lead: 0:3:2 2:2:3 4:2:0 6:3:2}ở ớ đừng [G]{lead: 0:3:0}về.
+
+{form: Dạo, A}

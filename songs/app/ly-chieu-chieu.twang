@@ -1,0 +1,28 @@
+{twang: 1}
+{title: Lý chiều chiều}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu chép từ sheet Trần Kiết Tường ký âm (vnguitar.net, thread 6683, ảnh vnguitar.net/attachments/ly-chieu-chieu-png.8816/); giữ tông gốc G (1 thăng, kết G), 2/4, 1 nhịp lấy đà + 16 ô; nhịp lấy đà (một móc đơn) ghi thành một ô đệm có nốt ở cuối; hợp âm tự đặt (sheet chỉ có giai điệu); lời in trên sheet; bỏ dấu luyến}
+{key: G}
+{tempo: 66}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[D]{lead: 0:2:0 2:3:2 3:2:3 4:2:0 5:2:3h 6:2:0 7:3:2} [G]{lead: 0:4:4 2:3:0}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[G]{lead: 6:4:0}Chiều [G]{lead: 0:4:0 6:3:0 7:3:2h}chiều ra [Am]{lead: 0:2:0 2:3:2}đứng [D]{lead: 0:3:0 2:4:4 4:5:0}tây lầu [G]{lead: 0:4:0}tây.
+[G]{lead: 0:4:0 4:5:2 6:5:0p}Tây lầu [C]{lead: 0:3:0 6:2:0 7:3:2}tây.
+Thấy [G]{lead: 0:3:0 2:4:4 4:4:0 6:3:0 7:3:2h}cô tang tình gánh [Am]{lead: 0:2:0 2:3:2 6:3:2 7:2:3}nước tưới [D]{lead: 0:2:0 2:3:2 3:2:3 4:2:0 5:2:3h 6:2:0 7:3:2}cây tưới cây ngô [G]{lead: 0:4:4 2:3:0}đồng.
+[Em]{lead: 0:4:2 2:3:0 3:3:2h 4:4:2 6:4:0}Xui ai xui trong [Am]{lead: 0:5:0 6:4:0}lòng trong [D7]{lead: 0:6:3 2:5:0 4:4:0 6:5:3}lòng tôi
+[G]{lead: 0:4:0 6:2:0}thương thương [D]{lead: 0:2:0 2:3:2 3:2:3 4:2:0 5:2:3h 6:2:0 7:3:2}cô tưới cây ngô [G]{lead: 0:4:4 2:3:0}đồng.
+
+{section: A′ | name: Lượt 2 | pattern: Bolero 2/4 | bass: tắt}
+[G]{lead: 6:4:0}Chiều [G]{lead: 0:4:0 6:3:0 7:3:2h}chiều ra [Am]{lead: 0:2:0 2:3:2}đứng [D]{lead: 0:3:0 2:4:4 4:5:0}tây lầu [G]{lead: 0:4:0}tây.
+[G]{lead: 0:4:0 4:5:2 6:5:0p}Tây lầu [C]{lead: 0:3:0 6:2:0 7:3:2}tây.
+Thấy [G]{lead: 0:3:0 2:4:4 4:4:0 6:3:0 7:3:2h}cô tang tình gánh [Am]{lead: 0:2:0 2:3:2 6:3:2 7:2:3}nước tưới [D]{lead: 0:2:0 2:3:2 3:2:3 4:2:0 5:2:3h 6:2:0 7:3:2}cây tưới cây ngô [G]{lead: 0:4:4 2:3:0}đồng.
+[Em]{lead: 0:4:2 2:3:0 3:3:2h 4:4:2 6:4:0}Xui ai xui trong [Am]{lead: 0:5:0 6:4:0}lòng trong [D7]{lead: 0:6:3 2:5:0 4:4:0 6:5:3}lòng tôi
+[G]{lead: 0:4:0 6:2:0}thương thương [D]{lead: 0:2:0 2:3:2 3:2:3 4:2:0 5:2:3h 6:2:0 7:3:2}cô tưới cây ngô [G]{lead: 0:4:4 2:3:0}đồng.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[G]
+
+{form: Dạo, A, A′, Kết}

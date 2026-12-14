@@ -1,0 +1,24 @@
+{twang: 1}
+{title: Oh! Susanna}
+{artist: Stephen Foster (1848)}
+{source: Giai điệu chép từ bản nhạc trong Wikipedia tiếng Pháp "Oh! Susanna (chanson)" (Sol trưởng 2/4, chép theo bản in 1848: lời 1 + điệp khúc); hai ô 2/4 ghép thành một ô 4/4; hợp âm theo bè piano cùng trang, giản lược; lời Stephen Foster (1826–1864, công bố 1848, hết bảo hộ): chỉ dùng lời 1 và điệp khúc, chuẩn hoá chính tả giọng minstrel ("wid"→"with", "gwyne"→"going"), bỏ hẳn các lời gốc có từ ngữ phân biệt chủng tộc}
+{key: G}
+{tempo: 112}
+
+{section: Dạo | pattern: country_boom_chick | bass: tắt}
+[G]{lead: 0:2:0 2:2:3 4:2:3 6:1:0 8:2:3 10:2:0 12:3:0 14:3:2} [D7 G]{lead: 0:2:0 2:2:0 4:3:2 6:3:2 8:3:0 14:3:0 15:3:2}
+
+{section: A | name: Lời 1 | pattern: country_boom_chick | bass: mọi chỗ}
+I [G]{lead: 0:2:0 2:2:3 4:2:3 6:1:0 8:2:3 10:2:0 12:3:0 15:3:2}came from Alabama with my [G D7]{lead: 0:2:0 2:2:0 4:3:2 6:3:0 8:3:2 14:3:0 15:3:2}banjo on my knee, I'm
+[G]{lead: 0:2:0 2:2:3 4:2:3 6:1:0 8:2:3 10:2:0 12:3:0 15:3:2}going to Louisiana, my [D7 G]{lead: 0:2:0 2:2:0 4:3:2 6:3:2 8:3:0 14:3:0 15:3:2}true love for to see. It
+[G]{lead: 0:2:0 2:2:3 4:2:3 7:1:0 8:2:3 10:2:0 12:3:0 15:3:2}rained all night the day I left, the [G D7]{lead: 0:2:0 2:2:0 4:3:2 6:3:0 8:3:2 14:3:0 15:3:2}weather it was dry, the
+[G]{lead: 0:2:0 2:2:3 4:2:3 6:1:0 8:2:3 10:2:0 12:3:0 15:3:2}sun so hot I froze to death, Su[D7 G]{lead: 0:2:0 1:2:0 4:3:2 7:3:2 8:3:0}sanna, don't you cry.
+
+{section: B | name: Điệp khúc | pattern: country_boom_chicka | bass: mọi chỗ}
+[C]{lead: 0:2:1 4:2:1 8:1:0 10:1:0 14:1:0}Oh! Susanna, oh [G D7]{lead: 0:2:3 2:2:3 4:2:0 6:3:0 8:3:2 14:3:0 15:3:2}don't you cry for me, I've
+[G]{lead: 0:2:0 2:2:3 4:2:3 6:1:0 8:2:3 10:2:0 12:3:0 14:3:2}come from Alabama with my [D7 G]{lead: 0:2:0 2:2:0 4:3:2 6:3:2 8:3:0}banjo on my knee.
+
+{section: Kết | pattern: country_boom_chick | bass: tắt}
+[G]{lead: 0:6:3 0:5:2 0:4:0 0:3:0 0:2:0 0:1:3}
+
+{form: Dạo, A, B x2, Kết}

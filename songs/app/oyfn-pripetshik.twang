@@ -1,0 +1,24 @@
+{twang: 1}
+{title: Oyfn Pripetshik (Bên bếp lửa)}
+{artist: Mark Warshawsky (1848–1907)}
+{source: Nhạc và lời Mark M. Warshawsky (†1907), in trong tập "Yidishe folkslider" (Kiev, 1900), hết bảo hộ. Giai điệu chép từ bản nhạc LilyPond trong en.wikipedia.org/wiki/Oyfn_Pripetshik (Đô thứ, 3/4), dịch xuống La thứ; lời Yiddish gốc theo cùng bài, phiên âm Latinh YIVO tự chuyển. Thay cho Tumbalalaika (bản phổ biến do Abraham Ellstein †1963 công bố 1940, còn bảo hộ). Hợp âm tự đặt (phổ thông); điệp khúc hát cùng giai điệu lời 1}
+{key: Am}
+{tempo: 72}
+
+{section: Dạo | pattern: Boston rải 3-2-1-3-2 | bass: tắt}
+[Dm]{lead: 0:1:5 2:1:0 4:1:3 6:1:1 8:2:3 10:2:0} [Am]{lead: 0:2:3 2:1:1 4:1:0 6:2:1 8:3:2} [E7]{lead: 0:2:0 2:2:3 4:2:1 8:2:0} [Am]{lead: 0:3:2}
+
+{section: A | name: Lời 1 | pattern: Boston rải 3-2-1-3-2 | bass: mọi chỗ}
+[Am]{lead: 0:3:2 2:2:0 4:2:1 6:2:1 8:2:1}Oyfn pripetshik [E7]{lead: 0:2:0 2:2:3 4:2:1 6:2:0 8:3:2}brent a fayerl, [C]{lead: 0:2:1 2:3:0 4:2:1 8:2:3}un in shtub iz [E7]{lead: 0:1:0}heys,
+[Dm]{lead: 0:1:5 2:1:0 4:1:3 6:1:1 8:2:3 10:2:0}un der rebe lernt [Am]{lead: 0:2:3 2:1:1 4:1:0 6:2:1 8:3:2}kleyne kinderlekh [E7]{lead: 0:2:0 2:2:3 4:2:1 8:2:3}dem alef- [E7]{lead: 0:1:0}beys.
+[Dm]{lead: 0:1:5 2:1:0 4:1:3 6:1:1 8:2:3 10:2:0}Un der rebe lernt [Am]{lead: 0:2:3 2:1:1 4:1:0 6:2:1 8:3:2}kleyne kinderlekh [E7]{lead: 0:2:0 2:2:3 4:2:1 8:2:0}dem alef- [Am]{lead: 0:3:2}beys.
+
+{section: B | name: Điệp khúc | pattern: Boston rải 3-2-1-3-2 | bass: mọi chỗ}
+[Am]{lead: 0:3:2 2:2:0 4:2:1 6:2:1 8:2:1}Zet zhe, kinderlekh, [E7]{lead: 0:2:0 2:2:3 4:2:1 6:2:0 8:3:2}gedenkt zhe, tayere, [C]{lead: 0:2:1 2:3:0 4:2:1 8:2:3}vos ir lernt [E7]{lead: 0:1:0}do;
+[Dm]{lead: 0:1:5 2:1:0 4:1:3 6:1:1 8:2:3 10:2:0}zogt zhe nokh a mol [Am]{lead: 0:2:3 2:1:1 4:1:0 6:2:1 8:3:2}un take nokh a mol: [E7]{lead: 0:2:0 2:2:3 4:2:1 8:2:3}komets-alef: [E7]{lead: 0:1:0}o!
+[Dm]{lead: 0:1:5 2:1:0 4:1:3 6:1:1 8:2:3 10:2:0}Zogt zhe nokh a mol [Am]{lead: 0:2:3 2:1:1 4:1:0 6:2:1 8:3:2}un take nokh a mol: [E7]{lead: 0:2:0 2:2:3 4:2:1 8:2:0}komets-alef: [Am]{lead: 0:3:2}o!
+
+{section: Kết | pattern: Boston rải 3-2-1-3-2 | bass: tắt}
+[Am]{lead: 0:3:2}
+
+{form: Dạo, A, B, Kết}

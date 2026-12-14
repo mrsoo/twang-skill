@@ -1,0 +1,30 @@
+{twang: 1}
+{title: Lý thiên thai}
+{artist: Dân ca Quảng Nam}
+{source: Giai điệu và lời chép từ sheet vnguitar.net/threads/ly-thien-thai-dan-ca-quang-nam.10413/ (ảnh vnguitar.net/attachments/ly-thien-thai-dan-ca-quang-nam-png.11497/; 2/4, lấy đà + 22 ô, sheet không ghi người ký âm). Giữ tông gốc: hoá biểu không dấu, ngũ cung kết Mi (Mi Sol La Si Rê) nên đặt giọng Mi thứ. Ô kế cuối sheet ghi 2 móc kép + nốt trắng (thừa trường độ) và ô cuối chỉ một móc đơn Mi: gộp thành một ô, nốt Mi ngân rồi sang Kết. Bỏ các nốt láy nhỏ. Hợp âm tự đặt (sheet chỉ có giai điệu). Sheet không ghi tempo, chọn 76. Bài ngắn nên hát 2 lượt cùng lời, lượt 2 đổi sang quạt}
+{key: Em}
+{tempo: 76}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[G Em]{lead: 0:5:2 2:4:0 4:4:2 5:4:0 6:4:2 7:3:0} [Em]{lead: 0:4:2 1:3:0 2:4:2}
+
+{section: A | name: Lượt 1 | pattern: Rải 2/4 | bass: tắt}
+[Em]{lead: 4:4:2 6:4:0}Xem [Em]{lead: 0:4:2}lên [C G]{lead: 4:3:0 5:4:0 6:4:2 7:3:0}hòn [Em]{lead: 0:4:2}núi,
+[Em]{lead: 4:4:2 6:4:0}hòn [Em Am]{lead: 0:4:2 4:3:2 6:3:0}núi ta ní [Em G]{lead: 0:4:2 2:3:0 4:2:0 6:2:3}nọ thiên [D]{lead: 0:3:2}thai.
+[G]{lead: 0:3:0 4:2:0}Thấy i [D G]{lead: 0:3:2 3:3:0 4:2:0 6:3:2}đôi thấy i đôi [G]{lead: 2:3:0 4:4:0 6:4:0}con chiền chiền [Em]{lead: 0:4:2}chiện,
+[G]{lead: 0:3:0 4:2:0}thấy i [D G]{lead: 0:3:2 3:3:0 4:2:0 6:3:2}đôi thấy i đôi [G]{lead: 2:3:0 4:4:0 6:4:0}con chiền chiền [Em Am]{lead: 0:4:2 4:3:2 6:3:0}chiện,
+ta ní [Em]{lead: 0:4:2 2:4:2 3:3:0 4:4:2 6:4:0}nọ i ăn [Am]{lead: 0:5:0 6:4:0}xoài.
+A [G]{lead: 2:5:2 4:4:0}i a [C]{lead: 4:4:2 6:4:0}ăn [G Em]{lead: 0:5:2 2:4:0 4:4:2 5:4:0 6:4:2 7:3:0}xoài chín [Em]{lead: 0:4:2 1:3:0 2:4:2}cậy.
+
+{section: A′ | name: Lượt 2 | pattern: Quạt 2/4 bùm–chát | bass: tắt}
+[Em]{lead: 4:4:2 6:4:0}Xem [Em]{lead: 0:4:2}lên [C G]{lead: 4:3:0 5:4:0 6:4:2 7:3:0}hòn [Em]{lead: 0:4:2}núi,
+[Em]{lead: 4:4:2 6:4:0}hòn [Em Am]{lead: 0:4:2 4:3:2 6:3:0}núi ta ní [Em G]{lead: 0:4:2 2:3:0 4:2:0 6:2:3}nọ thiên [D]{lead: 0:3:2}thai.
+[G]{lead: 0:3:0 4:2:0}Thấy i [D G]{lead: 0:3:2 3:3:0 4:2:0 6:3:2}đôi thấy i đôi [G]{lead: 2:3:0 4:4:0 6:4:0}con chiền chiền [Em]{lead: 0:4:2}chiện,
+[G]{lead: 0:3:0 4:2:0}thấy i [D G]{lead: 0:3:2 3:3:0 4:2:0 6:3:2}đôi thấy i đôi [G]{lead: 2:3:0 4:4:0 6:4:0}con chiền chiền [Em Am]{lead: 0:4:2 4:3:2 6:3:0}chiện,
+ta ní [Em]{lead: 0:4:2 2:4:2 3:3:0 4:4:2 6:4:0}nọ i ăn [Am]{lead: 0:5:0 6:4:0}xoài.
+A [G]{lead: 2:5:2 4:4:0}i a [C]{lead: 4:4:2 6:4:0}ăn [G Em]{lead: 0:5:2 2:4:0 4:4:2 5:4:0 6:4:2 7:3:0}xoài chín [Em]{lead: 0:4:2 1:3:0 2:4:2}cậy.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[Em]{lead: 0:4:2 0:6:0}
+
+{form: Dạo, A, A′, Kết}

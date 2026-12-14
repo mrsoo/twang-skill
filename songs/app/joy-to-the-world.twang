@@ -1,0 +1,28 @@
+{twang: 1}
+{title: Joy to the World (Mừng Chúa ra đời)}
+{artist: Lời Isaac Watts (1674–1748) – nhạc Lowell Mason (1792–1872)}
+{source: Lời Isaac Watts (†1748, in 1719), nhạc "Antioch" Lowell Mason (†1872, in 1839 trong "The Modern Psalmist" No. 144); hết bảo hộ. Giai điệu bè soprano chép từ bản LilyPond trong en.wikipedia.org/wiki/Joy_to_the_World (ghi nguồn Mason 1839, archive.org/details/modernpsalmistco00maso), Rê trưởng 2/4; lời khổ 1 theo cùng bản, khổ 2 (bản 1719) theo cùng bài. Hợp âm tự đặt (phổ thông)}
+{key: D}
+{tempo: 96}
+
+{section: Dạo | pattern: Hành khúc 2/4 | bass: tắt}
+[D]{lead: 0:4:4 2:2:3 6:2:0} [D A7]{lead: 0:3:2 3:3:0 4:4:4 6:3:0} [D A7]{lead: 0:4:4 4:4:2} [D]{lead: 0:4:0}
+
+{section: A | name: Lời 1 | pattern: Hành khúc 2/4 | bass: mọi chỗ}
+[D]{lead: 0:2:3 4:2:2 7:2:0}Joy to the [D G]{lead: 0:3:2 6:3:0}world, the [D A7]{lead: 0:4:4 4:4:2}Lord is [D]{lead: 0:4:0 6:3:2}come! Let
+[G]{lead: 0:2:0 6:2:0}earth re- [A]{lead: 0:2:2 6:2:2}ceive her [D]{lead: 0:2:3}King; [D]{lead: 6:2:3}Let
+[D]{lead: 0:2:3 2:2:2 4:2:0 6:3:2}ev'ry heart pre- [D]{lead: 0:3:2 3:3:0 4:4:4 6:2:3}pare Him room, And [D]{lead: 0:2:3 2:2:2 4:2:0 6:3:2}heav'n and nature [D]{lead: 0:3:2 3:3:0 4:4:4 6:4:4}sing, And
+[D]{lead: 0:4:4 2:4:4 4:4:4 6:4:4 7:3:0}heav'n and nature [D]{lead: 0:3:2 6:3:0 7:4:4}sing, And [A7]{lead: 0:4:2 2:4:2 4:4:2 6:4:2 7:4:4}heaven, and heav- [A7]{lead: 0:3:0 6:4:4 7:4:2}en, and
+[D G]{lead: 0:4:4 2:2:3 6:2:0}nature [D A7]{lead: 0:3:2 3:3:0 4:4:4 6:3:0} [D A7]{lead: 0:4:4 4:4:2}sing. [D]{lead: 0:4:0}
+
+{section: A′ | name: Lời 2 | pattern: Hành khúc 2/4 | bass: mọi chỗ}
+[D]{lead: 0:2:3 4:2:2 7:2:0}Joy to the [D G]{lead: 0:3:2 6:3:0}earth, the [D A7]{lead: 0:4:4 4:4:2}Saviour [D]{lead: 0:4:0 6:3:2}reigns! Let
+[G]{lead: 0:2:0 6:2:0}men their [A]{lead: 0:2:2 6:2:2}songs em- [D]{lead: 0:2:3}ploy; [D]{lead: 6:2:3}While
+[D]{lead: 0:2:3 2:2:2 4:2:0 6:3:2}fields and floods, [D]{lead: 0:3:2 3:3:0 4:4:4 6:2:3}rocks, hills and plains Re- [D]{lead: 0:2:3 2:2:2 4:2:0 6:3:2}peat the sounding [D]{lead: 0:3:2 3:3:0 4:4:4 6:4:4}joy, Re-
+[D]{lead: 0:4:4 2:4:4 4:4:4 6:4:4 7:3:0}peat the sounding [D]{lead: 0:3:2 6:3:0 7:4:4}joy, Re- [A7]{lead: 0:4:2 2:4:2 4:4:2 6:4:2 7:4:4}peat, re- [A7]{lead: 0:3:0 6:4:4 7:4:2}peat the
+[D G]{lead: 0:4:4 2:2:3 6:2:0}sounding [D A7]{lead: 0:3:2 3:3:0 4:4:4 6:3:0} [D A7]{lead: 0:4:4 4:4:2}joy. [D]{lead: 0:4:0}
+
+{section: Kết | pattern: Hành khúc 2/4 | bass: tắt}
+[D]{lead: 0:4:0}
+
+{form: Dạo, A, A′, Kết}

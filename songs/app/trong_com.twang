@@ -1,0 +1,40 @@
+{twang: 1}
+{title: Trống cơm}
+{artist: Dân ca Bắc Bộ}
+{source: Giai điệu và lời chép từ lead sheet cungtapnhac.com/sheet-nhac/trong-com (Sol trưởng 2/4), dãn đôi trường độ thành 4/4 cho khớp điệu, đọc như sheet guitar (kêu thấp hơn nốt viết một quãng tám, thế đầu cần phím 0–3); hợp âm sheet G Bm Em D7 C D gọn theo giáo trình còn G Em C D: Bm → G ở ô 2 (giai điệu D D D G), Bm → Em ở ô 7 và 21 (giai điệu B G, B B), D7 → D ở ô 4; sheet không ghi tempo, 100 là chọn cho người học; Dạo lấy 2 ô cuối}
+{key: G}
+{tempo: 100}
+
+{section: Dạo | pattern: Fox 4/4 | bass: tắt}
+[G]{lead: 0:5:2 4:4:0 8:5:2 10:4:0 12:5:2 14:5:0} [G]{lead: 0:6:3 12:4:0}
+
+{section: A | name: Lượt 1 | pattern: Fox 4/4 | bass: mọi chỗ}
+Tình [G]{lead: 0:4:0 4:3:0 8:3:0 12:3:0}bằng có cái trống [G]{lead: 0:4:0 6:4:0 8:4:0 12:3:0}cơm,
+khen ai khéo [Em]{lead: 0:3:0 4:3:0 6:3:0 8:4:0 10:5:3 12:4:0}vỗ ố mấy bông mà nên [D]{lead: 0:4:0 4:3:0 6:3:0 8:4:0 10:5:3 12:4:0}bông, ố mấy bông mà nên [G]{lead: 0:4:0 12:3:0}bông.
+Một [G]{lead: 0:3:0 6:3:2 8:3:0 12:3:2}đàn tang tình con [Em]{lead: 0:2:0 12:3:0}xít,
+một [Em]{lead: 0:3:0 6:3:2 8:3:0 12:3:2}đàn tang tình con [G]{lead: 0:2:0 4:2:0 6:2:0 8:4:0 12:4:2}xít ố mấy lội [G]{lead: 0:4:0 4:4:2 8:4:0 12:4:2}lội lội [C]{lead: 0:3:0 4:3:0 6:3:0 8:4:2 10:4:0 12:4:2 14:3:0}sông,
+ố mấy đi [D]{lead: 0:4:0 4:4:2 8:3:0 12:4:2}tìm em nhớ thương [G]{lead: 0:4:0 12:4:0 14:4:0}ai.
+Đôi con [G]{lead: 0:3:0 4:3:0 6:3:0 8:4:0 10:4:2 12:4:0 14:4:2}mắt ố mấy lim [G]{lead: 0:3:0 12:4:0 14:4:0}dim,
+đôi con [G]{lead: 0:3:0 4:3:0 6:3:0 8:4:0 10:4:2 12:4:0 14:4:2}mắt ố mấy lim [G]{lead: 0:3:0 12:3:0}dim.
+Một [Em]{lead: 0:3:0 6:3:2 8:3:0 12:3:2}bầy tang tình con [D]{lead: 0:4:0 8:2:3 14:1:0}nhện ô ố [G]{lead: 0:2:3 4:2:0 8:2:3 12:2:0 14:3:2}ô ô mấy giăng [Em]{lead: 0:2:0 12:2:0}tơ,
+giăng [Em]{lead: 0:2:0 4:2:0 6:2:3 8:2:3 12:2:0 14:3:2}tơ ố mấy đi [C]{lead: 0:3:0 4:4:2 8:3:0 12:4:2}tìm em nhớ thương [D]{lead: 0:4:0 12:4:0}ai.
+Duyên [G]{lead: 0:5:2 4:4:0 8:5:2 10:4:0 12:5:2 14:5:0}nợ khách tang [G]{lead: 0:6:3 12:4:0}bồng,
+duyên [G]{lead: 0:5:2 4:4:0 8:5:2 10:4:0 12:5:2 14:5:0}nợ khách tang [G]{lead: 0:6:3 12:4:0}bồng.
+
+{section: A′ | name: Lượt 2 | pattern: Disco | bass: mọi chỗ}
+Tình [G]{lead: 0:4:0 4:3:0 8:3:0 12:3:0}bằng có cái trống [G]{lead: 0:4:0 6:4:0 8:4:0 12:3:0}cơm,
+khen ai khéo [Em]{lead: 0:3:0 4:3:0 6:3:0 8:4:0 10:5:3 12:4:0}vỗ ố mấy bông mà nên [D]{lead: 0:4:0 4:3:0 6:3:0 8:4:0 10:5:3 12:4:0}bông, ố mấy bông mà nên [G]{lead: 0:4:0 12:3:0}bông.
+Một [G]{lead: 0:3:0 6:3:2 8:3:0 12:3:2}đàn tang tình con [Em]{lead: 0:2:0 12:3:0}xít,
+một [Em]{lead: 0:3:0 6:3:2 8:3:0 12:3:2}đàn tang tình con [G]{lead: 0:2:0 4:2:0 6:2:0 8:4:0 12:4:2}xít ố mấy lội [G]{lead: 0:4:0 4:4:2 8:4:0 12:4:2}lội lội [C]{lead: 0:3:0 4:3:0 6:3:0 8:4:2 10:4:0 12:4:2 14:3:0}sông,
+ố mấy đi [D]{lead: 0:4:0 4:4:2 8:3:0 12:4:2}tìm em nhớ thương [G]{lead: 0:4:0 12:4:0 14:4:0}ai.
+Đôi con [G]{lead: 0:3:0 4:3:0 6:3:0 8:4:0 10:4:2 12:4:0 14:4:2}mắt ố mấy lim [G]{lead: 0:3:0 12:4:0 14:4:0}dim,
+đôi con [G]{lead: 0:3:0 4:3:0 6:3:0 8:4:0 10:4:2 12:4:0 14:4:2}mắt ố mấy lim [G]{lead: 0:3:0 12:3:0}dim.
+Một [Em]{lead: 0:3:0 6:3:2 8:3:0 12:3:2}bầy tang tình con [D]{lead: 0:4:0 8:2:3 14:1:0}nhện ô ố [G]{lead: 0:2:3 4:2:0 8:2:3 12:2:0 14:3:2}ô ô mấy giăng [Em]{lead: 0:2:0 12:2:0}tơ,
+giăng [Em]{lead: 0:2:0 4:2:0 6:2:3 8:2:3 12:2:0 14:3:2}tơ ố mấy đi [C]{lead: 0:3:0 4:4:2 8:3:0 12:4:2}tìm em nhớ thương [D]{lead: 0:4:0 12:4:0}ai.
+Duyên [G]{lead: 0:5:2 4:4:0 8:5:2 10:4:0 12:5:2 14:5:0}nợ khách tang [G]{lead: 0:6:3 12:4:0}bồng,
+duyên [G]{lead: 0:5:2 4:4:0 8:5:2 10:4:0 12:5:2 14:5:0}nợ khách tang [G]{lead: 0:6:3}bồng.
+
+{section: Kết | pattern: Fox 4/4 | bass: tắt}
+[G]{lead: 0:6:3 0:4:0 0:3:0 0:2:0}
+
+{form: Dạo, A, A′, Kết}

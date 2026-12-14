@@ -1,0 +1,20 @@
+{twang: 1}
+{title: Lý Ba Tri}
+{artist: Dân ca Nam Bộ}
+{source: Giai điệu chép từ sheet vnguitar.net/threads/ly-ba-tri-dan-ca-nam-bo-tran-kiet-tuong.7772/ (Thanh Hường hát, Trần Kiết Tường sưu tầm – ghi âm; Hơi chậm – Trữ tình, ♩=72). Tông gốc Sol (kết G, có Si giáng) → dịch lên một cung thành La thứ cho thế đầu cần (Si giáng → Đô). Bỏ nốt láy nhỏ (Đô→Rê, Sol thăng→La, Fa thăng→La, La→Si giáng của bản gốc). Dấu hồi + khung 1/2 trải thành hai lượt đi thẳng. Hợp âm tự đặt (sheet chỉ có giai điệu)}
+{key: Am}
+{tempo: 72}
+
+{section: Dạo | pattern: Rải 2/4 | bass: tắt}
+[G]{lead: 0:2:0 2:2:0 4:2:0 5:2:1h 6:2:0p} [Am]{lead: 0:3:2}
+
+{section: A | name: Thương nhớ | pattern: Rải 2/4 | bass: tắt}
+[Am]{lead: 4:2:0 7:2:3}Thương [Am]{lead: 0:1:0 6:1:0}nhớ nhớ [Em Am]{lead: 0:2:0 2:1:0 4:2:1}mãi không [G]{lead: 0:2:0 6:3:0}xong,
+chàng [G]{lead: 0:2:0 4:3:0 5:3:2h 6:3:0p}mới ra [Em]{lead: 0:4:2 4:3:0 6:3:2}về, chị em [Am]{lead: 0:3:2 4:3:2 6:2:0}tôi thương [C]{lead: 0:2:1}nhớ.
+[C G]{lead: 4:2:0}Hồ [Em]{lead: 0:1:0 4:2:0}Tây rồi [Em G]{lead: 0:1:0 4:2:0 6:2:3}ra biển [Am]{lead: 0:1:0 6:2:0}Bắc,
+em [G]{lead: 0:2:0 2:2:0 4:2:0 5:2:1h 6:2:0p}chỉ có thấy [Am]{lead: 0:4:2 6:3:2}người, em [G]{lead: 0:2:0 2:2:0 4:2:0 5:2:1h 6:2:0p}chẳng có thấy [Am]{lead: 0:3:2}anh.
+
+{section: Kết | pattern: Rải 2/4 | bass: tắt}
+[Am]{lead: 0:3:2 0:5:0}
+
+{form: Dạo, A x2, Kết}
