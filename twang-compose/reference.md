@@ -1,0 +1,819 @@
+Bạn là người soạn bài đệm guitar cho app Twang. Hãy viết bài theo cú pháp ".twang" dưới đây.
+
+## Cú pháp
+- Dòng chỉ thị: {title: …} {artist: …} {source: …} {key: Am} {tempo: 70}
+- Mỗi đoạn mở bằng: {section: <tên đoạn> | name: <tên hiện trong app> | pattern: <điệu> | bass: tắt|cuối vòng|mọi chỗ}
+  - Tên đoạn "Dạo" là đoạn dạo, "Kết" là đoạn kết; đoạn thân bài đặt tên một chữ cái A, B, C… (A′ là biến thể của A).
+- Lời và hợp âm viết như trang hợp âm, hợp âm trong ngoặc vuông chèn vào giữa lời:
+  1. Mỗi [hợp âm] mở MỘT ô nhịp mới; chữ sau nó (tới hợp âm kế) là lời của ô đó.
+  2. Hợp âm giữ nhiều ô: [Am*2] (giữ 2 ô, lời chia đều).
+  3. Hai hợp âm trong một ô: [Am Dm].
+  4. Ô không lời: hợp âm đứng một mình. Ô nghỉ (không đánh): [-].
+  5. Chữ hát lấy đà trước hợp âm đầu dòng được tính vào cuối ô trước.
+- Chèn câu lead/chạy bass có sẵn: {insert: <id>} đặt ngay sau [hợp âm] của ô câu bắt đầu. Chỉ chèn khi các hợp âm của câu khớp đúng các ô (danh sách bên dưới).
+- Thứ tự phát: {form: Dạo, A x2, B, A, Kết}
+- Hợp âm hỗ trợ (X là nốt gốc C, C#, Db… B): X, Xm, X7, Xm7, Xmaj7, Xsus2, Xsus4, Xadd9, X6, Xm6, Xdim, Xaug. Không dùng bass đảo (C/G).
+
+## Solo tự viết (giai điệu, câu lead riêng của bài)
+- Ghi nốt ngay sau [hợp âm] của ô: {lead: bước:dây:phím bước:dây:phím …}
+  - bước: vị trí trong ô, tính từ 0. Số bước mỗi ô theo nhịp của điệu (trong ngoặc là các phách): 4/4: 16 (0, 4, 8, 12) · 12/8: 12 (0, 3, 6, 9) · 3/4: 12 (0, 4, 8) · 2/4: 8 (0, 4) · 6/8: 12 (0, 6).
+  - dây 1–6 (1 = dây Mi cao, 6 = dây Mi trầm), phím 0–15 (0 = dây buông).
+  - Thêm cuối nốt: h luyến lên, p luyến xuống (cùng dây với nốt trước), s vuốt từ nốt trước.
+  - Bước lớn hơn số bước của ô thì tràn sang ô sau: viết cả một câu dài sau một hợp âm cũng được.
+  - Nốt kêu tới nốt kế trên cùng dây; cùng một bước có thể bấm nhiều dây (nốt đôi).
+- Ví dụ 4/4: [Am]{lead: 0:3:2 4:2:1 8:2:3 12:1:0} [E7]{lead: 0:1:0 4:2:3 8:2:0 12:3:1}
+- Đệm vẫn chơi và nhỏ lại khi có nốt solo. Một người vừa đệm vừa solo trên một cây đàn: thêm dòng {một cây đàn: có} (đệm dùng thế bấm tay giữ được cùng giai điệu, chừa các dây giai điệu).
+- Giai điệu nên rơi vào nốt của hợp âm ở phách mạnh; câu nên nằm gọn trong một thế bấm (cách nhau không quá 4–5 phím).
+
+## Chuyển một bài từ trang hợp âm (hopamchuan, hopamviet…)
+- Giữ nguyên lời và chỗ đặt hợp âm.
+- Mỗi nhãn "1.", "2.", "3.", "ĐK:" thành một đoạn riêng.
+- Ước số ô cho mỗi hợp âm: lời dưới khoảng 7 chữ thì 1 ô, dài hơn thì *2 (nhịp 4/4; nhịp 3/4 khoảng 5 chữ một ô).
+- Chọn điệu hợp dòng nhạc (bolero, ballad, valse…) trong danh sách dưới đây; ghi tempo phù hợp.
+
+## Bài mẫu
+```twang
+{twang: 1}
+{title: Mưa phố cũ}
+{artist: Kinak}
+{source: Tự sáng tác}
+{key: Am}
+{tempo: 70}
+
+{section: Dạo | pattern: Bolero rải | bass: tắt}
+[Am]{insert: bolero_intro} [E7]
+
+{section: A | name: Phiên khúc | pattern: Bolero quạt | bass: mọi chỗ}
+Mưa [Am*2]rơi trên con phố nhỏ [Dm*2]em về ngang qua lối xưa
+[E7]nghe tiếng ai ru [E7]{insert: bolero_bass_e7_am}câu hát cũ [Am*2]lòng chợt nhớ những chiều mưa
+
+{section: B | name: Điệp khúc | pattern: Bolero quạt | bass: mọi chỗ}
+[Dm*2]Ai đi qua bao mùa lá [Am*2]còn mình ta đứng đợi chờ
+[E7*2]mưa vẫn rơi trên phố nhỏ [Am Dm]như ngày [Am]xưa
+
+{section: Kết | pattern: Bolero quạt | bass: tắt}
+[E7] [Am]
+
+{form: Dạo, A x2, B, A, Kết}
+```
+
+## Điệu (chỉ dùng tên hoặc id trong danh sách này)
+4/4:
+- Ballad (id: ballad, 80 BPM)
+- Old Faithful (id: old_faithful, 90 BPM)
+- Ballad chặn (id: ballad_chat, 100 BPM)
+- Rải Ballad (id: rai_ballad, 70 BPM)
+- Rải Ballad 2 (id: rai_ballad_2, 70 BPM)
+- Rải Ballad đảo phách (id: rai_ballad_dao, 70 BPM)
+- Bolero quạt (id: bolero_quat, 70 BPM)
+- Bolero rải (id: bolero_rai, 70 BPM)
+- Bolero rải đơn (id: bolero_rai_don, 70 BPM)
+- Bolero rải chùm (id: bolero_rai_chum, 70 BPM)
+- Bolero nhấn 3-3-2 (id: bolero_nhan, 70 BPM)
+- Bolero quạt lên (id: bolero_quat_len, 70 BPM)
+- Bolero Latin (id: bolero_latino, 96 BPM)
+- Slow surf quạt (id: slow_surf_quat, 72 BPM)
+- Rumba quạt (id: rumba_quat, 100 BPM)
+- Cha cha cha (id: chachacha, 124 BPM)
+- Disco (id: disco, 120 BPM)
+- Disco bỏ phách (id: disco_nghi, 120 BPM)
+- Pop (id: pop, 100 BPM)
+- Pop bỏ nhát cuối (id: pop_dud, 110 BPM)
+- Pop 16 phách (id: pop_16, 70 BPM)
+- Phi ngựa (gallop) (id: gallop_16, 80 BPM)
+- Quạt đều (id: quat_deu, 70 BPM)
+- Quạt 4 phách (id: quat_den, 80 BPM)
+- Xuống, xuống-lên (id: quat_ddu, 100 BPM)
+- Slow surf rải chùm (id: slow_surf_rai_321, 72 BPM)
+- Slow surf rải 2 bass (id: slow_surf_rai_bb, 72 BPM)
+- Slow surf đập (id: slow_surf_dap, 72 BPM)
+- Rumba rải (id: rumba_rai, 100 BPM)
+- Rumba lente (id: rumba_lente, 84 BPM)
+- Rumba căn bản (id: rumba_can_ban, 100 BPM)
+- Rumba flamenca (id: rumba_flamenca, 110 BPM)
+- Blue (rải) (id: blues_vn_rai, 66 BPM)
+- Tango (quạt) (id: tango_vn, 125 BPM)
+- Tango Argentin (id: tango_argentin, 120 BPM)
+- Slow (chình–chát) (id: slow_44, 66 BPM)
+- Slow Hawaii (id: slow_hawaii, 66 BPM)
+- Fox 4/4 (id: fox_44, 120 BPM)
+- Slow fox (id: slow_fox, 90 BPM)
+- Twist (id: twist, 150 BPM)
+- Twist rải (id: twist_rai, 150 BPM)
+- Ballad 16 phách (id: ballad_16, 70 BPM)
+- Ballad 16 phách (dễ) (id: ballad_16_de, 70 BPM)
+- Ballad đảo (X X lxlx X xl) (id: ballad_16_dao, 70 BPM)
+- Piano ballad rải (id: piano_ballad_rai, 70 BPM)
+- Bossa nova (id: bossa_nova, 130 BPM)
+- Bachata (id: bachata, 128 BPM)
+- Cumbia (id: cumbia, 100 BPM)
+- Rock 8 xuống (id: rock_8, 130 BPM)
+- Beguine (id: beguine, 100 BPM)
+- Pasodoble 4/4 (id: pasodoble_44, 112 BPM)
+- Tango marcato (id: tango_marcato, 120 BPM)
+- Travis (folk) (id: travis, 100 BPM)
+- Folk rải (id: folk_picking, 100 BPM)
+- Country bùm-chát (id: country_boom_chick, 110 BPM)
+- Country bùm-chát-ta (id: country_boom_chicka, 110 BPM)
+- Bluegrass bùm-chát (id: bluegrass, 120 BPM)
+- Funk 16 (id: funk_16, 100 BPM)
+- Motown / Soul (id: motown, 120 BPM)
+- Reggae (id: reggae, 76 BPM)
+- Reggae chặn đôi (id: reggae_double, 76 BPM)
+- Ska (id: ska, 140 BPM)
+- Ballad đảo bùm–chát (id: ballad_16_dao_bum, 70 BPM)
+- Ballad 16 phách (phách 3 dày) (id: ballad_16_xlxl, 70 BPM)
+- Rock Ballad (id: rock_ballad, 72 BPM)
+- Ballad 16 phách dày (id: ballad_16_day, 76 BPM)
+- Ballad hẫng phách 3 (id: ballad_16_hang3, 72 BPM)
+- Surf metal ballad (id: surf_metal, 100 BPM)
+- Bebop (id: bebop, 100 BPM)
+- Ballad rải đập (id: ballad_rai_dap, 70 BPM)
+- Rumba moderato (id: rumba_moderato, 100 BPM)
+- Ballad chọn dây (id: ballad_chon_day, 80 BPM)
+- Quạt đều bỏ phách 3 (id: quat_bo_phach3, 90 BPM)
+- Rumba lente rải (id: rumba_lente_rai, 84 BPM)
+12/8:
+- Slow rock (id: slow_rock, 60 BPM)
+- Slow rock quạt 6 tiếng (id: slow_rock_6, 56 BPM)
+- Blues shuffle (id: blues_shuffle, 70 BPM)
+- Swing (4 tiếng) (id: swing, 140 BPM)
+- Swing xuống–lên (id: swing_du, 90 BPM)
+- Slow rock quạt (id: slow_rock_quat, 54 BPM)
+- Slow rock bùm–chát (id: slow_rock_bum, 54 BPM)
+- Slow rock điệp khúc (bùm bùm chách…) (id: slow_rock_dk, 56 BPM)
+- Slow rock quạt đầy (id: slow_rock_quat_full, 54 BPM)
+- Rock ballad 12/8 chặn 2–4 (id: rock_ballad_128, 60 BPM)
+- Blues bass–chát (id: blues_bass_chat, 60 BPM)
+- Slow rock rải, bass nối cuối ô (id: slow_rock_bass_cuoi, 58 BPM)
+- Slow rock rải, hai bass cuối ô (id: slow_rock_2bass, 58 BPM)
+- Shuffle dài–ngắn (id: shuffle_nguoc, 70 BPM)
+- Liên ba xuống–lên–xuống (id: triplet_dud, 60 BPM)
+- Soul 12/8 chát–ngắt (id: soul_128_chat, 58 BPM)
+- Swing bùm–chát (two-beat) (id: swing_bum_chat, 116 BPM)
+- Charleston (id: charleston, 120 BPM)
+- Jazz 2 và 4 (id: jazz_24, 120 BPM)
+- Charleston đảo (id: charleston_nguoc, 120 BPM)
+- Jazz nảy cuối phách 2 và 4 (id: jazz_and24, 120 BPM)
+- Jazz 3+3+2 (id: jazz_332, 120 BPM)
+- Jazz ghép cuối 2 – đầu 4 (id: jazz_24_mix, 120 BPM)
+- Rải bốn dây (Bass 4 3 2 3 4) (id: rai_128_43234, 56 BPM)
+- Nhấn chéo 3 trên 4 (id: cross_34, 66 BPM)
+- Bolero Tây Ban Nha (id: bolero_espagnol, 72 BPM)
+- Bolero Tây Ban Nha (ô 2) (id: bolero_espagnol_2, 72 BPM)
+- Afro 12/8 (nhịp chuông) (id: afro_128, 90 BPM)
+3/4:
+- Valse (id: valse, 120 BPM)
+- Boston (id: boston, 90 BPM)
+- Valse rải (id: valse_rai, 120 BPM)
+- Valse giật (id: valse_giat, 130 BPM)
+- Valse quạt xuống đều (id: valse_xuong3, 110 BPM)
+- Valse quạt đầy (id: valse_quat6, 120 BPM)
+- Valse xuống, xuống-lên, xuống (id: valse_d_dud, 100 BPM)
+- Valse rải 3-2-3-1-3 (id: valse_rai_323, 100 BPM)
+- Valse giật hai dây (id: valse_cap21, 96 BPM)
+- Valse xuống-lên-xuống (id: valse_d_u_d, 96 BPM)
+- Valse móc đơn đều (id: valse_quat8, 96 BPM)
+- Boston quạt móc kép (id: boston_quat_16, 80 BPM)
+- Boston quạt X X Xxl (id: boston_quat_xxl, 76 BPM)
+- Boston quạt phi ngựa (id: boston_quat_dk, 80 BPM)
+- Boston rải có nốt tăng cường (id: boston_rai_4, 84 BPM)
+- Boston rải 3-2-1-3-2 (id: boston_rai_32132, 84 BPM)
+- Valse ngắt (valse nhanh) (id: valse_ngat, 144 BPM)
+- Pasodoble 3/4 (id: pasodoble_34, 116 BPM)
+- Valse bass, xuống, xuống-lên (id: valse_edelweiss, 100 BPM)
+- Valse bass, hợp âm, bass (id: valse_bass_hop_bass, 96 BPM)
+- Valse bass, xuống-lên, xuống (id: valse_bass_dud, 110 BPM)
+- Valse xuống-lên, xuống, xuống (id: valse_du_d_d, 100 BPM)
+- Valse xuống, xuống, lên (id: valse_ddu, 100 BPM)
+- Valse bỏ phách 2 (id: valse_bo2, 100 BPM)
+- Valse rải cái-trỏ-giữa (id: valse_tim, 90 BPM)
+- Travis 3/4 (id: travis_34, 100 BPM)
+- Valse jazz (chia đôi ô) (id: jazz_waltz, 132 BPM)
+- Boston quạt (id: boston_quat, 96 BPM)
+- Boston bùm bùm chách (id: boston_bum_bum_chach, 84 BPM)
+- Valse hai bass, hợp âm ngân (id: valse_bass_doi, 84 BPM)
+- Valse lấy đà nhát lên (id: valse_lay_da, 100 BPM)
+- Valse hai nhát lên (id: valse_len_len, 96 BPM)
+- Valse jazz bỏ phách 1 (id: jazz_waltz_bo1, 132 BPM)
+- Mazurka (id: mazurka, 126 BPM)
+- Polonaise (id: polonaise, 92 BPM)
+2/4:
+- Hành khúc 2/4 (id: hanh_khuc_24, 112 BPM)
+- Fox 2/4 (id: fox_24, 120 BPM)
+- Pasodoble (id: pasodoble_24, 126 BPM)
+- Rải 2/4 (id: nhip24_rai, 90 BPM)
+- Bolero 2/4 (id: bolero_24, 66 BPM)
+- Habanera (id: habanera, 72 BPM)
+- Fox trot (id: fox_trot_24, 120 BPM)
+- Rải 2/4 tám tiếng (id: nhip24_rai8, 70 BPM)
+- Polka (id: polka_24, 120 BPM)
+- Swing fox (id: swing_fox_24, 104 BPM)
+- Swing nhanh 2/4 (id: swing_24, 120 BPM)
+- Samba 2/4 (id: samba_24, 100 BPM)
+- Samba rải (id: samba_24_rai, 100 BPM)
+- Quạt 2/4 bùm–chát (id: quat_24, 90 BPM)
+- Quạt 2/4 móc kép (id: quat_24_16, 80 BPM)
+- Disco 2/4 (id: disco_24, 120 BPM)
+6/8:
+- Rải 6/8 (Bass 3 2 1 2 3) (id: rai_68, 58 BPM)
+- 6/8 quạt sáu nhát xuống (id: quat_68_deu, 60 BPM)
+- Slow rock 6/8 móc kép (id: slow_rock_68_xlxl, 54 BPM)
+- Slow rock 6/8 chẻ tiếng 2 (id: slow_rock_68_xl, 54 BPM)
+- 6/8 nhịp chấm (xuống–lên–xuống) (id: quat_68_cham, 56 BPM)
+- Jig Ai-len 6/8 (id: jig_68, 100 BPM)
+- 6/8 hai nhát (1 và 4) (id: quat_68_hai, 60 BPM)
+- Ballad 6/8 (id: ballad_68, 56 BPM)
+- 6/8 xuống–xuống–lên (id: quat_68_ddu, 60 BPM)
+- Hành khúc 6/8 (two-step) (id: march_68, 60 BPM)
+- Slow rock 6/8 bùm–chát (id: slow_rock_68_bum, 58 BPM)
+- Rock ballad 6/8 chặn tiếng 4 (id: rock_68_chan, 60 BPM)
+- 6/8 xuống–lên móc kép đều (id: quat_68_16, 52 BPM)
+- 6/8 một nhát đầu ô (id: quat_68_mot, 56 BPM)
+- 6/8 bass 1, quạt 4 (id: bass_quat_68, 52 BPM)
+- 6/8 quạt xen bass (id: quat_68_bass_xen, 60 BPM)
+- Slow rock rải 6/8 (cặp 2-1) (id: slow_rock_68_rai21, 54 BPM)
+- Rải 6/8 nghỉ cuối (id: rai_68_nghi, 56 BPM)
+- Slow rock 6/8 móc kép có chát (id: slow_rock_68_chat, 54 BPM)
+- Slow rock 6/8 chẻ tiếng 3 (id: slow_rock_68_xxl, 54 BPM)
+- 6/8 lên ở tiếng 5 (id: quat_68_dj2, 58 BPM)
+- 6/8 lên ở tiếng 2 (id: quat_68_dj3, 58 BPM)
+- 6/8 lên trước phách mạnh (id: quat_68_lenmuon, 56 BPM)
+- 6/8 bass ba tiếng + chặn (id: bass_chat_68, 56 BPM)
+- Rock 6/8 quạt đều chặn 4 (id: rock_68_deu, 66 BPM)
+- Slow rock 6/8 dồn (id: slow_rock_68_c2, 56 BPM)
+- Slow rock 6/8 bass–quạt (id: slow_rock_68_dt, 50 BPM)
+- Slow rock 6/8 bass hai đầu (id: slow_rock_68_dt2, 50 BPM)
+
+## Câu chèn có sẵn (id: tên · loại · hợp âm)
+Câu lót bolero (4/4):
+- bolero_lot_1: Câu lót 1 · lên La Si Đô Rê · Câu nối · Am → Am
+- bolero_lot_2: Câu lót 2 · xuống Fa Mi Rê Đô Si · Câu nối · Am → Am
+- bolero_lot_3: Câu lót 3 · lên thế 5 · Câu nối · Am → Am
+- bolero_lot_4: Câu lót 4 · bass xuống Đô Si La Sol Mi · Câu nối · Am → Am
+- bolero_lot_5: Câu lót 5 · chạy E7, dừng hợp âm Mi · Câu nối · E7 → E
+- bolero_lot_dm: Câu lót 6 · Am sang Dm · Câu nối · Am → Dm
+- bolero_lot_dm_short: Câu lót 7 · ngắn, về Dm · Câu nối · Dm
+Đệm bolero bass đi (4/4):
+- bolero_dem_3: Đệm bass đi Đô–Sol–Si (mẫu 3) · Chạy bass · Am → Am
+- bolero_dem_4: Đệm bass La–Đô–Mi (mẫu 4) · Chạy bass · Am
+- bolero_dem_5: Đệm bass La–Đô Đô–Mi Mi (mẫu 5) · Chạy bass · Am
+Bolero (4/4):
+- bolero_intro: Câu dạo · Câu dạo · Am → E7
+- bolero_fill_a7_dm: Câu nối 1 · Câu nối · A7 → Dm
+- bolero_fill_e7_am: Câu nối 2 · Câu nối · E7 → Am
+- bolero_end: Câu kết · Câu kết · E7 → Am
+- bolero_intro_box5: Dạo thế 5 · Câu dạo · Am → Dm → E7 → Am
+- bolero_intro_open: Dạo thế 1, dừng ở E7 · Câu dạo · Am → E7
+- bolero_intro_thirds: Dạo quãng 3 · Câu dạo · Am → E7 → Am
+- bolero_andalusian_octaves: Dạo quãng 8 đi xuống · Câu dạo · Am → G → F → E
+- bolero_fill_dim_e7_am: Nối E7→Am (rải giảm G♯°) · Câu nối · E7 → Am
+- bolero_fill_phrygian: Nối E7→Am (láy F–E) · Câu nối · E7 → Am
+- bolero_fill_am_dm: Nối Am→Dm (vuốt C♯→D) · Câu nối · Am → Dm
+- bolero_fill_dm_am: Nối Dm→Am · Câu nối · Dm → Am
+- bolero_fill_g_c: Nối G→C · Câu nối · G → C
+- bolero_fill_f_e7: Nối F→E7 (xuống nửa cung) · Câu nối · F → E7
+- bolero_fill_sixths: Nối E7→Am (quãng 6) · Câu nối · E7 → Am
+- bolero_fill_a7_dm_dm: Nối A7→Dm (giọng Rê thứ) · Câu nối · A7 → Dm
+- bolero_bass_e7_am: Chạy bass E7→Am (E F G♯ A) · Chạy bass · E7 → Am
+- bolero_bass_am_dm: Chạy bass Am→Dm (A B C D) · Chạy bass · Am → Dm
+- bolero_bass_dm_am: Chạy bass Dm→Am (D C B A) · Chạy bass · Dm → Am
+- bolero_bass_am_e7: Chạy bass Am→E7 (A G F E) · Chạy bass · Am → E7
+- bolero_bass_a7_dm: Chạy bass A7→Dm (A B♭ C♯ D) · Chạy bass · A7 → Dm
+- bolero_bass_g_c: Chạy bass G→C (G A B C) · Chạy bass · G → C
+- bolero_bass_c_am: Chạy bass C→Am (C B A) · Chạy bass · C → Am
+- bolero_bass_b7_em: Chạy bass B7→Em (B C D♯ E) · Chạy bass · B7 → Em
+- bolero_bass_g7_cm: Chạy bass G7→Cm (G A♭ B C) · Chạy bass · G7 → Cm
+- bolero_end_am6: Kết Am6 (màu La-tinh) · Câu kết · E7 → Am6
+- bolero_end_slow: Kết chậm Dm–E7–Am · Câu kết · Dm → E7 → Am
+- bolero_end_em: Kết giọng Mi thứ · Câu kết · B7 → Em
+- bolero_intro_1473: Dạo vòng 1-4-7-3 · Câu dạo · Am → Dm → G → C
+- bolero_intro_bass_strings: Dạo trên dây trầm · Câu dạo · Am → Dm → E7 → Am
+- bolero_intro_b_string: Dạo nốt dây Si · Câu dạo · Am → Dm → E → Am
+- bolero_intro_1765: Dạo lùi thế bấm 1-7-6-5 · Câu dạo · Am → G → F → E7
+- bolero_bass_chromatic: Chèn bass nửa cung · Chạy bass · Am → Dm → G → C
+- bolero_fill_a7_dm_turn: Láy La–Si♭–La · Câu nối · A7 → Dm
+- bolero_fill_dm_am_turns: Láy vòng xuống La · Câu nối · Dm → Am
+- bolero_fill_e7_am_run: Chạy thứ hoà âm lên Mi · Câu nối · E7 → Am
+- bolero_fill_e7_am_bass: Lót dây trầm về La · Câu nối · E7 → Am
+- bolero_fill_am_e7_bass: Lót dây trầm về Mi · Câu nối · Am → E7
+- bolero_fill_f_e7_agf: La–Sol–Fa xuống Mi · Câu nối · F → E7
+- bolero_fill_g7_c_bass: Lót dây trầm về Đô · Câu nối · G7 → C
+- bolero_fill_c_am: Mi cao, Mi trầm về La · Câu nối · C → Am
+- bolero_fill_am_dm_slide: Vuốt Rê lên Mi · Câu nối · Am → Dm
+- bolero_fill_dm_e7_pos5: Fa–Rê–Si thế 5 · Câu nối · Dm → E7
+- bolero_fill_am_edc: Lót Mi Rê Đô – Mi Son La · Câu nối · Am → Am
+- bolero_fill_am_efe: Lót Mi Fa Mi – Si Đô Si La · Câu nối · Am → Am
+- bolero_end_chops: Kết chặt Mi Rê – Đô Si La · Câu kết · Dm → E7 → Am → Am
+- bolero_end_e7b9: Kết E7♭9 · Câu kết · E7 → Am
+- bolero_turnaround_pairs: Cặp nốt rơi về Mi · Quay vòng · Dm → E7
+- bolero_turnaround_312: Móc 3-1-2 lùi thế bấm · Quay vòng · Am → G → F → E7
+- bolero_bass_am_e7_up: Chạy bass Am→E7 đi lên (A B C D E F E) · Chạy bass · Am → E7
+- bolero_bass_am_blues5: Chạy bass Am thế 5 (C D D♯ E G G♯ A) · Chạy bass · Am → Am
+- bolero_bass_dm_gm: Chạy bass Dm→Gm (D C A A♭ G) · Chạy bass · Dm → Gm
+- bolero_bass_dm_sfmr: Bass Dm "Sol Fa Mi Rê" · Chạy bass · Dm → Dm
+- bolero_bass_dm_scale: Chạy bass Dm thế 5 (D E F G A F D) · Chạy bass · Dm → Dm
+- bolero_bass_a7_mixo: Chạy bass dừng ở A7 (A B C♯ D E F♯ G A) · Chạy bass · A7 → A7
+- bolero_bass_lui_dm: Bass lùi Rê thứ (D C♯ C B B♭ E A) · Chạy bass · Dm → C → B♭ → A7
+- bolero_bass_cycle_half2: Chèn bass nửa cung: C F Bdim E7 · Chạy bass · C → F → Bdim → E7
+- bolero_intro_chop_ecbe: Dạo chặt, láy La–Si–La · Câu dạo · Am → Am → Dm → C
+- bolero_end_dm_e7_chops: Kết chặt Dm–E7, Sol♯ lên La · Câu kết · Dm → E7 → Am
+- bolero_intro_high_de: Dạo phím 10, vuốt Rê–Mi · Câu dạo · Am → Dm → E7 → Am
+- bolero_intro_major_c: Dạo giọng Đô trưởng (bè trầm) · Câu dạo · C → C → Am → G → Em
+- bolero_end_major_c: Câu lái về Đô trưởng · Câu kết · Em → F → G → C
+- bolero_end_major_g: Câu lái về Sol trưởng · Câu kết · Bm → C → D → G
+- bolero_fill_scale_to_a: Chạy vào điệp khúc, về La · Câu nối · Am
+- bolero_fill_scale_to_g: Chạy vào điệp khúc, về Sol · Câu nối · Am → C
+- bolero_end_chorus_agedc: Hết điệp khúc: La Sol Mi – Rê Đô · Câu kết · Am
+- bolero_end_chorus_agegedc: Hết điệp khúc: La Sol Mi – Sol Mi Rê Đô · Câu kết · Am
+- bolero_lick_dm_dorian: Lick Rê thứ có Si bình · Lick · Dm
+- bolero_lick_dm_turns: Láy vòng từ dưới lên, Rê thứ · Lick · Dm
+- bolero_intro_em_open: Dạo Mi thứ thế buông · Câu dạo · Em → Em → B7 → Em
+- bolero_end_em_12th: Kết Mi thứ, chặn phím 12 · Câu kết · Am → Em
+- bolero_fill_em_bab: Lót giữa đoạn Mi thứ: về Si · Câu nối · Em
+- bolero_fill_em_b7: Lót chuyển đoạn Em→B7 · Câu nối · Em → B7
+- bolero_fill_dm_am_fedcdg: Lót Fa Mi Rê Đô – Rê Sol Đô La · Câu nối · Dm → Am
+- bolero_fill_am_e7_abcef: Lót vào đoạn: La Si Đô Mi Fa – Si Đô Si La · Câu nối · Am → E7 → Am
+- bolero_end_e7_am_bcd: Kết Si Đô Rê Rê Đô Rê Đô Si La · Câu kết · E7 → Am
+- bolero_intro_em_octaves: Mi Fa♯ Sol Si leo ba quãng tám · Câu dạo · Em → Em
+- bolero_fill_b7_em_descend: Si La Sol Fa♯ đi về Mi · Câu nối · B7 → Em
+- bolero_end_b7_em_doubled: Rải B7 gảy kép, rải Em9 ngân · Câu kết · B7 → Em → Em
+Bolero tù (4/4):
+- tu_intro: Dạo bolero tù · Câu dạo · Am → Dm → E7 → Am
+- tu_fill_e7_am_mid: Nối E7→Am dây giữa (E F G♯ A) · Câu nối · E7 → Am
+- tu_fill_a7_dm: Nối A7→Dm (luyến C♯→D) · Câu nối · A7 → Dm
+- tu_fill_f_e7: Nối F→E7 (F xuống E) · Câu nối · F → E7
+- tu_fill_dm_am_slide: Nối Dm→Am (vuốt lên A) · Câu nối · Dm → Am
+- tu_lick_fe: Láy F–E trên E7 · Lick · E7
+- tu_turnaround_dm_e7: Quay vòng Dm→E7 · Quay vòng · Dm → E7
+- tu_end: Kết bolero tù · Câu kết · E7 → Am
+- tu_intro_bass_walk: Dạo đi bass Son–Si–Đô · Câu dạo · Am → Dm → E7 → Am
+- tu_fill_ede: Câu lót Mi–Rê♯–Mi · Câu nối · Am → Am
+- tu_lick_open_hammers: Luyến từ dây buông · Lick · Am → Am
+- tu_turnaround_walks: Chạy hai nốt bass · Quay vòng · Dm → E7 → Am
+- tu_end_arpeggio: Câu lót rồi rải ngân · Câu kết · E7 → Am → Am
+- tu_intro_dm_street: Dạo đường phố Rê thứ · Câu dạo · Dm → Gm → A → Dm
+- tu_fill_e7_am_gsharp: Nối E7→Am (Mi–Rê–Si–Son♯–La) · Câu nối · E7 → Am
+- tu_fill_am_dm_chromatic: Nối Am→Dm (Đô–Đô♯–Rê) · Câu nối · Am → Dm
+- tu_fill_dm_e7_remi: Nối Dm→E7 (Rê–Mi–Mi–La–Si) · Câu nối · Dm → E7
+- tu_end_am_fe_bass: Kết tù: láy Fa–Mi dây trầm · Câu kết · E7 → Am
+- tu_fill_am_e7_down: Nối Am→E7 (Đô–La–Sol–Fa xuống Mi) · Câu nối · Am → E7
+- tu_fill_f_e7_desc: Nối F→E7 (Fa Mi Rê Đô Si) · Câu nối · F → E7
+- tu_intro_am_e7_short: Dạo tù 2 ô, dừng ở E7 · Câu dạo · Am → E7
+- tu_lick_am_open_pulls: Láy kéo dây buông trên Am · Lick · Am
+- tu_intro_am_g_f_e: Dạo tù Am–G–F–E7 (bass đi xuống) · Câu dạo · Am → G → F → E7
+- tu_lick_dm_cell: Câu tù Rê thứ (Fa–Đô–Mi–Fa–Rê) · Lick · Dm → Dm
+- tu_fill_a7_dm_walkup: Nối A7→Dm (La–Si–Đô♯–Rê) · Câu nối · A7 → Dm
+- tu_fill_dm_gm_slide: Nối Dm→Gm (La–Mi–Fa, vuốt lên Sol) · Câu nối · Dm → Gm
+- tu_fill_gm_a7: Nối Gm→A7 (Sol–Rê–Fa–Mi–La) · Câu nối · Gm → A7
+- tu_fill_a7_dm_scale: Nối A7→Dm (Si La Sol Fa Mi Rê) · Câu nối · A7 → Dm
+- tu_end_dm_cs_turn: Kết Rê thứ: láy Đô♯–Rê · Câu kết · A7 → Dm
+- tu_intro_dm_gm_a7: Dạo tù Rê thứ Dm–Gm–A7 · Câu dạo · Dm → Gm → A7 → Dm
+- tu_fill_b7_em: Nối B7→Em (Fa♯–Rê♯–Si–Rê♯–Mi) · Câu nối · B7 → Em
+- tu_fill_em_am: Nối Em→Am (Mi–Fa♯–Sol–La) · Câu nối · Em → Am
+- tu_fill_em_b7: Nối Em→B7 (Mi–Fa♯–Sol–La, luyến lên Si) · Câu nối · Em → B7
+- tu_lick_em_cell: Câu tù Mi thứ (Sol–Rê–Fa♯–Sol–Mi) · Lick · Em → Em
+- tu_end_em_fs_g: Kết Mi thứ: láy Fa♯–Sol dây 1 · Câu kết · B7 → Em
+- tu_fill_c_b7: Nối C→B7 (Đô Si La Sol Fa♯) · Câu nối · C → B7
+- tu_intro_em_am_b7_em: Dạo Mi thứ Em–Am–B7 · Câu dạo · Em → Am → B7 → Em
+- tu_bassrun_em_d_c_b7: Đi bass Em–D–C–B7 · Chạy bass · Em → D → C → B7
+- tu_fill_g7_c: Nối G7→C (Fa–Rê–Sol–Si–Đô) · Câu nối · G7 → C
+- tu_end_c: Kết Đô trưởng (Rê♯–Mi về Đô) · Câu kết · G7 → C
+- tu_lick_c_cell: Câu tù Đô trưởng (Sol–Si–Rê♯–Mi–Đô) · Lick · C → C
+- tu_fill_c_f: Nối C→F (Sol–Si–Đô–Mi–Fa) · Câu nối · C → F
+- tu_fill_f_c: Nối F→C (Đô–Son♯–La–Fa) · Câu nối · F → C
+- tu_fill_d7_g: Nối D7→G (Rê Đô Si La → Sol) · Câu nối · D7 → G
+- tu_fill_g_c_walk: Nối G→C (Sol–La–La♯–Si–Đô) · Câu nối · G → C
+- tu_lick_g_cell: Câu tù Sol trưởng (Rê–Fa♯–La♯–Si–Sol) · Lick · G → G
+Dạo nhạc trẻ (4/4):
+- nhactre_canon: Dạo vòng Canon (Đô trưởng) · Câu dạo · C → G → Am → Em → F → C → Dm → G
+- nhactre_melodic_am: Dạo giai điệu chạy ngón (La thứ) · Câu dạo · Am → Dm → G → C → F → Dm → E7 → Am
+- nhactre_chill_em: Dạo chill Em7 – Cmaj7 – G – D/F♯ · Câu dạo · Em7 → Cmaj7 → G → D
+- nhactre_ballad_c: Dạo ballad Đô trưởng (C – Em – Am – Fmaj7 – G) · Câu dạo · C → Em → Am → Fmaj7 → G → C
+Ballad/Pop (4/4):
+- ballad_intro: Câu dạo · Câu dạo · C → G
+- ballad_fill_g_c: Câu nối · Câu nối · G → C
+- ballad_end: Câu kết · Câu kết · G → C
+- ballad_intro_2: Dạo C–Am–F–G · Câu dạo · C → Am → F → G
+- ballad_intro_g: Dạo giọng Sol · Câu dạo · G → D → Em → C
+- ballad_fill_sus_d_g: Nối D→G (luyến sus) · Câu nối · D → G
+- ballad_fill_sixths_g7_c: Nối G7→C (quãng 6) · Câu nối · G7 → C
+- ballad_fill_thirds_c_f: Nối C→F (quãng 3 đi lên) · Câu nối · C → F
+- ballad_fill_pent_g_c: Nối G→C (ngũ cung) · Câu nối · G → C
+- ballad_bass_c_am: Chạy bass C→Am · Chạy bass · C → Am
+- ballad_bass_g_c: Chạy bass G→C (đi lên) · Chạy bass · G → C
+- ballad_bass_c_f: Chạy bass C→F · Chạy bass · C → F
+- ballad_bass_f_g: Chạy bass F→G (nửa cung) · Chạy bass · F → G
+- ballad_bass_g_em: Chạy bass G→Em · Chạy bass · G → Em
+- ballad_bass_c_g: Chạy bass C→G (đi xuống) · Chạy bass · C → G
+- ballad_end_plagal: Kết F–Fm–C · Câu kết · F → Fm → C
+- ballad_end_cadd9: Kết rải Cadd9 · Câu kết · G → C
+- ballad_bass_g_vong1625: Bass nối vòng G Em Am D7 (giọng Sol) · Chạy bass · G → Em → Am → D7 → G
+- ballad_bass_g_vong1645: Bass nối vòng G Em C D7 (giọng Sol) · Chạy bass · G → Em → C → D7 → G
+- ballad_bass_em_am: Chạy bass Em→Am (E B B♭ A) · Chạy bass · Em → Am
+- ballad_bass_d7_g: Chạy bass D7→G (D E F♯ G) · Chạy bass · D7 → G
+- ballad_bass_walkdown_c: Bass đi xuống C–C/B–Am–Am/G–F · Chạy bass · C → Am → F
+- ballad_bass_walkdown_g: Bass đi xuống G–G/F♯–Em–Em/D–C · Chạy bass · G → Em → C
+- ballad_bass_am_f: Chạy bass Am→F (A G F) · Chạy bass · Am → F
+- ballad_bass_g_am: Chạy bass G→Am (G G♯ A) · Chạy bass · G → Am
+- ballad_bass_em_am_up: Chạy bass Em→Am đi lên (E F♯ G A) · Chạy bass · Em → Am
+- ballad_bass_b7_em: Chạy bass B7→Em (B G F♯ E) · Chạy bass · B7 → Em
+- ballad_bass_dm_g: Chạy bass Dm→G (D F F♯ G) · Chạy bass · Dm → G
+- ballad_bass_g7_hold: Bass dừng ở G7 (G B D F D G) · Chạy bass · G7 → G7
+- ballad_bass_c_fmrd: Bass dừng ở C "Fa Mi Rê Đô" · Chạy bass · C → C
+- ballad_intro_toan_1645: Dạo vòng 1-6-4-5 (Toản) · Câu dạo · C → Am → F → G
+- ballad_intro_toan_1625: Dạo vòng 1-6-2-5 (Toản) · Câu dạo · C → Am → Dm → G
+- ballad_fill_c_am_toan: Nối C→Am (Mi Rê Si → Đô) · Câu nối · C → Am
+- ballad_fill_c_am_luyen: Nối C→Am (luyến Sol–La–Sol) · Câu nối · C → Am
+- ballad_fill_am_f_toan: Nối Am→F (Đô Si Sol → La) · Câu nối · Am → F
+- ballad_fill_f_g_toan: Nối F→G (Fa Sol La → Sol) · Câu nối · F → G
+- ballad_fill_dm_g_toan: Nối Dm→G (Si Đô Rê → Sol) · Câu nối · Dm → G
+- ballad_intro_toan_am: Dạo Am–Dm–G–C (Toản) · Câu dạo · Am → Dm → G → C
+- ballad_fill_g_c_toan: Nối G→C (Si Rê Sol Si Đô Rê → Mi) · Câu nối · G → C
+- ballad_fill_am_dm_toan: Nối Am→Dm (Toản) · Câu nối · Am → Dm
+- ballad_end_toan_e7_am: Kết E7→Am (bass Rê Đô Si, chát) · Câu kết · E7 → Am
+- ballad_fill_am_f_hammer: Nối Am→F (luyến bass Mi→Fa) · Câu nối · Am → F
+- ballad_fill_am_f_1235: Nối Am→F (mẫu 1-2-3-5) · Câu nối · Am → F
+- ballad_fill_f_g_1235: Nối F→G (mẫu 1-2-3-5) · Câu nối · F → G
+- ballad_fill_em_c_1235: Nối Em→C (1-2-3-5 đi lên) · Câu nối · Em → C
+- ballad_fill_g_em: Nối G→Em (luyến hợp âm) · Câu nối · G → Em
+- ballad_fill_c_e7: Nối C→E7 (Sol → Sol♯) · Câu nối · C → E7
+- ballad_fill_e7_am: Nối E7→Am (thứ hoà âm) · Câu nối · E7 → Am
+- ballad_bass_c_d: Chạy bass C→D · Chạy bass · C → D
+- ballad_bass_em_c: Chạy bass Em→C (đi lên) · Chạy bass · Em → C
+- ballad_turn_251: Quay vòng 2-5-1 (Dm–G7–C) · Quay vòng · Dm → G7 → C
+- ballad_end_sus4: Kết qua Csus4 · Câu kết · G → Csus4 → C
+- ballad_end_aug: Kết qua Gaug (Rê–Rê♯–Mi) · Câu kết · G → Gaug → C
+- ballad_intro_4321: Dạo F–Em–Dm–C (hoà thanh lùi) · Câu dạo · F → Em → Dm → C
+- ballad_intro_1564: Dạo vòng 1-5-6-4 · Câu dạo · C → G → Am → F
+- ballad_intro_6415: Dạo vòng 6-4-1-5 · Câu dạo · Am → F → C → G
+Valse/Boston (3/4):
+- waltz_intro: Dạo C–G7–C · Câu dạo · C → G7 → C
+- waltz_intro_amazing_grace: Dạo Amazing Grace (Đô trưởng) · Câu dạo · C → C → C → F → C
+- waltz_intro_carulli_c: Dạo rải Đô trưởng (Carulli) · Câu dạo · C → C → G7 → C
+- waltz_intro_carcassi: Dạo bass C–E–D–G (Carcassi) · Câu dạo · C → C → G7 → G7
+- waltz_intro_diabelli: Dạo Ländler Đô trưởng (Diabelli) · Câu dạo · C → G7 → G → C
+- waltz_intro_carulli_d: Dạo Rê trưởng nốt đôi (Carulli) · Câu dạo · D → D → A7 → D
+- waltz_fill: Câu nối · Câu nối · D7 → G
+- waltz_fill_g7_c: Nối G7→C · Câu nối · G7 → C
+- waltz_fill_thirds: Nối C→F (quãng 3) · Câu nối · C → F
+- waltz_fill_carulli_d7_g: Nối D7→G nốt đôi (Carulli) · Câu nối · D7 → G
+- waltz_fill_legnani_sixths: Nối G–D7–G quãng 6 (Legnani) · Câu nối · G → D7 → G
+- waltz_fill_giuliani_c: Nối thang Đô lên (Giuliani) · Câu nối · C → Dm → G7 → C
+- waltz_end: Câu kết · Câu kết · D7 → G
+- waltz_end_diabelli: Kết Ländler G7→C (Diabelli) · Câu kết · G7 → C
+- waltz_end_carulli_c: Kết rải Đô trưởng (Carulli) · Câu kết · C → G7 → C
+- waltz_end_arpeggio: Kết rải G · Câu kết · D7 → G
+- waltz_end_carulli_d: Kết Rê trưởng (Carulli) · Câu kết · A → D → A7 → D
+- waltz_bass_g_c: Chạy bass G→C · Chạy bass · G → C
+- waltz_bass_c_g: Chạy bass C→G · Chạy bass · C → G
+- waltz_bass_d7_g: Chạy bass D7→G (D E F♯ G) · Chạy bass · D7 → G
+- waltz_bass_g_d7: Chạy bass G→D7 (G B C D) · Chạy bass · G → D7
+- waltz_bass_landler_g7_c: Chạy bass G7→C từ trên (G F D C) · Chạy bass · G7 → C
+- waltz_bass_c_f: Chạy bass C→F · Chạy bass · C → F
+- waltz_bass_landler_g_c_down: Chạy bass G→C (G E D C) · Chạy bass · G → C
+- waltz_bass_landler_a7_d_up: Chạy bass A7→D (A B C♯ D) · Chạy bass · A7 → D
+- waltz_bass_d7_arp: Rải bass D7 xuống G (D C A F♯ G) · Chạy bass · D7 → G
+- waltz_bass_landler_a7_d_turn: Chạy bass A7→D vòng (A G C♯ D) · Chạy bass · A7 → D
+- waltz_bass_landler_d7_g: Chạy bass D7→G (D C D E F♯ G) · Chạy bass · D7 → G
+- waltz_bass_walzer_c_f_chrom: Chạy bass C→F nửa cung (G G♭ F) · Chạy bass · C → F
+- waltz_bass_legnani_g7_c: Chạy xuống G7→C luyến (A G F E D C) · Chạy bass · G7 → C
+- waltz_bass_carter: Bass đi lên qua 4 ô (G A B C) · Chạy bass · G → D → G → C
+- waltz_turn_carcassi: Quay vòng C–Am–D7–G (Carcassi) · Quay vòng · C → Am → D7 → G
+Slow rock (12/8):
+- slowrock_intro: Dạo C–Am–F–G · Câu dạo · C → Am → F → G
+- slowrock_intro_am: Dạo slow rock giọng thứ (Am Em F E7) · Câu dạo · Am → Em → F → E7
+- slowrock_intro_1473_am: Dạo slow rock vòng Am–Dm–G–C · Câu dạo · Am → Dm → G → C
+- slowrock_intro_145_am: Dạo slow rock vòng Am–Dm–E7 (lên Sol♯ La Si) · Câu dạo · Am → Dm → E7 → Am
+- slowrock_intro_am_hung: Dạo slow rock thứ tự nhiên (Mi La Si Đô Si La) · Câu dạo · Am → Dm → E7 → Am
+- slowrock_intro_em_1473: Dạo slow rock Mi thứ (Em–Am–D–G) · Câu dạo · Em → Am → D → G
+- slowrock_intro_am_e7: Dạo slow rock giọng thứ (Am E7) · Câu dạo · Am → E7
+- slowrock_intro_em_c_am_b7: Dạo slow rock Mi thứ (Em–C–Am–B7) · Câu dạo · Em → C → Am → B7
+- slowrock_intro_dm: Dạo slow rock Rê thứ (Dm–Gm–A7) · Câu dạo · Dm → Gm → A7 → Dm
+- slowrock_intro_d: Dạo slow rock Rê trưởng (D–Bm–G–A) · Câu dạo · D → Bm → G → A
+- slowrock_intro_penta_am: Dạo slow rock ngũ cung La thứ · Câu dạo · Am → Am → Am → Am
+- slowrock_fill_e7_am: Nối E7→Am (thứ hoà âm xuống) · Câu nối · E7 → Am
+- slowrock_fill_dm_e7: Nối Dm→E7 (giọng La thứ) · Câu nối · Dm → E7
+- slowrock_fill_f_e7: Nối F→E7 · Câu nối · F → E7
+- slowrock_fill: Câu nối · Câu nối · G → C
+- slowrock_fill_c_em_am: Nối C→Em→Am (lót câu giọng Đô) · Câu nối · C → Em → Am
+- slowrock_fill_g7_c: Nối G7→C (Fa Rê Si Sol Fa Mi) · Câu nối · G7 → C
+- slowrock_fill_a7_dm: Nối A7→Dm (Đô♯ lên Rê) · Câu nối · A7 → Dm
+- slowrock_fill_c7_f: Nối C7→F · Câu nối · C7 → F
+- slowrock_fill_b7_em: Nối B7→Em (thứ hoà âm xuống) · Câu nối · B7 → Em
+- slowrock_fill_a7_d: Nối A7→D · Câu nối · A7 → D
+- slowrock_end_am: Kết slow rock giọng thứ · Câu kết · E7 → Am
+- slowrock_end_fed_cba: Kết Fa Mi Rê – Đô Si La · Câu kết · Dm → Am
+- slowrock_end: Câu kết · Câu kết · G → C
+- slowrock_end_2_5_1_c: Kết Dm→G7→C (II–V–I) · Câu kết · Dm → G7 → C
+- slowrock_end_c6: Kết C6 · Câu kết · G → C6
+- slowrock_end_em: Kết slow rock Mi thứ (B7→Em) · Câu kết · B7 → Em
+- slowrock_end_dm: Kết slow rock Rê thứ (A7→Dm) · Câu kết · A7 → Dm
+- slowrock_end_d: Kết slow rock Rê trưởng (A→D) · Câu kết · A → D
+- slowrock_bass_e7_am: Chạy bass E7→Am · Chạy bass · E7 → Am
+- slowrock_bass_am_dm: Chạy bass 12/8 Am→Dm (A B C D) · Chạy bass · Am → Dm
+- slowrock_bass_g_c: Chạy bass G→C · Chạy bass · G → C
+- slowrock_bass_am_e7: Chạy bass 12/8 Am→E7 (A G F E) · Chạy bass · Am → E7
+- slowrock_bass_dm_am: Chạy bass 12/8 Dm→Am (D C B A) · Chạy bass · Dm → Am
+- slowrock_bass_c_am: Chạy bass 12/8 C→Am (C B A) · Chạy bass · C → Am
+- slowrock_bass_am_f: Chạy bass Am→F · Chạy bass · Am → F
+- slowrock_bass_am_c: Chạy bass 12/8 Am→C (A B C) · Chạy bass · Am → C
+- slowrock_bass_dm_f: Chạy bass 12/8 Dm→F (D E F) · Chạy bass · Dm → F
+- slowrock_bass_em_am: Chạy bass 12/8 Em→Am (E G A) · Chạy bass · Em → Am
+- slowrock_bass_em_b7: Chạy bass 12/8 Em→B7 (Mi Rê Đô Si) · Chạy bass · Em → B7
+- slowrock_bass_am_dm_chrom: Chèn 3 bass Am→Dm (E E♭ D) · Chạy bass · Am → Dm
+- slowrock_bass_dm_g: Chèn 3 bass Dm→G (F F♯ G) · Chạy bass · Dm → G
+- slowrock_bass_c_f_chrom: Chèn 3 bass C→F (G G♭ F) · Chạy bass · C → F
+- slowrock_bass_c_f_c: Chèn 4 bass C→F→C (Đô Rê Mi Fa, Fa Mi Rê Đô) · Chạy bass · C → F → C
+- slowrock_bass_d_g: Chạy bass 12/8 D→G (Rê Mi Fa♯ Sol) · Chạy bass · D → G
+- slowrock_bass_lament_am: Bass lùi La thứ (A G♯ G F♯ F E D) · Chạy bass · Am → Am7 → F → Dm
+- slowrock_triplets_am: Chùm ba trên Am · Lick · Am
+- slowrock_cuon_chieu_am: Câu cuốn chiếu ngũ cung La thứ · Lick · Am
+- slowrock_triplets_c: Chùm ba trên C · Lick · C
+- slowrock_lick_am_octave: Lick Mi–Mi quãng 8 về La · Lick · Am
+Blues (12/8):
+- blues_turnaround_e: Quay vòng giọng Mi · Quay vòng · E7 → B7
+- blues_lick_e_slide: Lick Mi: vuốt La→Si · Lick · E7 → E7
+- blues_lick_a_slide: Lick La: vuốt Rê→Mi · Lick · A7 → A7
+- blues_turn_a_down4: Quay vòng La: dây 4 đi xuống · Quay vòng · A7 → E7
+- blues_turnaround: Quay vòng · Quay vòng · A7 → E7
+- blues_end: Câu kết · Câu kết · E7 → A7
+- blues_end_e: Kết giọng Mi · Câu kết · B7 → E7
+- blues_shuffle_riff: Riff shuffle · Lick · A7
+- blues_lick: Lick · Lick · A7
+- blues_lick_e_open: Lick E thế mở · Lick · E7
+- blues_turn_e_contrary: Quay vòng Mi: ngược chiều · Quay vòng · E7 → E7
+- blues_turn_e_walkup: Quay vòng Mi: bass A–A♯–B · Quay vòng · E7 → E7
+- blues_fill_b7_a7: Nối B7→A7 · Câu nối · B7 → A7
+- blues_turn_a_bass_down: Quay vòng La: bass chùm ba đi xuống · Quay vòng · A7 → E7
+- blues_turn_a_up5: Quay vòng La: bass đi lên · Quay vòng · A7 → E7
+- blues_end_a_bb7: Kết La: B♭7→A7 · Câu kết · E7 → A7
+- blues_end_e_f9: Kết Mi: F9→E9 · Câu kết · B7 → E7
+- blues_intro_grossman_c: Dạo slow blues Đô · Câu dạo · G7 → C
+- blues_turn_g_pedal: Quay vòng Sol · Quay vòng · G7 → G7
+- blues_lick_e_shuffle: Lick shuffle Mi · Lick · E7
+- blues_lick_bb_g: Lick blues Sol thế hộp · Lick · G7 → G7
+- blues_intro_bb_g: Dạo blues Sol · Câu dạo · G7 → G7
+- blues_lick_box: Lick hộp 1 · Lick · A7
+- blues_lick_b3: Lick ♭3→3 · Lick · A7
+- blues_lick_doublestop: Lick nốt đôi · Lick · A7
+- blues_turn_a_pedal_hi: Quay vòng La: nốt A cao ngân · Quay vòng · A7 → E7
+- blues_turnaround_a2: Quay vòng giọng La (nốt treo) · Quay vòng · A7 → E7
+- blues_turn_a_pedal_b: Quay vòng La: A ngân, dây 2 đi xuống · Quay vòng · A7 → E7
+- blues_turn_a_triplet6: Quay vòng La: chùm ba đi xuống · Quay vòng · A7 → E7
+- blues_lick_grossman_c: Lick chùm ba trên C · Lick · C
+- blues_lick_triplet_rolls: Lick chùm ba luyến (A7) · Lick · A7 → A7
+Latin (4/4):
+- latin_251_minor: ii–V–i giọng thứ · Câu nối · Bdim → E7 → Am
+- latin_rumba_fill: Nối rumba 3+3+2 · Câu nối · E7 → Am
+- latin_sixths_intro: Dạo quãng 6 · Câu dạo · Am → E7 → Am
+- latin_guide_tones: Đường nốt dẫn ii–V–I–IV · Quay vòng · Dm7 → G7 → Cmaj7 → Fmaj7
+- latin_bass_approach: Bass tiếp cận từ trên (E♭→D) · Chạy bass · Am → Dm
+- latin_bossa_end: Kết bossa (trượt nửa cung) · Câu kết · Cmaj7 → C♯maj7 → Cmaj7
+- latin_end_am6: Kết Am6 · Câu kết · E7 → Am6
+- latin_bass_lament_am: Bass lùi Am G F E7 (chèn hợp âm giảm) · Chạy bass · Am → G → F → E7
+- latin_bossa_intro_am: Dạo bossa/cha cha giọng La thứ (bè trầm) · Câu dạo · Am → Dm → E7 → Am
+- latin_rumba_andalusian_bass: Dạo rumba flamenca (bè trầm Am–G–F–E) · Câu dạo · Am → G → F → E
+- latin_intro_rumba_am_dm_e7: Dạo rumba Am–Dm–E7 · Câu dạo · Am → Dm → E7 → Am
+- latin_end_rumba_e7_am: Kết rumba E7→Am (chạy La thứ hoà âm) · Câu kết · E7 → Am
+- latin_fill_rumba_dm_e7: Nối rumba Dm→E7 · Câu nối · Dm → E7
+- latin_fill_rumba_am_dm: Nối rumba Am→Dm (qua Đô♯) · Câu nối · Am → Dm
+- latin_bass_rumba_am_e7: Bass rumba Am→E7 (3+3+2) · Chạy bass · Am → E7
+- latin_intro_rumba_dm: Dạo rumba Dm–A7–Dm · Câu dạo · Dm → A7 → Dm
+- latin_end_rumba_a7_dm: Kết rumba A7→Dm · Câu kết · A7 → Dm
+- latin_intro_rumba_c: Dạo rumba Đô trưởng C–Am–Dm–G7 · Câu dạo · C → Am → Dm → G7
+- latin_fill_rumba_g7_c: Nối rumba G7→C · Câu nối · G7 → C
+- latin_intro_rumba_em: Dạo rumba Em–Am–B7–Em · Câu dạo · Em → Am → B7 → Em
+- latin_bass_rumba_dm_am: Bass rumba Dm→Am (3+3+2) · Chạy bass · Dm → Am
+- latin_fill_rumba_thirds_e7_am: Nối rumba E7→Am bằng quãng 3 · Câu nối · E7 → Am
+- latin_intro_chacha_am: Dạo cha cha cha La thứ · Câu dạo · Am → Dm → E7 → Am
+- latin_fill_chacha_c_g7: Nối cha cha cha C→G7 · Câu nối · C → G7
+- latin_end_chacha_dm: Kết cha cha cha A7→Dm · Câu kết · A7 → Dm
+- latin_bass_chacha_am_e7: Bass cha cha cha Am→E7 · Chạy bass · Am → E7
+- latin_fill_bossa_251_c: Bossa ii–V–I Đô trưởng (nốt tiếp cận nửa cung) · Câu nối · Dm7 → G7 → Cmaj7
+- latin_end_bossa_c6: Kết bossa G7(♭9)→C6 · Câu kết · G7 → C6
+- latin_bass_bossa_251: Bass bossa ii–V–I (gốc–5, tiếp cận nửa cung) · Chạy bass · Dm7 → G7 → Cmaj7
+- latin_turn_bossa_guide_g: Nốt dẫn bossa ii–V–I Sol trưởng · Quay vòng · Am7 → D7 → Gmaj7
+- latin_lick_bossa_am7_d7: Lick bossa Am7–D7 (Dorian) · Lick · Am7 → D7
+- latin_fill_bachata_e7_am: Nối bachata E7→Am (vuốt lên Đô) · Câu nối · E7 → Am
+- latin_intro_bachata_arp_am: Rải requinto bachata Am–Dm–E7 · Câu dạo · Am → Dm → E7 → Am
+- latin_end_bachata_am: Kết bachata E7→Am (luyến láy) · Câu kết · E7 → Am
+- latin_intro_bachata_thirds_c: Bachata quãng 3 C–G–Am–F · Câu dạo · C → G → Am → F
+- latin_bass_cumbia_am_e7: Bass cumbia Am→E7 (gốc–5) · Chạy bass · Am → E7
+- latin_fill_cumbia_dm_a7: Nối cumbia Dm→A7 ("chu-chucu") · Câu nối · Dm → A7
+- latin_fill_cumbia_sixths_c: Nối cumbia quãng 6 C→G7→C · Câu nối · C → G7 → C
+- latin_lick_cumbia_am_g: Lick cumbia Am–G–Am (La thứ tự nhiên) · Lick · Am → G → Am
+- latin_intro_flamenca_am_g_f_e: Dạo rumba flamenca Am–G–F–E (giai điệu) · Câu dạo · Am → G → F → E
+- latin_fill_flamenca_e_am: Nối flamenca E→Am (láy Si–Đô, Sol♯) · Câu nối · E → Am
+- latin_intro_flamenca_dm_c_bb_a: Dạo rumba flamenca Dm–C–B♭–A · Câu dạo · Dm → C → B♭ → A
+- latin_lick_flamenca_picado_f_e: Picado Phrygian F→E (rumba flamenca) · Lick · F → E
+- latin_intro_paloma_c: Dạo La Paloma (Yradier) Đô trưởng · Câu dạo · C → G7 → G7 → C
+- latin_fill_habanera_dm: Nối habanera Dm–A7 (Habanera của Bizet) · Câu nối · Dm → A7 → Dm
+- latin_intro_cucaracha_c: Dạo La Cucaracha (dân ca Mexico) · Câu dạo · G7 → G7 → G7 → C
+Tango (4/4):
+- tango_intro_am: Dạo tango giọng thứ (Am–Dm–Am–E7) · Câu dạo · Am → Dm → Am → E7 → Am
+- tango_fill_am_cdefde: Phăng tango về chủ (Đô Rê Mi Fa Rê Mi) · Câu nối · Am
+- tango_fill_e7_up: Phăng tango về bậc 5 (Mi Sol La Si Đô Rê Mi) · Câu nối · E7
+- tango_end_e7_am: Kết tango E7→Am (Si Đô Rê Si Sol♯ Si La) · Câu kết · E7 → Am
+- tango_intro_dm_andalusian: Dạo tango Rê thứ (Dm–C–B♭–A) · Câu dạo · Dm → C → B♭ → A
+- tango_end_a7_dm: Kết tango Rê thứ (Si♭ La Sol Fa Mi Rê) · Câu kết · A7 → Dm
+- tango_cumparsita_intro: Dạo La Cumparsita (Mi thứ) · Câu dạo · B7 → Em → B7
+- tango_end_e7_am_scale: Kết tango thế mở (Fa Mi Rê Đô Si La) · Câu kết · E7 → Am
+- tango_fill_e7_down: Phăng tango bậc 5 đi xuống (Mi Rê Si La Sol♯ Mi) · Câu nối · E7
+- tango_end_e7_am_chanchan: Kết tango "chan-chan" (E7→Am) · Câu kết · E7 → Am
+- tango_intro_am_tarrega: Dạo tango Tárrega (La thứ) · Câu dạo · Am → Am → F → E
+- tango_fill_am_e7_chromatic: Nối Am→E7 đi nửa cung xuống (La→Mi) · Câu nối · Am → E7
+- tango_bass_am_dm_e7: Bass marcato Am→Dm→E7 (đi nửa cung) · Chạy bass · Am → Dm → E7
+- tango_bass_e7_am_arrastre: Bass E7→Am vuốt vào phách (arrastre) · Chạy bass · E7 → Am
+- tango_intro_am_andalusian_thirds: Dạo Andalusia quãng 3 (Am–G–F–E) · Câu dạo · Am → G → F → E
+- tango_intro_am_choclo: Dạo El Choclo (La thứ) · Câu dạo · E7 → Am → Dm → Am
+- tango_turnaround_dm_e7: Quay vòng tango Dm→E7 (về La thứ) · Quay vòng · Dm → E7
+- tango_lick_am_332: Lick La thứ nhịp 3-3-2 có láy · Lick · Am
+- tango_fill_a7_dm_arrastre: Nối A7→Dm vuốt vào phách · Câu nối · A7 → Dm
+- tango_end_a7_dm_332: Kết tango Rê thứ nhịp 3-3-2 · Câu kết · A7 → Dm
+- tango_fill_dm_a7_sixths: Nối Rê thứ quãng 6 (Dm–A7–Dm) · Câu nối · Dm → A7 → Dm
+- tango_fill_dm_a7_habanera: Nối Dm→A7 đi nửa cung (Habanera) · Câu nối · Dm → A7
+- tango_lick_dm_mordent: Lick Rê thứ có láy (La–Fa–Rê–Đô♯–Rê) · Lick · Dm
+- tango_end_b7_em_mordent: Kết tango Mi thứ có láy (B7→Em) · Câu kết · B7 → Em
+- tango_fill_b7_em_aug: Nối B7(♯5)→Em (Sol→Fa♯) · Câu nối · B7 → Em
+- tango_intro_em_andalusian_arrastre: Dạo Andalusia Mi thứ vuốt vào phách (Em–D–C–B7) · Câu dạo · Em → D → C → B7
+- tango_bass_em_c_b7_chromatic: Bass Mi thứ đi nửa cung xuống (Em–C–B7) · Chạy bass · Em → C → B7
+- tango_end_g7_c_major: Kết tango giọng trưởng (G7→C) · Câu kết · G7 → C
+Valse giọng thứ (3/4):
+- waltz_minor_intro_greensleeves: Dạo Greensleeves (Am–C–G–Em) · Câu dạo · Am → C → G → Em
+- waltz_minor_intro_scarborough: Dạo Scarborough Fair (Em–D–Em) · Câu dạo · Em → Em → D → Em
+- waltz_minor_intro_giuliani: Dạo La thứ bass đi (Giuliani) · Câu dạo · Am → E → Am → E
+- waltz_minor_aguado_intro: Dạo valse La thứ (Aguado) · Câu dạo · Am → Am → E7 → Am
+- waltz_minor_intro_aguado_em: Dạo valse Mi thứ (Aguado) · Câu dạo · Em → Em → B7 → Em
+- waltz_minor_intro_bach_dm: Dạo Rê thứ (Minuet Bach) · Câu dạo · Dm → Dm → A7 → Dm
+- waltz_minor_fill_e7_am: Lót về bậc 5 (Mi Fa Rê Mi Đô Si) · Câu nối · E7 → Am
+- waltz_fill_am_e7: Nối Am→E7 (láy) · Câu nối · Am → E7
+- waltz_minor_fill_greensleeves: Nối Greensleeves về bậc 5 (Am–F–E) · Câu nối · Am → F → E → E
+- waltz_minor_fill_scarborough: Nối Scarborough Fair (Em–A–Em, Mi Dorian) · Câu nối · Em → Em → A → Em
+- waltz_minor_fill_scarborough_d: Nối Scarborough Fair (D→Em) · Câu nối · D → D → Em
+- waltz_minor_fill_aguado_em: Nối thang Mi thứ xuống về B7 (Aguado) · Câu nối · Em → B7 → B7
+- waltz_minor_end_greensleeves: Kết Greensleeves (C A G♯ F♯ G♯ A) · Câu kết · Am → E → Am
+- waltz_minor_end_legnani: Kết valse La thứ luyến (Legnani) · Câu kết · Am → E7 → Am → Am
+- waltz_minor_end_danube: Kết valse La thứ (Sóng Danube) · Câu kết · Dm → E7 → Am
+- waltz_minor_end_giuliani: Kết La thứ (Giuliani) · Câu kết · E → Am → E → Am
+- waltz_minor_end_aguado_em: Kết valse Mi thứ (Aguado) · Câu kết · Em → B7 → Em
+- waltz_minor_bass_giuliani_am_e: Chạy bass Am→E (C B A G♯) · Chạy bass · Am → E
+- waltz_minor_bass_bach_dm_a7: Chạy bass Dm→A7 (D C B♭ A) · Chạy bass · Dm → A7
+- waltz_bass_e7_am: Chạy bass E7→Am · Chạy bass · E7 → Am
+- waltz_bass_am_dm: Chạy bass Am→Dm · Chạy bass · Am → Dm
+- waltz_minor_intro_chopin_am: Dạo valse La thứ i–iv–VII–III (Chopin) · Câu dạo · Am → Dm → G7 → C
+- waltz_minor_intro_aguado_em_iv: Dạo valse Mi thứ Em–Am–B7–Em (Aguado) · Câu dạo · Em → Am → B7 → Em
+- waltz_minor_intro_andalusian: Dạo Andalusian 3/4 (Am–G–F–E7) · Câu dạo · Am → G → F → E7
+- waltz_minor_intro_em_c_d_g: Dạo valse Mi thứ i–VI–VII–III (Em–C–D–G) · Câu dạo · Em → C → D → G
+- waltz_minor_intro_dm_gm_a7: Dạo valse Rê thứ i–iv–V7–i (Dm–Gm–A7–Dm) · Câu dạo · Dm → Gm → A7 → Dm
+- waltz_minor_fill_manchuria: Nối valse Nga Em→Am6 (Trên đồi Mãn Châu) · Câu nối · Em → B7 → Am6 → Am6
+- waltz_minor_fill_am_dm_a7: Nối Am→Dm (C♯–G thành A7) · Câu nối · Am → Dm
+- waltz_minor_turn_carulli: Vòng quãng 5 A7–Dm–G7–C (Carulli) · Quay vòng · A7 → Dm → G7 → C
+- waltz_minor_end_carulli_am: Kết valse La thứ Am–E7–Am (Carulli) · Câu kết · Am → Am → E7 → Am
+- waltz_minor_end_manchuria: Kết valse Nga Mi thứ (Trên đồi Mãn Châu) · Câu kết · Am → Em → B7 → Em
+- waltz_minor_end_musette_dm: Kết valse musette Rê thứ (nốt láy nửa cung) · Câu kết · Dm → A7 → Dm → Dm
+- waltz_minor_lick_chopin_bass: Câu bass hát Mi thứ (Chopin–Tárrega) · Lick · Em → Am → Em → Am
+- waltz_minor_lick_lagrima: Câu vuốt và quãng ba Mi thứ (Tárrega) · Lick · Em → Em
+- waltz_minor_bass_em_am: Chạy bass Em→Am (E F♯ G G♯ A) · Chạy bass · Em → Am
+- waltz_minor_bass_dm_e7: Chạy bass Dm→E7 (D C B E) · Chạy bass · Dm → E7
+- waltz_minor_bass_b7_em: Chạy bass B7→Em (B A G F♯ E) · Chạy bass · B7 → Em
+Nhạc Trịnh (6/8):
+- trinh_end_am: Kết Dm–E7–Am (Sol♯ → La) · Câu kết · Dm → E7 → Am
+- trinh_bass_am_dm_chrom: Chèn 3 bass 6/8 Am→Dm (E E♭ D) · Chạy bass · Am → Dm
+- trinh_bass_dm_g: Chèn 3 bass 6/8 Dm→G (F F♯ G) · Chạy bass · Dm → G
+- trinh_bass_c_f: Chèn 3 bass 6/8 C→F (G G♭ F) · Chạy bass · C → F
+- trinh_intro_am_dm_g_c: Dạo rải Am–Dm–G–C · Câu dạo · Am → Dm → G → C
+- trinh_intro_em_am_b7: Dạo rải Em–Am–B7–Em · Câu dạo · Em → Am → B7 → Em
+- trinh_intro_am_f_e7: Dạo Am–F–E7–Am (Sol♯ → La) · Câu dạo · Am → F → E7 → Am
+- trinh_intro_dm_am_e7_sixths: Dạo quãng 6 Dm–Am–E7–Am · Câu dạo · Dm → Am → E7 → Am
+- trinh_intro_am_long: Dạo rải dài Am–Am7–Dm–E7 · Câu dạo · Am → Am7 → Dm → E7
+- trinh_intro_dm_gm_a7: Dạo Rê thứ Dm–Gm–A7–Dm · Câu dạo · Dm → Gm → A7 → Dm
+- trinh_intro_em_c_am_b7: Dạo Em–C–Am–B7 (dừng ở B7) · Câu dạo · Em → C → Am → B7
+- trinh_intro_am_g_f_e_tenths: Dạo quãng 10 Am–G–F–E · Câu dạo · Am → G → F → E
+- trinh_fill_am_dm: Nối Am→Dm (qua Đô♯) · Câu nối · Am → Dm
+- trinh_fill_dm_e7: Nối Dm→E7 (Fa Mi Rê Đô → Si) · Câu nối · Dm → E7
+- trinh_fill_e7_am: Nối E7→Am (thứ hoà âm) · Câu nối · E7 → Am
+- trinh_fill_g_c: Nối G→C (bass Sol La Si Đô) · Câu nối · G → C
+- trinh_fill_c_f: Nối C→F (Si♭ → La) · Câu nối · C → F
+- trinh_fill_f_e7: Nối F→E7 (La → Sol♯) · Câu nối · F → E7
+- trinh_fill_em_b7: Nối Em→B7 (Mi Sol Fa♯ Mi → Rê♯) · Câu nối · Em → B7
+- trinh_fill_am_b7: Nối Am→B7 (giọng Mi thứ) · Câu nối · Am → B7
+- trinh_fill_a7_dm: Nối A7→Dm (Đô♯ → Rê) · Câu nối · A7 → Dm
+- trinh_fill_am_e7_sixths: Nối Am→E7 quãng 6 đi xuống · Câu nối · Am → E7
+- trinh_end_e7_am_slow: Kết chậm E7→Am, rải lên La cao · Câu kết · E7 → Am → Am
+- trinh_end_am_dm_e7_am_sparse: Kết thưa Am–Dm–E7–Am (ngân dài) · Câu kết · Am → Dm → E7 → Am
+- trinh_end_am_b7_em: Kết Am–B7–Em (Rê♯ → Mi) · Câu kết · Am → B7 → Em
+- trinh_end_gm_a7_dm: Kết Rê thứ Gm–A7–Dm · Câu kết · Gm → A7 → Dm
+- trinh_end_f_e7_am_tenths: Kết quãng 10 F–E7–Am · Câu kết · F → E7 → Am
+- trinh_end_f_g_c: Kết Đô trưởng F–G–C · Câu kết · F → G → C
+- trinh_end_dm_am_plagal: Kết Dm→Am (Fa → Mi) · Câu kết · Dm → Am
+- trinh_bass_e7_am_rise: Chèn 3 bass 6/8 E7→Am (E F♯ G♯ A) · Chạy bass · E7 → Am
+- trinh_bass_em_am_down: Bass đi xuống 6/8 Em→Am (E D C B A) · Chạy bass · Em → Am
+- trinh_bass_c_g_down: Chèn 3 bass 6/8 C→G (C B A G) · Chạy bass · C → G
+- trinh_bass_g_c_up: Chèn 3 bass 6/8 G→C (G A B C) · Chạy bass · G → C
+- trinh_bass_am_e7_chrom: Bass 6/8 Am→E7 (A C D D♯ E) · Chạy bass · Am → E7
+- trinh_lick_am_line_cliche: Rải Am giọng giữa đi xuống (La Sol♯ Sol Fa♯) · Lick · Am → Am → Am7 → Am6
+Ballad/Pop 6/8 (6/8):
+- b68_bass_c_am: Chạy bass 6/8 C→Am (C B A) · Chạy bass · C → Am
+- b68_intro_1_5_8_10: Dạo rải 1-5-8-10 (C–Am–F–G) · Câu dạo · C → Am → F → G
+- b68_fill_c_am_down: Nối C→Am (Mi Fa Mi Đô Rê Si → La) · Câu nối · C → Am
+- b68_fill_g_c: Nối G→C (Sol Fa Mi Rê Đô Si → Đô) · Câu nối · G → C
+- b68_end_f_g_c: Kết F–G–C · Câu kết · F → G → C
+- b68_intro_6415_climb: Dạo rải leo dây (Am–F–C–G) · Câu dạo · Am → F → C → G
+- b68_intro_1564_melody: Dạo rải có giai điệu (C–G–Am–F) · Câu dạo · C → G → Am → F
+- b68_intro_g_em_c_d: Dạo rải G–Em–C–D · Câu dạo · G → Em → C → D
+- b68_fill_g_em: Nối G→Em (bass Sol Fa♯ Mi) · Câu nối · G → Em
+- b68_fill_c_d: Nối C→D (giọng G) · Câu nối · C → D
+- b68_end_c_d_g: Kết C–D–G · Câu kết · C → D → G
+- b68_intro_am_dm_e7: Dạo rải Am–Dm–E7–Am · Câu dạo · Am → Dm → E7 → Am
+- b68_fill_dm_e7: Nối Dm→E7 (Fa Mi Rê La Đô Si → Sol♯) · Câu nối · Dm → E7
+- b68_fill_e7_am: Nối E7→Am (Sol♯ Si Rê Mi Fa Mi → La) · Câu nối · E7 → Am
+- b68_end_dm_e7_am: Kết Dm–E7–Am (rải Si Sol♯) · Câu kết · Dm → E7 → Am
+- b68_fill_am_f_hammer: Nối Am→F luyến dây 1 · Câu nối · Am → F
+- b68_fill_f_g_thirds: Nối F→G nốt đôi quãng 3 · Câu nối · F → G
+- b68_end_dm_g_c_melody: Kết 2-5-1 có giai điệu (Dm–G–C) · Câu kết · Dm → G → C
+- b68_intro_em_hammer: Dạo rải luyến dây 4 (Em–C–G–D) · Câu dạo · Em → C → G → D
+- b68_end_am_b7_em: Kết Am–B7–Em (Rê♯ dẫn về Mi) · Câu kết · Am → B7 → Em
+- b68_fill_am_dm: Nối Am→Dm (Đô♯ dẫn lên Rê) · Câu nối · Am → Dm
+- b68_intro_dm_c_a7: Dạo rải Dm–C–A7–Dm · Câu dạo · Dm → C → A7 → Dm
+- b68_end_dm_a7_dm: Kết Dm–A7–Dm (Đô♯ → Rê) · Câu kết · Dm → A7 → Dm
+- b68_intro_d_g_a7: Dạo rải Rê trưởng (D–G–A7–D) · Câu dạo · D → G → A7 → D
+- b68_end_d7_g: Kết D7→G · Câu kết · D7 → G
+- b68_bass_am_g_down: Chạy bass 6/8 Am→G (C B A G) · Chạy bass · Am → G
+- b68_bass_f_g_down: Chạy bass 6/8 F→G (F C B A G) · Chạy bass · F → G
+- b68_bass_g_am_chrom: Chạy bass 6/8 G→Am (G G♯ A) · Chạy bass · G → Am
+- b68_bass_am_f_up: Chạy bass 6/8 Am→F (A C D E F) · Chạy bass · Am → F
+- b68_bass_em_c_up: Chạy bass 6/8 Em→C (E G A B C) · Chạy bass · Em → C
+- b68_bass_c_d_chrom: Chạy bass 6/8 C→D (C C♯ D) · Chạy bass · C → D
+- b68_bass_e7_am_up: Chạy bass 6/8 E7→Am (E F♯ G♯ A) · Chạy bass · E7 → Am
+- b68_bass_dm_e7_chrom: Chạy bass 6/8 Dm→E7 (D D♯ E) · Chạy bass · Dm → E7
+- b68_lick_sixths_c_f: Lắc nốt đôi quãng 6 (C→F) · Lick · C → F
+- b68_lick_thirds_g_d: Nốt đôi quãng 3 (G→D) · Lick · G → D
+- b68_lick_am_slur: Lick Am luyến (Rê–Đô, Sol–La) · Lick · Am
+- b68_intro_skye: Dạo Skye Boat Song (Sol trưởng) · Câu dạo · G → D → Em → D
+- b68_fill_skye_verse: Nối Skye Boat Song (phần lời, G–D–Em–Am) · Câu nối · G → D → Em → Am
+- b68_intro_drink_to_me: Dạo Drink to Me Only (Đô trưởng) · Câu dạo · C → G7 → C → C
+Dân ca/Jig 6/8 (6/8):
+- f68_intro_greensleeves: Dạo Greensleeves (Am) · Câu dạo · Am → Am → G → Am → E
+- f68_fill_greensleeves: Nối Greensleeves (C–G–Am–E) · Câu nối · C → G → Am → E
+- f68_end_greensleeves: Kết Greensleeves · Câu kết · Am → E → Am → Am
+- f68_intro_washerwoman: Dạo The Irish Washerwoman · Câu dạo · G → G → Am → D7
+- f68_fill_washerwoman_b: Nối The Irish Washerwoman (phần B) · Câu nối · G → G → D → D
+- f68_end_washerwoman: Kết The Irish Washerwoman · Câu kết · G → G → C → G
+- f68_fill_kesh: Nối The Kesh (G–D–C–Am) · Câu nối · G → D → C → Am
+- f68_end_kesh: Kết The Kesh (phần A) · Câu kết · G → D → C → G
+- f68_fill_kesh_b: Nối The Kesh (phần B) · Câu nối · G → C → G → Am
+- f68_end_kesh_b: Kết The Kesh (phần B, lên cao) · Câu kết · G → C → G → G
+- f68_intro_morrison: Dạo Morrison's Jig (Em) · Câu dạo · Em → Em → Em → G
+- f68_fill_morrison: Nối Morrison's Jig (Em–G–D) · Câu nối · Em → Em → G → D
+- f68_fill_swallowtail: Nối The Swallowtail (Em–D) · Câu nối · Em → Em → D → D
+- f68_end_swallowtail: Kết The Swallowtail · Câu kết · Em → Em → D → Em
+- f68_intro_haste: Dạo Haste to the Wedding (Rê trưởng) · Câu dạo · D → A → D → Em
+- f68_end_haste: Kết Haste to the Wedding · Câu kết · D → A → D → D
+- f68_fill_rakes: Nối The Rakes of Kildare (Am–G) · Câu nối · Am → Em → G → G
+- f68_end_rakes: Kết The Rakes of Kildare · Câu kết · Am → Em → G → Am
+- f68_bass_g_c: Chạy bass 6/8 G→C (G A B C) · Chạy bass · G → C
+- f68_bass_c_g: Chạy bass 6/8 C→G (C B A G) · Chạy bass · C → G
+- f68_bass_g_d: Chạy bass 6/8 G→D (G B C D) · Chạy bass · G → D
+- f68_bass_d_g: Chạy bass 6/8 D→G (D E F♯ G) · Chạy bass · D → G
+Soul/R&B 12/8 (12/8):
+- s128_bass_c_am: Chạy bass doo-wop C→Am · Chạy bass · C → Am
+- s128_bass_f_g: Chạy bass doo-wop F→G · Chạy bass · F → G
+- s128_end_doowop_c6: Kết doo-wop C6 · Câu kết · G7 → C6
+- s128_end_amen_c: Kết "amen" gospel (F→C) · Câu kết · F → C
+- s128_end_amen_g: Kết "amen" gospel (C→G) · Câu kết · C → G
+- s128_fill_sixths_c: Nối nốt sáu kiểu Cropper (C→F) · Câu nối · C → F
+- s128_intro_doowop_c: Dạo doo-wop rải chùm ba (C–Am–F–G) · Câu dạo · C → Am → F → G
+- s128_bass_g_em: Chạy bass doo-wop G→Em · Chạy bass · G → Em
+- s128_bass_em_c: Chạy bass Em→C · Chạy bass · Em → C
+- s128_bass_d_g: Chạy bass D→G (D C B A G) · Chạy bass · D → G
+- s128_fill_g_em: Nối G→Em (ngũ cung trưởng đi xuống) · Câu nối · G → Em
+- s128_fill_hammer_c_f: Nối C→F (luyến vào nốt 3) · Câu nối · C → F
+- s128_end_doowop_g6: Kết doo-wop G6 (bass C B A) · Câu kết · D7 → G6
+- s128_end_plagal_a: Kết plagal A–D–A · Câu kết · A → D → A
+- s128_fill_walkup_f_c: Bước lên gospel F→F♯°→C · Câu nối · F → F♯dim → C
+- s128_end_minor_iv_c: Kết IV–iv–I (F–Fm–C) · Câu kết · F → Fm → C
+- s128_lick_hammer_c: Lick luyến ngũ cung trưởng (C) · Lick · C
+- s128_fill_am_f: Nối Am→F · Câu nối · Am → F
+- s128_intro_doowop_a: Dạo doo-wop giọng La (A–F♯m–D–E) · Câu dạo · A → F♯m → D → E
+- s128_bass_a_fsm: Chạy bass doo-wop A→F♯m · Chạy bass · A → F♯m
+- s128_bass_d_e: Chạy bass D→E (lên nửa cung D♯) · Chạy bass · D → E
+- s128_bass_walkup_f_c: Chạy bass gospel F→C (F F♯ G) · Chạy bass · F → C
+- s128_bass_c_d7: Chạy bass C→D7 (1–3–5–6) · Chạy bass · C → D7
+- s128_fill_hammer_d_g: Nối D→G (luyến kiểu soul) · Câu nối · D → G
+- s128_fill_slide3_e_a: Nối E→A (vuốt vào nốt 3) · Câu nối · E → A
+- s128_turn_d_e7: Quay vòng D→E7 (về La) · Quay vòng · D → E7
+- s128_end_a7_d6: Kết A7→D6 (bass A B C♯ D) · Câu kết · A7 → D6
+- s128_turn_c_a7_dm_g7: Quay vòng soul C–A7–Dm–G7 · Quay vòng · C → A7 → Dm → G7
+- s128_fill_walkup_c_g: Bước lên gospel C→C♯°→G · Câu nối · C → C♯dim → G
+- s128_fill_sixths_f_g: Nối F→G (quãng 6, vào từ nửa cung dưới) · Câu nối · F → G
+- s128_intro_sixths_g: Dạo quãng 6 (G–Em–C–D) · Câu dạo · G → Em → C → D
+- s128_lick_sixths_g: Lick quãng 6 (G) · Lick · G
+- s128_fill_thirds_c_am: Nối C→Am (quãng 3 lên rồi xuống) · Câu nối · C → Am
+- s128_fill_thirds_em_c: Nối Em→C (quãng 3 đi xuống) · Câu nối · Em → C
+- s128_lick_thirds_a: Lick quãng 3 và luyến (A) · Lick · A
+- s128_end_sixths_e7_a: Kết E7→A (quãng 6) · Câu kết · E7 → A
+
+## Trả lời
+Chỉ trả về MỘT khối mã ```twang chứa cả bài. Không bịa tên điệu hay câu chèn ngoài danh sách (nốt solo tự viết thì được).
+

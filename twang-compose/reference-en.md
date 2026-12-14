@@ -1,0 +1,819 @@
+You write guitar backing songs for the Twang app. Write the song in the ".twang" syntax below.
+
+## Syntax
+- Directive lines: {title: …} {artist: …} {source: …} {key: Am} {tempo: 70}
+- Each section starts with: {section: <section name> | name: <name shown in the app> | pattern: <pattern> | bass: off|end|all}
+  - A section named "Intro" is the intro, "End" the ending; body sections use one letter A, B, C… (A′ is a variant of A).
+- Lyrics and chords are written like a chord sheet, chords in square brackets inside the lyrics:
+  1. Every [chord] starts ONE new bar; the words after it (up to the next chord) are that bar's lyric.
+  2. A chord held for several bars: [Am*2] (2 bars, lyric split evenly).
+  3. Two chords in one bar: [Am Dm].
+  4. A bar without lyrics: the chord alone. A silent bar: [-].
+  5. Pickup words before the first chord of a line belong to the end of the previous bar.
+- Insert a ready-made lead line or bass run: {insert: <id>} right after the [chord] of the bar where it starts. Only when its chords match those bars (list below).
+- Play order: {form: Intro, A x2, B, A, End}
+- Supported chords (X is the root C, C#, Db… B): X, Xm, X7, Xm7, Xmaj7, Xsus2, Xsus4, Xadd9, X6, Xm6, Xdim, Xaug. No slash chords (C/G).
+
+## Written solo (the song's own melody or lead lines)
+- Write notes right after the [chord] of the bar: {lead: step:string:fret step:string:fret …}
+  - step: position in the bar, from 0. Steps per bar by the pattern's meter (beats in brackets): 4/4: 16 (0, 4, 8, 12) · 12/8: 12 (0, 3, 6, 9) · 3/4: 12 (0, 4, 8) · 2/4: 8 (0, 4) · 6/8: 12 (0, 6).
+  - string 1–6 (1 = high E, 6 = low E), fret 0–15 (0 = open).
+  - Add at the end of a note: h hammer-on, p pull-off (same string as the previous note), s slide from the previous note.
+  - A step past the end of the bar spills into the next bars: a long phrase can follow one chord.
+  - A note rings until the next note on the same string; several strings on one step make a double stop.
+- Example in 4/4: [Am]{lead: 0:3:2 4:2:1 8:2:3 12:1:0} [E7]{lead: 0:1:0 4:2:3 8:2:0 12:3:1}
+- The backing keeps playing, quieter under the solo. For one player comping and soloing on one guitar: add the line {one guitar: yes} (the backing uses a chord shape held with the melody and leaves the melody strings free).
+- Land melody notes on chord tones on strong beats; keep a phrase inside one hand position (within 4–5 frets).
+
+## Converting a song from a chord site
+- Keep the lyrics and the chord positions.
+- Each "1.", "2.", "3.", "Chorus:" label becomes its own section.
+- Estimate bars per chord: under about 7 words of lyric is 1 bar, longer is *2 (4/4; in 3/4 about 5 words a bar).
+- Pick a pattern that fits the style from the list below; set a fitting tempo.
+
+## Example
+```twang
+{twang: 1}
+{title: Mưa phố cũ}
+{artist: Kinak}
+{source: Tự sáng tác}
+{key: Am}
+{tempo: 70}
+
+{section: Dạo | pattern: Bolero rải | bass: tắt}
+[Am]{insert: bolero_intro} [E7]
+
+{section: A | name: Phiên khúc | pattern: Bolero quạt | bass: mọi chỗ}
+Mưa [Am*2]rơi trên con phố nhỏ [Dm*2]em về ngang qua lối xưa
+[E7]nghe tiếng ai ru [E7]{insert: bolero_bass_e7_am}câu hát cũ [Am*2]lòng chợt nhớ những chiều mưa
+
+{section: B | name: Điệp khúc | pattern: Bolero quạt | bass: mọi chỗ}
+[Dm*2]Ai đi qua bao mùa lá [Am*2]còn mình ta đứng đợi chờ
+[E7*2]mưa vẫn rơi trên phố nhỏ [Am Dm]như ngày [Am]xưa
+
+{section: Kết | pattern: Bolero quạt | bass: tắt}
+[E7] [Am]
+
+{form: Dạo, A x2, B, A, Kết}
+```
+
+## Patterns (use only names or ids from this list)
+4/4:
+- Ballad (id: ballad, 80 BPM)
+- Old Faithful (id: old_faithful, 90 BPM)
+- Ballad with chops (id: ballad_chat, 100 BPM)
+- Ballad picking (id: rai_ballad, 70 BPM)
+- Ballad picking 2 (id: rai_ballad_2, 70 BPM)
+- Syncopated ballad picking (id: rai_ballad_dao, 70 BPM)
+- Bolero strum (id: bolero_quat, 70 BPM)
+- Bolero picking (id: bolero_rai, 70 BPM)
+- Bolero single-note picking (id: bolero_rai_don, 70 BPM)
+- Bolero pinch picking (id: bolero_rai_chum, 70 BPM)
+- Bolero 3-3-2 accents (id: bolero_nhan, 70 BPM)
+- Bolero strum with upstrokes (id: bolero_quat_len, 70 BPM)
+- Latin bolero (id: bolero_latino, 96 BPM)
+- Slow surf strum (id: slow_surf_quat, 72 BPM)
+- Rumba strum (id: rumba_quat, 100 BPM)
+- Cha-cha (id: chachacha, 124 BPM)
+- Disco (id: disco, 120 BPM)
+- Disco, skipped beat (id: disco_nghi, 120 BPM)
+- Pop (id: pop, 100 BPM)
+- Pop, no last upstroke (id: pop_dud, 110 BPM)
+- 16th pop strum (id: pop_16, 70 BPM)
+- Gallop (id: gallop_16, 80 BPM)
+- Even strum (id: quat_deu, 70 BPM)
+- Quarter-note downs (id: quat_den, 80 BPM)
+- Down, down-up (id: quat_ddu, 100 BPM)
+- Slow surf block pick (id: slow_surf_rai_321, 72 BPM)
+- Slow surf double-bass (id: slow_surf_rai_bb, 72 BPM)
+- Slow surf slap (id: slow_surf_dap, 72 BPM)
+- Rumba 3-3-2 pick (id: rumba_rai, 100 BPM)
+- Rumba lente (id: rumba_lente, 84 BPM)
+- Basic rumba (id: rumba_can_ban, 100 BPM)
+- Flamenco rumba (id: rumba_flamenca, 110 BPM)
+- Slow blue pick (id: blues_vn_rai, 66 BPM)
+- Tango strum (id: tango_vn, 125 BPM)
+- Argentine tango (id: tango_argentin, 120 BPM)
+- Slow strum-chop (id: slow_44, 66 BPM)
+- Slow Hawaiian (id: slow_hawaii, 66 BPM)
+- Fox strum (id: fox_44, 120 BPM)
+- Slow fox (id: slow_fox, 90 BPM)
+- Twist (id: twist, 150 BPM)
+- Twist picking (id: twist_rai, 150 BPM)
+- 16th ballad (id: ballad_16, 70 BPM)
+- Easy 16th ballad (id: ballad_16_de, 70 BPM)
+- Syncopated 16th ballad (X X lxlx X xl) (id: ballad_16_dao, 70 BPM)
+- Piano ballad pick (id: piano_ballad_rai, 70 BPM)
+- Bossa nova (id: bossa_nova, 130 BPM)
+- Bachata (id: bachata, 128 BPM)
+- Cumbia (id: cumbia, 100 BPM)
+- Rock eighths (id: rock_8, 130 BPM)
+- Beguine (id: beguine, 100 BPM)
+- Paso doble (4/4) (id: pasodoble_44, 112 BPM)
+- Tango marcato (id: tango_marcato, 120 BPM)
+- Travis picking (id: travis, 100 BPM)
+- Folk picking (id: folk_picking, 100 BPM)
+- Country boom-chick (id: country_boom_chick, 110 BPM)
+- Country boom-chicka (id: country_boom_chicka, 110 BPM)
+- Bluegrass boom-chuck (id: bluegrass, 120 BPM)
+- Funk sixteenths (id: funk_16, 100 BPM)
+- Motown backbeat (id: motown, 120 BPM)
+- Reggae (id: reggae, 76 BPM)
+- Reggae double skank (id: reggae_double, 76 BPM)
+- Ska (id: ska, 140 BPM)
+- Syncopated ballad, boom-chick (id: ballad_16_dao_bum, 70 BPM)
+- 16th ballad, busy beat 3 (id: ballad_16_xlxl, 70 BPM)
+- Rock ballad (id: rock_ballad, 72 BPM)
+- Busy 16th ballad (id: ballad_16_day, 76 BPM)
+- Ballad, skipped beat 3 (id: ballad_16_hang3, 72 BPM)
+- Surf-metal ballad (id: surf_metal, 100 BPM)
+- Bebop (VN) (id: bebop, 100 BPM)
+- Ballad pick with slap (id: ballad_rai_dap, 70 BPM)
+- Rumba moderato (id: rumba_moderato, 100 BPM)
+- Selective-string ballad (id: ballad_chon_day, 80 BPM)
+- Even strum, ghost beat 3 (id: quat_bo_phach3, 90 BPM)
+- Rumba lente pick (id: rumba_lente_rai, 84 BPM)
+12/8:
+- Slow rock (id: slow_rock, 60 BPM)
+- Slow rock even strum (id: slow_rock_6, 56 BPM)
+- Blues shuffle (id: blues_shuffle, 70 BPM)
+- Freddie Green swing (id: swing, 140 BPM)
+- Swing strum (down–up) (id: swing_du, 90 BPM)
+- Slow rock strum-chop (id: slow_rock_quat, 54 BPM)
+- Slow rock bass-chord (id: slow_rock_bum, 54 BPM)
+- Slow rock chorus (boom-boom-chick) (id: slow_rock_dk, 56 BPM)
+- 12/8 triplet strum (id: slow_rock_quat_full, 54 BPM)
+- 12/8 rock ballad backbeat (id: rock_ballad_128, 60 BPM)
+- Slow blues pick-strum (id: blues_bass_chat, 60 BPM)
+- Slow rock arpeggio, bass pickup (id: slow_rock_bass_cuoi, 58 BPM)
+- Slow rock arpeggio, two-note bass walk (id: slow_rock_2bass, 58 BPM)
+- Long-short shuffle (id: shuffle_nguoc, 70 BPM)
+- Triplet down-up-down (id: triplet_dud, 60 BPM)
+- 12/8 soul backbeat stab (id: soul_128_chat, 58 BPM)
+- Two-beat swing (boom-chick) (id: swing_bum_chat, 116 BPM)
+- Charleston comp (id: charleston, 120 BPM)
+- Jazz comp on 2 & 4 (id: jazz_24, 120 BPM)
+- Reverse Charleston (id: charleston_nguoc, 120 BPM)
+- Jazz comp on the "and" of 2 & 4 (id: jazz_and24, 120 BPM)
+- Jazz 3+3+2 comp (id: jazz_332, 120 BPM)
+- Jazz comp: "and" of 2, then 4 (id: jazz_24_mix, 120 BPM)
+- Low arpeggio (bass 4-3-2-3-4) (id: rai_128_43234, 56 BPM)
+- 3-over-4 accent (id: cross_34, 66 BPM)
+- Spanish bolero (id: bolero_espagnol, 72 BPM)
+- Spanish bolero (bar 2) (id: bolero_espagnol_2, 72 BPM)
+- Afro 12/8 bell (id: afro_128, 90 BPM)
+3/4:
+- Waltz (id: valse, 120 BPM)
+- Boston (id: boston, 90 BPM)
+- Waltz arpeggio (id: valse_rai, 120 BPM)
+- Waltz pinch (id: valse_giat, 130 BPM)
+- Waltz all-downs (id: valse_xuong3, 110 BPM)
+- Waltz strum (id: valse_quat6, 120 BPM)
+- Waltz down, down-up, down (id: valse_d_dud, 100 BPM)
+- Waltz arpeggio 3-2-3-1-3 (id: valse_rai_323, 100 BPM)
+- Waltz two-string pinch (id: valse_cap21, 96 BPM)
+- Waltz down-up-down (id: valse_d_u_d, 96 BPM)
+- Waltz eighth-note strum (id: valse_quat8, 96 BPM)
+- Boston sixteenth strum (id: boston_quat_16, 80 BPM)
+- Boston strum X X Xxl (id: boston_quat_xxl, 76 BPM)
+- Boston gallop strum (id: boston_quat_dk, 80 BPM)
+- Boston arpeggio with passing notes (id: boston_rai_4, 84 BPM)
+- Boston arpeggio 3-2-1-3-2 (id: boston_rai_32132, 84 BPM)
+- Staccato waltz (id: valse_ngat, 144 BPM)
+- Paso doble (3/4) (id: pasodoble_34, 116 BPM)
+- Waltz bass, down, down-up (id: valse_edelweiss, 100 BPM)
+- Waltz bass-chord-bass (id: valse_bass_hop_bass, 96 BPM)
+- Waltz bass, down-up, down (id: valse_bass_dud, 110 BPM)
+- Waltz down-up, down, down (id: valse_du_d_d, 100 BPM)
+- Waltz down, down, up (id: valse_ddu, 100 BPM)
+- Waltz skipping beat 2 (id: valse_bo2, 100 BPM)
+- Waltz thumb-index-middle (id: valse_tim, 90 BPM)
+- Travis picking in 3/4 (id: travis_34, 100 BPM)
+- Jazz waltz (two dotted quarters) (id: jazz_waltz, 132 BPM)
+- Boston strum (id: boston_quat, 96 BPM)
+- Boston boom-boom-chop (id: boston_bum_bum_chach, 84 BPM)
+- Waltz two bass notes, ringing chord (id: valse_bass_doi, 84 BPM)
+- Waltz upstroke pickup (id: valse_lay_da, 100 BPM)
+- Waltz two upstrokes (id: valse_len_len, 96 BPM)
+- Jazz waltz, rest on 1 (id: jazz_waltz_bo1, 132 BPM)
+- Mazurka (id: mazurka, 126 BPM)
+- Polonaise (id: polonaise, 92 BPM)
+2/4:
+- March (id: hanh_khuc_24, 112 BPM)
+- Fox (2/4) (id: fox_24, 120 BPM)
+- Paso doble (id: pasodoble_24, 126 BPM)
+- 2/4 pick (id: nhip24_rai, 90 BPM)
+- Bolero in 2/4 (id: bolero_24, 66 BPM)
+- Habanera (id: habanera, 72 BPM)
+- Fox trot (id: fox_trot_24, 120 BPM)
+- 2/4 eight-note pick (id: nhip24_rai8, 70 BPM)
+- Polka (id: polka_24, 120 BPM)
+- Swing fox (id: swing_fox_24, 104 BPM)
+- Fast swing (2/4) (id: swing_24, 120 BPM)
+- Samba (2/4) (id: samba_24, 100 BPM)
+- Samba fingerpick (id: samba_24_rai, 100 BPM)
+- 2/4 boom-chick strum (id: quat_24, 90 BPM)
+- 2/4 sixteenth strum (id: quat_24_16, 80 BPM)
+- Disco (2/4) (id: disco_24, 120 BPM)
+6/8:
+- 6/8 arpeggio (p-i-m-a-m-i) (id: rai_68, 58 BPM)
+- 6/8 six downstrokes (id: quat_68_deu, 60 BPM)
+- 6/8 sixteenth strum (id: slow_rock_68_xlxl, 54 BPM)
+- 6/8 split second eighth (id: slow_rock_68_xl, 54 BPM)
+- 6/8 dotted strum (id: quat_68_cham, 56 BPM)
+- Irish jig strum (id: jig_68, 100 BPM)
+- 6/8 two strums (1 and 4) (id: quat_68_hai, 60 BPM)
+- 6/8 ballad (id: ballad_68, 56 BPM)
+- 6/8 down-down-up (id: quat_68_ddu, 60 BPM)
+- 6/8 two-step (id: march_68, 60 BPM)
+- 6/8 bass-bass-bass-chop (id: slow_rock_68_bum, 58 BPM)
+- 6/8 rock ballad backbeat (id: rock_68_chan, 60 BPM)
+- 6/8 constant sixteenths (id: quat_68_16, 52 BPM)
+- 6/8 one strum per bar (id: quat_68_mot, 56 BPM)
+- 6/8 bass on 1, strum on 4 (id: bass_quat_68, 52 BPM)
+- 6/8 strum with root fills (id: quat_68_bass_xen, 60 BPM)
+- 6/8 arpeggio with 2-1 pinch (id: slow_rock_68_rai21, 54 BPM)
+- 6/8 arpeggio with a rest (id: rai_68_nghi, 56 BPM)
+- 6/8 sixteenths with a chop (id: slow_rock_68_chat, 54 BPM)
+- 6/8 split third eighth (id: slow_rock_68_xxl, 54 BPM)
+- 6/8 up on the 5-and (id: quat_68_dj2, 58 BPM)
+- 6/8 up on the 2-and (id: quat_68_dj3, 58 BPM)
+- 6/8 late up-strum (id: quat_68_lenmuon, 56 BPM)
+- 6/8 muted bass and backbeat chop (id: bass_chat_68, 56 BPM)
+- 6/8 driving eighths with backbeat (id: rock_68_deu, 66 BPM)
+- 6/8 driving strum (id: slow_rock_68_c2, 56 BPM)
+- 6/8 bass and strum (id: slow_rock_68_dt, 50 BPM)
+- 6/8 bass-framed strum (id: slow_rock_68_dt2, 50 BPM)
+
+## Ready-made inserts (id: name · kind · chords)
+Classic bolero fills (4/4):
+- bolero_lot_1: Fill 1 · up A B C D · Fill · Am → Am
+- bolero_lot_2: Fill 2 · down F E D C B · Fill · Am → Am
+- bolero_lot_3: Fill 3 · up to 5th position · Fill · Am → Am
+- bolero_lot_4: Fill 4 · bass down C B A G E · Fill · Am → Am
+- bolero_lot_5: Fill 5 · E7 run, ending on E · Fill · E7 → E
+- bolero_lot_dm: Fill 6 · Am into Dm · Fill · Am → Dm
+- bolero_lot_dm_short: Fill 7 · short, into Dm · Fill · Dm
+Bolero comping with moving bass (4/4):
+- bolero_dem_3: Walking bass C–G–B (pattern 3) · Bass run · Am → Am
+- bolero_dem_4: Bass A–C–E (pattern 4) · Bass run · Am
+- bolero_dem_5: Bass A–C C–E E (pattern 5) · Bass run · Am
+Bolero (4/4):
+- bolero_intro: Intro · Intro · Am → E7
+- bolero_fill_a7_dm: Fill 1 · Fill · A7 → Dm
+- bolero_fill_e7_am: Fill 2 · Fill · E7 → Am
+- bolero_end: Ending · Ending · E7 → Am
+- bolero_intro_box5: Intro, 5th position · Intro · Am → Dm → E7 → Am
+- bolero_intro_open: Open-position intro ending on E7 · Intro · Am → E7
+- bolero_intro_thirds: Intro in thirds · Intro · Am → E7 → Am
+- bolero_andalusian_octaves: Descending octaves intro · Intro · Am → G → F → E
+- bolero_fill_dim_e7_am: E7→Am (G♯° arpeggio) · Fill · E7 → Am
+- bolero_fill_phrygian: E7→Am (F–E turn) · Fill · E7 → Am
+- bolero_fill_am_dm: Am→Dm (slide C♯→D) · Fill · Am → Dm
+- bolero_fill_dm_am: Dm→Am · Fill · Dm → Am
+- bolero_fill_g_c: G→C · Fill · G → C
+- bolero_fill_f_e7: F→E7 (half-step down) · Fill · F → E7
+- bolero_fill_sixths: E7→Am (sixths) · Fill · E7 → Am
+- bolero_fill_a7_dm_dm: A7→Dm (D minor) · Fill · A7 → Dm
+- bolero_bass_e7_am: Bass E7→Am (E F G♯ A) · Bass run · E7 → Am
+- bolero_bass_am_dm: Bass Am→Dm (A B C D) · Bass run · Am → Dm
+- bolero_bass_dm_am: Bass Dm→Am (D C B A) · Bass run · Dm → Am
+- bolero_bass_am_e7: Bass Am→E7 (A G F E) · Bass run · Am → E7
+- bolero_bass_a7_dm: Bass A7→Dm (A B♭ C♯ D) · Bass run · A7 → Dm
+- bolero_bass_g_c: Bass G→C (G A B C) · Bass run · G → C
+- bolero_bass_c_am: Bass C→Am (C B A) · Bass run · C → Am
+- bolero_bass_b7_em: Bass B7→Em (B C D♯ E) · Bass run · B7 → Em
+- bolero_bass_g7_cm: Bass G7→Cm (G A♭ B C) · Bass run · G7 → Cm
+- bolero_end_am6: Ending on Am6 (Latin colour) · Ending · E7 → Am6
+- bolero_end_slow: Slow ending Dm–E7–Am · Ending · Dm → E7 → Am
+- bolero_end_em: Ending in E minor · Ending · B7 → Em
+- bolero_intro_1473: 1-4-7-3 loop intro · Intro · Am → Dm → G → C
+- bolero_intro_bass_strings: Intro on the bass strings · Intro · Am → Dm → E7 → Am
+- bolero_intro_b_string: Intro on the B string · Intro · Am → Dm → E → Am
+- bolero_intro_1765: 1-7-6-5 intro, shapes sliding down · Intro · Am → G → F → E7
+- bolero_bass_chromatic: Chromatic bass approach · Bass run · Am → Dm → G → C
+- bolero_fill_a7_dm_turn: A–B♭–A turn · Fill · A7 → Dm
+- bolero_fill_dm_am_turns: Turns down to A · Fill · Dm → Am
+- bolero_fill_e7_am_run: Harmonic-minor run up to E · Fill · E7 → Am
+- bolero_fill_e7_am_bass: Bass-string line to A · Fill · E7 → Am
+- bolero_fill_am_e7_bass: Bass-string line to E · Fill · Am → E7
+- bolero_fill_f_e7_agf: A–G–F down to E · Fill · F → E7
+- bolero_fill_g7_c_bass: Bass-string line to C · Fill · G7 → C
+- bolero_fill_c_am: High E, low E, down to A · Fill · C → Am
+- bolero_fill_am_dm_slide: D-to-E slide · Fill · Am → Dm
+- bolero_fill_dm_e7_pos5: F–D–B in 5th position · Fill · Dm → E7
+- bolero_fill_am_edc: E D C – E G A pickup · Fill · Am → Am
+- bolero_fill_am_efe: E F E – B C B A pickup · Fill · Am → Am
+- bolero_end_chops: Chop ending, E D – C B A · Ending · Dm → E7 → Am → Am
+- bolero_end_e7b9: E7♭9 resolution · Ending · E7 → Am
+- bolero_turnaround_pairs: Falling note pairs to E · Turnaround · Dm → E7
+- bolero_turnaround_312: 3-1-2 picking, shapes sliding down · Turnaround · Am → G → F → E7
+- bolero_bass_am_e7_up: Bass Am→E7 rising (A B C D E F E) · Bass run · Am → E7
+- bolero_bass_am_blues5: Am bass run, 5th position (C D D♯ E G G♯ A) · Bass run · Am → Am
+- bolero_bass_dm_gm: Bass Dm→Gm (D C A A♭ G) · Bass run · Dm → Gm
+- bolero_bass_dm_sfmr: Dm bass "G F E D" · Bass run · Dm → Dm
+- bolero_bass_dm_scale: Dm bass run, 5th position (D E F G A F D) · Bass run · Dm → Dm
+- bolero_bass_a7_mixo: Bass holding A7 (A B C♯ D E F♯ G A) · Bass run · A7 → A7
+- bolero_bass_lui_dm: Dm descending bass (D C♯ C B B♭ E A) · Bass run · Dm → C → B♭ → A7
+- bolero_bass_cycle_half2: Chromatic bass: C F Bdim E7 · Bass run · C → F → Bdim → E7
+- bolero_intro_chop_ecbe: Chop intro with an A–B–A turn · Intro · Am → Am → Dm → C
+- bolero_end_dm_e7_chops: Chop cadence Dm–E7, G♯ up to A · Ending · Dm → E7 → Am
+- bolero_intro_high_de: Intro at the 10th fret, D–E slide · Intro · Am → Dm → E7 → Am
+- bolero_intro_major_c: C-major intro on the bass strings · Intro · C → C → Am → G → Em
+- bolero_end_major_c: Lead-in back to C major · Ending · Em → F → G → C
+- bolero_end_major_g: Lead-in back to G major · Ending · Bm → C → D → G
+- bolero_fill_scale_to_a: Run into the chorus, landing on A · Fill · Am
+- bolero_fill_scale_to_g: Run into the chorus, landing on G · Fill · Am → C
+- bolero_end_chorus_agedc: After the chorus: A G E – D C · Ending · Am
+- bolero_end_chorus_agegedc: After the chorus: A G E – G E D C · Ending · Am
+- bolero_lick_dm_dorian: D-minor lick with a natural B · Lick · Dm
+- bolero_lick_dm_turns: Lower-neighbour turns, D minor · Lick · Dm
+- bolero_intro_em_open: Open-position E-minor intro · Intro · Em → Em → B7 → Em
+- bolero_end_em_12th: E-minor ending, 12th-fret chord · Ending · Am → Em
+- bolero_fill_em_bab: Mid-verse E-minor fill, back to B · Fill · Em
+- bolero_fill_em_b7: Section change Em→B7 · Fill · Em → B7
+- bolero_fill_dm_am_fedcdg: F E D C – D G C A fill · Fill · Dm → Am
+- bolero_fill_am_e7_abcef: Into the verse: A B C E F – B C B A · Fill · Am → E7 → Am
+- bolero_end_e7_am_bcd: Ending B C D D C D C B A · Ending · E7 → Am
+- bolero_intro_em_octaves: E F♯ G B up three octaves · Intro · Em → Em
+- bolero_fill_b7_em_descend: B A G F♯ walking home to E · Fill · B7 → Em
+- bolero_end_b7_em_doubled: Double-picked B7, ringing Em9 · Ending · B7 → Em → Em
+Bolero tù (4/4):
+- tu_intro: Bolero tù intro · Intro · Am → Dm → E7 → Am
+- tu_fill_e7_am_mid: E7→Am on the middle strings · Fill · E7 → Am
+- tu_fill_a7_dm: A7→Dm (hammer C♯→D) · Fill · A7 → Dm
+- tu_fill_f_e7: F→E7 (F down to E) · Fill · F → E7
+- tu_fill_dm_am_slide: Dm→Am (slide up to A) · Fill · Dm → Am
+- tu_lick_fe: F–E turn on E7 · Lick · E7
+- tu_turnaround_dm_e7: Dm→E7 turnaround · Turnaround · Dm → E7
+- tu_end: Bolero tù ending · Ending · E7 → Am
+- tu_intro_bass_walk: Intro with a G–B–C bass walk · Intro · Am → Dm → E7 → Am
+- tu_fill_ede: E–D♯–E pickup · Fill · Am → Am
+- tu_lick_open_hammers: Hammer-ons from open strings · Lick · Am → Am
+- tu_turnaround_walks: Two-note bass walks · Turnaround · Dm → E7 → Am
+- tu_end_arpeggio: Pickup, then a ringing arpeggio · Ending · E7 → Am → Am
+- tu_intro_dm_street: Street-style D-minor intro · Intro · Dm → Gm → A → Dm
+- tu_fill_e7_am_gsharp: E7→Am (E–D–B–G♯–A) · Fill · E7 → Am
+- tu_fill_am_dm_chromatic: Am→Dm (C–C♯–D) · Fill · Am → Dm
+- tu_fill_dm_e7_remi: Dm→E7 (D–E–E–A–B) · Fill · Dm → E7
+- tu_end_am_fe_bass: Bolero tù ending, low F–E turn · Ending · E7 → Am
+- tu_fill_am_e7_down: Am→E7 (C–A–G–F down to E) · Fill · Am → E7
+- tu_fill_f_e7_desc: F→E7 (F E D C B) · Fill · F → E7
+- tu_intro_am_e7_short: Two-bar tù intro ending on E7 · Intro · Am → E7
+- tu_lick_am_open_pulls: Open-string pull-offs on Am · Lick · Am
+- tu_intro_am_g_f_e: Bolero tù intro Am–G–F–E7, falling bass · Intro · Am → G → F → E7
+- tu_lick_dm_cell: Bolero tù cell in D minor (F–C–E–F–D) · Lick · Dm → Dm
+- tu_fill_a7_dm_walkup: A7→Dm (A–B–C♯–D) · Fill · A7 → Dm
+- tu_fill_dm_gm_slide: Dm→Gm (A–E–F, slide up to G) · Fill · Dm → Gm
+- tu_fill_gm_a7: Gm→A7 (G–D–F–E–A) · Fill · Gm → A7
+- tu_fill_a7_dm_scale: A7→Dm (B A G F E D) · Fill · A7 → Dm
+- tu_end_dm_cs_turn: D-minor ending, C♯–D turn · Ending · A7 → Dm
+- tu_intro_dm_gm_a7: Bolero tù intro in D minor, Dm–Gm–A7 · Intro · Dm → Gm → A7 → Dm
+- tu_fill_b7_em: B7→Em (F♯–D♯–B–D♯–E) · Fill · B7 → Em
+- tu_fill_em_am: Em→Am (E–F♯–G–A) · Fill · Em → Am
+- tu_fill_em_b7: Em→B7 (E–F♯–G–A, hammer to B) · Fill · Em → B7
+- tu_lick_em_cell: Bolero tù cell in E minor (G–D–F♯–G–E) · Lick · Em → Em
+- tu_end_em_fs_g: E-minor ending, F♯–G turn on string 1 · Ending · B7 → Em
+- tu_fill_c_b7: C→B7 (C B A G F♯) · Fill · C → B7
+- tu_intro_em_am_b7_em: E-minor intro, Em–Am–B7 · Intro · Em → Am → B7 → Em
+- tu_bassrun_em_d_c_b7: Bass walk Em–D–C–B7 · Bass run · Em → D → C → B7
+- tu_fill_g7_c: G7→C (F–D–G–B–C) · Fill · G7 → C
+- tu_end_c: C-major ending (D♯–E to C) · Ending · G7 → C
+- tu_lick_c_cell: Bolero tù cell in C major (G–B–D♯–E–C) · Lick · C → C
+- tu_fill_c_f: C→F (G–B–C–E–F) · Fill · C → F
+- tu_fill_f_c: F→C (C–G♯–A–F) · Fill · F → C
+- tu_fill_d7_g: D7→G (D C B A to G) · Fill · D7 → G
+- tu_fill_g_c_walk: G→C (G–A–A♯–B–C) · Fill · G → C
+- tu_lick_g_cell: Bolero tù cell in G major (D–F♯–A♯–B–G) · Lick · G → G
+Pop ballad intros (4/4):
+- nhactre_canon: Canon progression intro (C) · Intro · C → G → Am → Em → F → C → Dm → G
+- nhactre_melodic_am: Melodic fingerpicking intro (Am) · Intro · Am → Dm → G → C → F → Dm → E7 → Am
+- nhactre_chill_em: Chill intro Em7 – Cmaj7 – G – D/F♯ · Intro · Em7 → Cmaj7 → G → D
+- nhactre_ballad_c: Ballad intro in C (C – Em – Am – Fmaj7 – G) · Intro · C → Em → Am → Fmaj7 → G → C
+Ballad/Pop (4/4):
+- ballad_intro: Intro · Intro · C → G
+- ballad_fill_g_c: Fill · Fill · G → C
+- ballad_end: Ending · Ending · G → C
+- ballad_intro_2: Intro C–Am–F–G · Intro · C → Am → F → G
+- ballad_intro_g: Intro in G · Intro · G → D → Em → C
+- ballad_fill_sus_d_g: D→G (sus hammer-ons) · Fill · D → G
+- ballad_fill_sixths_g7_c: G7→C (sixths) · Fill · G7 → C
+- ballad_fill_thirds_c_f: C→F (rising thirds) · Fill · C → F
+- ballad_fill_pent_g_c: G→C (pentatonic) · Fill · G → C
+- ballad_bass_c_am: Bass C→Am · Bass run · C → Am
+- ballad_bass_g_c: Bass G→C (walk-up) · Bass run · G → C
+- ballad_bass_c_f: Bass C→F · Bass run · C → F
+- ballad_bass_f_g: Bass F→G (chromatic) · Bass run · F → G
+- ballad_bass_g_em: Bass G→Em · Bass run · G → Em
+- ballad_bass_c_g: Bass C→G (walk-down) · Bass run · C → G
+- ballad_end_plagal: Ending F–Fm–C · Ending · F → Fm → C
+- ballad_end_cadd9: Ending on Cadd9 · Ending · G → C
+- ballad_bass_g_vong1625: Connected bass G Em Am D7 (key of G) · Bass run · G → Em → Am → D7 → G
+- ballad_bass_g_vong1645: Connected bass G Em C D7 (key of G) · Bass run · G → Em → C → D7 → G
+- ballad_bass_em_am: Bass Em→Am (E B B♭ A) · Bass run · Em → Am
+- ballad_bass_d7_g: Bass D7→G (D E F♯ G) · Bass run · D7 → G
+- ballad_bass_walkdown_c: Walk-down C–C/B–Am–Am/G–F · Bass run · C → Am → F
+- ballad_bass_walkdown_g: Walk-down G–G/F♯–Em–Em/D–C · Bass run · G → Em → C
+- ballad_bass_am_f: Bass Am→F (A G F) · Bass run · Am → F
+- ballad_bass_g_am: Bass G→Am (G G♯ A) · Bass run · G → Am
+- ballad_bass_em_am_up: Bass Em→Am rising (E F♯ G A) · Bass run · Em → Am
+- ballad_bass_b7_em: Bass B7→Em (B G F♯ E) · Bass run · B7 → Em
+- ballad_bass_dm_g: Bass Dm→G (D F F♯ G) · Bass run · Dm → G
+- ballad_bass_g7_hold: Bass holding G7 (G B D F D G) · Bass run · G7 → G7
+- ballad_bass_c_fmrd: Bass holding C "F E D C" · Bass run · C → C
+- ballad_intro_toan_1645: 1-6-4-5 intro (Toản) · Intro · C → Am → F → G
+- ballad_intro_toan_1625: 1-6-2-5 intro (Toản) · Intro · C → Am → Dm → G
+- ballad_fill_c_am_toan: C→Am (E D B → C) · Fill · C → Am
+- ballad_fill_c_am_luyen: C→Am (G–A–G hammer/pull) · Fill · C → Am
+- ballad_fill_am_f_toan: Am→F (C B G → A) · Fill · Am → F
+- ballad_fill_f_g_toan: F→G (F G A → G) · Fill · F → G
+- ballad_fill_dm_g_toan: Dm→G (B C D → G) · Fill · Dm → G
+- ballad_intro_toan_am: Am–Dm–G–C intro (Toản) · Intro · Am → Dm → G → C
+- ballad_fill_g_c_toan: G→C (B D G B C D → E) · Fill · G → C
+- ballad_fill_am_dm_toan: Am→Dm (Toản) · Fill · Am → Dm
+- ballad_end_toan_e7_am: E7→Am ending (D C B bass, slap) · Ending · E7 → Am
+- ballad_fill_am_f_hammer: Am→F (bass hammer E→F) · Fill · Am → F
+- ballad_fill_am_f_1235: Am→F (1-2-3-5 cell) · Fill · Am → F
+- ballad_fill_f_g_1235: F→G (1-2-3-5 cell) · Fill · F → G
+- ballad_fill_em_c_1235: Em→C (rising 1-2-3-5) · Fill · Em → C
+- ballad_fill_g_em: G→Em (chord hammer-ons) · Fill · G → Em
+- ballad_fill_c_e7: C→E7 (G → G♯) · Fill · C → E7
+- ballad_fill_e7_am: E7→Am (harmonic minor) · Fill · E7 → Am
+- ballad_bass_c_d: Bass C→D · Bass run · C → D
+- ballad_bass_em_c: Bass Em→C (walk-up) · Bass run · Em → C
+- ballad_turn_251: 2-5-1 turnaround (Dm–G7–C) · Turnaround · Dm → G7 → C
+- ballad_end_sus4: Ending via Csus4 · Ending · G → Csus4 → C
+- ballad_end_aug: Ending via Gaug (D–D♯–E) · Ending · G → Gaug → C
+- ballad_intro_4321: F–Em–Dm–C intro (descending) · Intro · F → Em → Dm → C
+- ballad_intro_1564: 1-5-6-4 intro · Intro · C → G → Am → F
+- ballad_intro_6415: 6-4-1-5 intro · Intro · Am → F → C → G
+Waltz/Boston (3/4):
+- waltz_intro: Intro C–G7–C · Intro · C → G7 → C
+- waltz_intro_amazing_grace: Amazing Grace intro (C) · Intro · C → C → C → F → C
+- waltz_intro_carulli_c: C major arpeggio intro (Carulli) · Intro · C → C → G7 → C
+- waltz_intro_carcassi: Intro, bass C–E–D–G (Carcassi) · Intro · C → C → G7 → G7
+- waltz_intro_diabelli: C major Ländler intro (Diabelli) · Intro · C → G7 → G → C
+- waltz_intro_carulli_d: D major double-stop intro (Carulli) · Intro · D → D → A7 → D
+- waltz_fill: Fill · Fill · D7 → G
+- waltz_fill_g7_c: G7→C · Fill · G7 → C
+- waltz_fill_thirds: C→F (thirds) · Fill · C → F
+- waltz_fill_carulli_d7_g: D7→G double stops (Carulli) · Fill · D7 → G
+- waltz_fill_legnani_sixths: G–D7–G in sixths (Legnani) · Fill · G → D7 → G
+- waltz_fill_giuliani_c: C scale run fill (Giuliani) · Fill · C → Dm → G7 → C
+- waltz_end: Ending · Ending · D7 → G
+- waltz_end_diabelli: Ländler ending G7→C (Diabelli) · Ending · G7 → C
+- waltz_end_carulli_c: C major arpeggio ending (Carulli) · Ending · C → G7 → C
+- waltz_end_arpeggio: Ending, G arpeggio · Ending · D7 → G
+- waltz_end_carulli_d: D major ending (Carulli) · Ending · A → D → A7 → D
+- waltz_bass_g_c: Bass G→C · Bass run · G → C
+- waltz_bass_c_g: Bass C→G · Bass run · C → G
+- waltz_bass_d7_g: Bass D7→G (D E F♯ G) · Bass run · D7 → G
+- waltz_bass_g_d7: Bass G→D7 (G B C D) · Bass run · G → D7
+- waltz_bass_landler_g7_c: Bass G7→C from above (G F D C) · Bass run · G7 → C
+- waltz_bass_c_f: Bass C→F · Bass run · C → F
+- waltz_bass_landler_g_c_down: Bass G→C (G E D C) · Bass run · G → C
+- waltz_bass_landler_a7_d_up: Bass A7→D (A B C♯ D) · Bass run · A7 → D
+- waltz_bass_d7_arp: D7 arpeggio down to G (D C A F♯ G) · Bass run · D7 → G
+- waltz_bass_landler_a7_d_turn: Bass A7→D turn (A G C♯ D) · Bass run · A7 → D
+- waltz_bass_landler_d7_g: Bass D7→G (D C D E F♯ G) · Bass run · D7 → G
+- waltz_bass_walzer_c_f_chrom: Bass C→F chromatic (G G♭ F) · Bass run · C → F
+- waltz_bass_legnani_g7_c: G7→C slurred run down (A G F E D C) · Bass run · G7 → C
+- waltz_bass_carter: Rising bass over 4 bars (G A B C) · Bass run · G → D → G → C
+- waltz_turn_carcassi: Turnaround C–Am–D7–G (Carcassi) · Turnaround · C → Am → D7 → G
+Slow rock (12/8):
+- slowrock_intro: Intro C–Am–F–G · Intro · C → Am → F → G
+- slowrock_intro_am: Minor slow rock intro (Am Em F E7) · Intro · Am → Em → F → E7
+- slowrock_intro_1473_am: Slow rock intro Am–Dm–G–C · Intro · Am → Dm → G → C
+- slowrock_intro_145_am: Slow rock intro Am–Dm–E7 (up G♯ A B) · Intro · Am → Dm → E7 → Am
+- slowrock_intro_am_hung: Slow rock intro, natural minor · Intro · Am → Dm → E7 → Am
+- slowrock_intro_em_1473: Slow rock intro in E minor (Em–Am–D–G) · Intro · Em → Am → D → G
+- slowrock_intro_am_e7: Minor slow rock intro (Am E7) · Intro · Am → E7
+- slowrock_intro_em_c_am_b7: Slow rock intro in E minor (Em–C–Am–B7) · Intro · Em → C → Am → B7
+- slowrock_intro_dm: Slow rock intro in D minor (Dm–Gm–A7) · Intro · Dm → Gm → A7 → Dm
+- slowrock_intro_d: Slow rock intro in D major (D–Bm–G–A) · Intro · D → Bm → G → A
+- slowrock_intro_penta_am: Slow rock intro, A minor pentatonic · Intro · Am → Am → Am → Am
+- slowrock_fill_e7_am: E7→Am (harmonic minor down) · Fill · E7 → Am
+- slowrock_fill_dm_e7: Dm→E7 fill (A minor) · Fill · Dm → E7
+- slowrock_fill_f_e7: F→E7 · Fill · F → E7
+- slowrock_fill: Fill · Fill · G → C
+- slowrock_fill_c_em_am: C→Em→Am fill (C major) · Fill · C → Em → Am
+- slowrock_fill_g7_c: G7→C fill (F D B G F E) · Fill · G7 → C
+- slowrock_fill_a7_dm: A7→Dm fill (C♯ up to D) · Fill · A7 → Dm
+- slowrock_fill_c7_f: C7→F · Fill · C7 → F
+- slowrock_fill_b7_em: B7→Em fill (harmonic minor down) · Fill · B7 → Em
+- slowrock_fill_a7_d: A7→D fill · Fill · A7 → D
+- slowrock_end_am: Minor slow rock ending · Ending · E7 → Am
+- slowrock_end_fed_cba: Ending F E D – C B A · Ending · Dm → Am
+- slowrock_end: Ending · Ending · G → C
+- slowrock_end_2_5_1_c: Dm→G7→C ending (ii–V–I) · Ending · Dm → G7 → C
+- slowrock_end_c6: Ending on C6 · Ending · G → C6
+- slowrock_end_em: Slow rock ending in E minor (B7→Em) · Ending · B7 → Em
+- slowrock_end_dm: Slow rock ending in D minor (A7→Dm) · Ending · A7 → Dm
+- slowrock_end_d: Slow rock ending in D major (A→D) · Ending · A → D
+- slowrock_bass_e7_am: Bass E7→Am · Bass run · E7 → Am
+- slowrock_bass_am_dm: 12/8 bass Am→Dm (A B C D) · Bass run · Am → Dm
+- slowrock_bass_g_c: Bass G→C · Bass run · G → C
+- slowrock_bass_am_e7: 12/8 bass Am→E7 (A G F E) · Bass run · Am → E7
+- slowrock_bass_dm_am: 12/8 bass Dm→Am (D C B A) · Bass run · Dm → Am
+- slowrock_bass_c_am: 12/8 bass C→Am (C B A) · Bass run · C → Am
+- slowrock_bass_am_f: Bass Am→F · Bass run · Am → F
+- slowrock_bass_am_c: 12/8 bass Am→C (A B C) · Bass run · Am → C
+- slowrock_bass_dm_f: 12/8 bass Dm→F (D E F) · Bass run · Dm → F
+- slowrock_bass_em_am: 12/8 bass Em→Am (E G A) · Bass run · Em → Am
+- slowrock_bass_em_b7: 12/8 bass Em→B7 (E D C B) · Bass run · Em → B7
+- slowrock_bass_am_dm_chrom: 3-note bass Am→Dm (E E♭ D) · Bass run · Am → Dm
+- slowrock_bass_dm_g: 3-note bass Dm→G (F F♯ G) · Bass run · Dm → G
+- slowrock_bass_c_f_chrom: 3-note bass C→F (G G♭ F) · Bass run · C → F
+- slowrock_bass_c_f_c: 4-note bass C→F→C (C D E F, F E D C) · Bass run · C → F → C
+- slowrock_bass_d_g: 12/8 bass D→G (D E F♯ G) · Bass run · D → G
+- slowrock_bass_lament_am: Am descending bass (A G♯ G F♯ F E D) · Bass run · Am → Am7 → F → Dm
+- slowrock_triplets_am: Triplets over Am · Lick · Am
+- slowrock_cuon_chieu_am: Rolling A minor pentatonic triplets · Lick · Am
+- slowrock_triplets_c: Triplets over C · Lick · C
+- slowrock_lick_am_octave: E–E octave lick to A · Lick · Am
+Blues (12/8):
+- blues_turnaround_e: Turnaround in E · Turnaround · E7 → B7
+- blues_lick_e_slide: E lick: A→B slide · Lick · E7 → E7
+- blues_lick_a_slide: A lick: D→E slide · Lick · A7 → A7
+- blues_turn_a_down4: A turnaround: descending 4th string · Turnaround · A7 → E7
+- blues_turnaround: Turnaround · Turnaround · A7 → E7
+- blues_end: Ending · Ending · E7 → A7
+- blues_end_e: Ending in E · Ending · B7 → E7
+- blues_shuffle_riff: Shuffle riff · Lick · A7
+- blues_lick: Lick · Lick · A7
+- blues_lick_e_open: Open E lick · Lick · E7
+- blues_turn_e_contrary: E turnaround: contrary motion · Turnaround · E7 → E7
+- blues_turn_e_walkup: E turnaround: A–A♯–B walk-up · Turnaround · E7 → E7
+- blues_fill_b7_a7: B7→A7 fill · Fill · B7 → A7
+- blues_turn_a_bass_down: A turnaround: triplet bass walk-down · Turnaround · A7 → E7
+- blues_turn_a_up5: A turnaround: rising bass · Turnaround · A7 → E7
+- blues_end_a_bb7: Ending in A: B♭7→A7 · Ending · E7 → A7
+- blues_end_e_f9: Ending in E: F9→E9 · Ending · B7 → E7
+- blues_intro_grossman_c: Slow blues intro in C · Intro · G7 → C
+- blues_turn_g_pedal: Turnaround in G · Turnaround · G7 → G7
+- blues_lick_e_shuffle: E shuffle lick · Lick · E7
+- blues_lick_bb_g: G blues box lick · Lick · G7 → G7
+- blues_intro_bb_g: G blues intro · Intro · G7 → G7
+- blues_lick_box: Box-one lick · Lick · A7
+- blues_lick_b3: ♭3→3 lick · Lick · A7
+- blues_lick_doublestop: Double-stop lick · Lick · A7
+- blues_turn_a_pedal_hi: A turnaround: high-A pedal · Turnaround · A7 → E7
+- blues_turnaround_a2: Turnaround in A (pedal) · Turnaround · A7 → E7
+- blues_turn_a_pedal_b: A turnaround: A pedal over B-string line · Turnaround · A7 → E7
+- blues_turn_a_triplet6: A turnaround: descending triplets · Turnaround · A7 → E7
+- blues_lick_grossman_c: Triplet lick over C · Lick · C
+- blues_lick_triplet_rolls: Rolling triplet licks (A7) · Lick · A7 → A7
+Latin (4/4):
+- latin_251_minor: Minor ii–V–i · Fill · Bdim → E7 → Am
+- latin_rumba_fill: Rumba 3+3+2 fill · Fill · E7 → Am
+- latin_sixths_intro: Intro in sixths · Intro · Am → E7 → Am
+- latin_guide_tones: Guide tones ii–V–I–IV · Turnaround · Dm7 → G7 → Cmaj7 → Fmaj7
+- latin_bass_approach: Bass approach from above (E♭→D) · Bass run · Am → Dm
+- latin_bossa_end: Bossa ending (half-step slip) · Ending · Cmaj7 → C♯maj7 → Cmaj7
+- latin_end_am6: Ending on Am6 · Ending · E7 → Am6
+- latin_bass_lament_am: Am G F E7 descending bass (dim passing) · Bass run · Am → G → F → E7
+- latin_bossa_intro_am: Bossa/cha-cha intro in A minor (low line) · Intro · Am → Dm → E7 → Am
+- latin_rumba_andalusian_bass: Rumba flamenca intro (bass line Am–G–F–E) · Intro · Am → G → F → E
+- latin_intro_rumba_am_dm_e7: Rumba intro Am–Dm–E7 · Intro · Am → Dm → E7 → Am
+- latin_end_rumba_e7_am: Rumba ending E7→Am (harmonic-minor run) · Ending · E7 → Am
+- latin_fill_rumba_dm_e7: Rumba fill Dm→E7 · Fill · Dm → E7
+- latin_fill_rumba_am_dm: Rumba fill Am→Dm (via C♯) · Fill · Am → Dm
+- latin_bass_rumba_am_e7: Rumba bass Am→E7 (3+3+2) · Bass run · Am → E7
+- latin_intro_rumba_dm: Rumba intro Dm–A7–Dm · Intro · Dm → A7 → Dm
+- latin_end_rumba_a7_dm: Rumba ending A7→Dm · Ending · A7 → Dm
+- latin_intro_rumba_c: Rumba intro in C (C–Am–Dm–G7) · Intro · C → Am → Dm → G7
+- latin_fill_rumba_g7_c: Rumba fill G7→C · Fill · G7 → C
+- latin_intro_rumba_em: Rumba intro Em–Am–B7–Em · Intro · Em → Am → B7 → Em
+- latin_bass_rumba_dm_am: Rumba bass Dm→Am (3+3+2) · Bass run · Dm → Am
+- latin_fill_rumba_thirds_e7_am: Rumba fill E7→Am in thirds · Fill · E7 → Am
+- latin_intro_chacha_am: Cha-cha-cha intro in A minor · Intro · Am → Dm → E7 → Am
+- latin_fill_chacha_c_g7: Cha-cha-cha fill C→G7 · Fill · C → G7
+- latin_end_chacha_dm: Cha-cha-cha ending A7→Dm · Ending · A7 → Dm
+- latin_bass_chacha_am_e7: Cha-cha-cha bass Am→E7 · Bass run · Am → E7
+- latin_fill_bossa_251_c: Bossa ii–V–I in C (chromatic approach) · Fill · Dm7 → G7 → Cmaj7
+- latin_end_bossa_c6: Bossa ending G7(♭9)→C6 · Ending · G7 → C6
+- latin_bass_bossa_251: Bossa bass ii–V–I (root–fifth, chromatic approach) · Bass run · Dm7 → G7 → Cmaj7
+- latin_turn_bossa_guide_g: Bossa guide tones ii–V–I in G · Turnaround · Am7 → D7 → Gmaj7
+- latin_lick_bossa_am7_d7: Bossa lick Am7–D7 (Dorian) · Lick · Am7 → D7
+- latin_fill_bachata_e7_am: Bachata fill E7→Am (slide to C) · Fill · E7 → Am
+- latin_intro_bachata_arp_am: Bachata requinto arpeggios Am–Dm–E7 · Intro · Am → Dm → E7 → Am
+- latin_end_bachata_am: Bachata ending E7→Am (trill) · Ending · E7 → Am
+- latin_intro_bachata_thirds_c: Bachata thirds C–G–Am–F · Intro · C → G → Am → F
+- latin_bass_cumbia_am_e7: Cumbia bass Am→E7 (root–fifth) · Bass run · Am → E7
+- latin_fill_cumbia_dm_a7: Cumbia fill Dm→A7 ("chu-chucu") · Fill · Dm → A7
+- latin_fill_cumbia_sixths_c: Cumbia fill in sixths C→G7→C · Fill · C → G7 → C
+- latin_lick_cumbia_am_g: Cumbia lick Am–G–Am (natural minor) · Lick · Am → G → Am
+- latin_intro_flamenca_am_g_f_e: Rumba flamenca intro Am–G–F–E (melody) · Intro · Am → G → F → E
+- latin_fill_flamenca_e_am: Flamenca fill E→Am (B–C trill, G♯) · Fill · E → Am
+- latin_intro_flamenca_dm_c_bb_a: Rumba flamenca intro Dm–C–B♭–A · Intro · Dm → C → B♭ → A
+- latin_lick_flamenca_picado_f_e: Phrygian picado F→E (rumba flamenca) · Lick · F → E
+- latin_intro_paloma_c: La Paloma intro (Yradier) in C · Intro · C → G7 → G7 → C
+- latin_fill_habanera_dm: Habanera fill Dm–A7 (Bizet's Habanera) · Fill · Dm → A7 → Dm
+- latin_intro_cucaracha_c: La Cucaracha intro (Mexican folk song) · Intro · G7 → G7 → G7 → C
+Tango (4/4):
+- tango_intro_am: Minor tango intro (Am–Dm–Am–E7) · Intro · Am → Dm → Am → E7 → Am
+- tango_fill_am_cdefde: Tango fill to the tonic (C D E F D E) · Fill · Am
+- tango_fill_e7_up: Tango fill on V (E G A B C D E) · Fill · E7
+- tango_end_e7_am: Tango ending E7→Am · Ending · E7 → Am
+- tango_intro_dm_andalusian: Tango intro in D minor (Dm–C–B♭–A) · Intro · Dm → C → B♭ → A
+- tango_end_a7_dm: Tango ending in D minor (B♭ A G F E D) · Ending · A7 → Dm
+- tango_cumparsita_intro: La Cumparsita intro (E minor) · Intro · B7 → Em → B7
+- tango_end_e7_am_scale: Open-position tango ending (F E D C B A) · Ending · E7 → Am
+- tango_fill_e7_down: Tango fill on V, descending (E D B A G♯ E) · Fill · E7
+- tango_end_e7_am_chanchan: Tango "chan-chan" ending (E7→Am) · Ending · E7 → Am
+- tango_intro_am_tarrega: Tárrega tango intro (A minor) · Intro · Am → Am → F → E
+- tango_fill_am_e7_chromatic: Am→E7 chromatic descent (A→E) · Fill · Am → E7
+- tango_bass_am_dm_e7: Marcato bass Am→Dm→E7 (chromatic) · Bass run · Am → Dm → E7
+- tango_bass_e7_am_arrastre: E7→Am bass with arrastre slide · Bass run · E7 → Am
+- tango_intro_am_andalusian_thirds: Andalusian intro in thirds (Am–G–F–E) · Intro · Am → G → F → E
+- tango_intro_am_choclo: El Choclo intro (A minor) · Intro · E7 → Am → Dm → Am
+- tango_turnaround_dm_e7: Tango turnaround Dm→E7 (back to Am) · Turnaround · Dm → E7
+- tango_lick_am_332: A minor 3-3-2 lick with mordent · Lick · Am
+- tango_fill_a7_dm_arrastre: A7→Dm fill with arrastre slide · Fill · A7 → Dm
+- tango_end_a7_dm_332: D minor tango ending, 3-3-2 hits · Ending · A7 → Dm
+- tango_fill_dm_a7_sixths: D minor fill in sixths (Dm–A7–Dm) · Fill · Dm → A7 → Dm
+- tango_fill_dm_a7_habanera: Dm→A7 chromatic fill (Habanera) · Fill · Dm → A7
+- tango_lick_dm_mordent: D minor mordent lick (A F D C♯ D) · Lick · Dm
+- tango_end_b7_em_mordent: Em tango ending with mordent (B7→Em) · Ending · B7 → Em
+- tango_fill_b7_em_aug: B7(♯5)→Em fill (G→F♯) · Fill · B7 → Em
+- tango_intro_em_andalusian_arrastre: Em Andalusian intro with arrastre slides · Intro · Em → D → C → B7
+- tango_bass_em_c_b7_chromatic: Em chromatic descending bass (Em–C–B7) · Bass run · Em → C → B7
+- tango_end_g7_c_major: Major-key tango ending (G7→C) · Ending · G7 → C
+Minor waltz (3/4):
+- waltz_minor_intro_greensleeves: Greensleeves intro (Am–C–G–Em) · Intro · Am → C → G → Em
+- waltz_minor_intro_scarborough: Scarborough Fair intro (Em–D–Em) · Intro · Em → Em → D → Em
+- waltz_minor_intro_giuliani: A minor walking-bass intro (Giuliani) · Intro · Am → E → Am → E
+- waltz_minor_aguado_intro: A minor waltz intro (Aguado) · Intro · Am → Am → E7 → Am
+- waltz_minor_intro_aguado_em: E minor waltz intro (Aguado) · Intro · Em → Em → B7 → Em
+- waltz_minor_intro_bach_dm: D minor intro (Bach Minuet) · Intro · Dm → Dm → A7 → Dm
+- waltz_minor_fill_e7_am: Fill on V (E F D E C B) · Fill · E7 → Am
+- waltz_fill_am_e7: Am→E7 (turn) · Fill · Am → E7
+- waltz_minor_fill_greensleeves: Greensleeves half cadence (Am–F–E) · Fill · Am → F → E → E
+- waltz_minor_fill_scarborough: Scarborough Fair fill (Em–A–Em, Dorian) · Fill · Em → Em → A → Em
+- waltz_minor_fill_scarborough_d: Scarborough Fair fill (D→Em) · Fill · D → D → Em
+- waltz_minor_fill_aguado_em: E minor run down to B7 (Aguado) · Fill · Em → B7 → B7
+- waltz_minor_end_greensleeves: Greensleeves ending (C A G♯ F♯ G♯ A) · Ending · Am → E → Am
+- waltz_minor_end_legnani: A minor waltz ending with slurs (Legnani) · Ending · Am → E7 → Am → Am
+- waltz_minor_end_danube: A minor waltz ending (Danube Waves) · Ending · Dm → E7 → Am
+- waltz_minor_end_giuliani: A minor ending (Giuliani) · Ending · E → Am → E → Am
+- waltz_minor_end_aguado_em: E minor waltz ending (Aguado) · Ending · Em → B7 → Em
+- waltz_minor_bass_giuliani_am_e: Bass Am→E (C B A G♯) · Bass run · Am → E
+- waltz_minor_bass_bach_dm_a7: Bass Dm→A7 (D C B♭ A) · Bass run · Dm → A7
+- waltz_bass_e7_am: Bass E7→Am · Bass run · E7 → Am
+- waltz_bass_am_dm: Bass Am→Dm · Bass run · Am → Dm
+- waltz_minor_intro_chopin_am: A minor waltz intro i–iv–VII–III (Chopin) · Intro · Am → Dm → G7 → C
+- waltz_minor_intro_aguado_em_iv: E minor waltz intro Em–Am–B7–Em (Aguado) · Intro · Em → Am → B7 → Em
+- waltz_minor_intro_andalusian: Andalusian intro in 3/4 (Am–G–F–E7) · Intro · Am → G → F → E7
+- waltz_minor_intro_em_c_d_g: E minor waltz intro i–VI–VII–III (Em–C–D–G) · Intro · Em → C → D → G
+- waltz_minor_intro_dm_gm_a7: D minor waltz intro i–iv–V7–i (Dm–Gm–A7–Dm) · Intro · Dm → Gm → A7 → Dm
+- waltz_minor_fill_manchuria: Russian waltz fill Em→Am6 (Hills of Manchuria) · Fill · Em → B7 → Am6 → Am6
+- waltz_minor_fill_am_dm_a7: Am→Dm fill (C♯–G make A7) · Fill · Am → Dm
+- waltz_minor_turn_carulli: Circle-of-fifths turn A7–Dm–G7–C (Carulli) · Turnaround · A7 → Dm → G7 → C
+- waltz_minor_end_carulli_am: A minor waltz ending Am–E7–Am (Carulli) · Ending · Am → Am → E7 → Am
+- waltz_minor_end_manchuria: Russian waltz ending in E minor (Hills of Manchuria) · Ending · Am → Em → B7 → Em
+- waltz_minor_end_musette_dm: D minor musette waltz ending (chromatic neighbour) · Ending · Dm → A7 → Dm → Dm
+- waltz_minor_lick_chopin_bass: Singing bass line in E minor (Chopin–Tárrega) · Lick · Em → Am → Em → Am
+- waltz_minor_lick_lagrima: E minor slide and falling thirds (Tárrega) · Lick · Em → Em
+- waltz_minor_bass_em_am: Bass Em→Am (E F♯ G G♯ A) · Bass run · Em → Am
+- waltz_minor_bass_dm_e7: Bass Dm→E7 (D C B E) · Bass run · Dm → E7
+- waltz_minor_bass_b7_em: Bass B7→Em (B A G F♯ E) · Bass run · B7 → Em
+Trịnh Công Sơn style (6/8):
+- trinh_end_am: Dm–E7–Am ending (G♯ → A) · Ending · Dm → E7 → Am
+- trinh_bass_am_dm_chrom: 6/8 3-note bass Am→Dm (E E♭ D) · Bass run · Am → Dm
+- trinh_bass_dm_g: 6/8 3-note bass Dm→G (F F♯ G) · Bass run · Dm → G
+- trinh_bass_c_f: 6/8 3-note bass C→F (G G♭ F) · Bass run · C → F
+- trinh_intro_am_dm_g_c: Am–Dm–G–C arpeggio intro · Intro · Am → Dm → G → C
+- trinh_intro_em_am_b7: Em–Am–B7–Em arpeggio intro · Intro · Em → Am → B7 → Em
+- trinh_intro_am_f_e7: Am–F–E7–Am intro (G♯ → A) · Intro · Am → F → E7 → Am
+- trinh_intro_dm_am_e7_sixths: Dm–Am–E7–Am intro in sixths · Intro · Dm → Am → E7 → Am
+- trinh_intro_am_long: Long arpeggio intro Am–Am7–Dm–E7 · Intro · Am → Am7 → Dm → E7
+- trinh_intro_dm_gm_a7: D minor intro Dm–Gm–A7–Dm · Intro · Dm → Gm → A7 → Dm
+- trinh_intro_em_c_am_b7: Em–C–Am–B7 intro (half cadence) · Intro · Em → C → Am → B7
+- trinh_intro_am_g_f_e_tenths: Am–G–F–E intro in tenths · Intro · Am → G → F → E
+- trinh_fill_am_dm: Am→Dm fill (via C♯) · Fill · Am → Dm
+- trinh_fill_dm_e7: Dm→E7 fill (F E D C → B) · Fill · Dm → E7
+- trinh_fill_e7_am: E7→Am fill (harmonic minor) · Fill · E7 → Am
+- trinh_fill_g_c: G→C fill (bass G A B C) · Fill · G → C
+- trinh_fill_c_f: C→F fill (B♭ → A) · Fill · C → F
+- trinh_fill_f_e7: F→E7 fill (A → G♯) · Fill · F → E7
+- trinh_fill_em_b7: Em→B7 fill (E G F♯ E → D♯) · Fill · Em → B7
+- trinh_fill_am_b7: Am→B7 fill (E minor) · Fill · Am → B7
+- trinh_fill_a7_dm: A7→Dm fill (C♯ → D) · Fill · A7 → Dm
+- trinh_fill_am_e7_sixths: Am→E7 fill, descending sixths · Fill · Am → E7
+- trinh_end_e7_am_slow: Slow E7→Am ending, rolling up to high A · Ending · E7 → Am → Am
+- trinh_end_am_dm_e7_am_sparse: Sparse Am–Dm–E7–Am ending (let ring) · Ending · Am → Dm → E7 → Am
+- trinh_end_am_b7_em: Am–B7–Em ending (D♯ → E) · Ending · Am → B7 → Em
+- trinh_end_gm_a7_dm: D minor ending Gm–A7–Dm · Ending · Gm → A7 → Dm
+- trinh_end_f_e7_am_tenths: F–E7–Am ending in tenths · Ending · F → E7 → Am
+- trinh_end_f_g_c: C major ending F–G–C · Ending · F → G → C
+- trinh_end_dm_am_plagal: Dm→Am plagal ending (F → E) · Ending · Dm → Am
+- trinh_bass_e7_am_rise: 6/8 3-note bass E7→Am (E F♯ G♯ A) · Bass run · E7 → Am
+- trinh_bass_em_am_down: 6/8 walk-down Em→Am (E D C B A) · Bass run · Em → Am
+- trinh_bass_c_g_down: 6/8 3-note bass C→G (C B A G) · Bass run · C → G
+- trinh_bass_g_c_up: 6/8 3-note bass G→C (G A B C) · Bass run · G → C
+- trinh_bass_am_e7_chrom: 6/8 bass Am→E7 (A C D D♯ E) · Bass run · Am → E7
+- trinh_lick_am_line_cliche: Am arpeggio, inner line cliché (A G♯ G F♯) · Lick · Am → Am → Am7 → Am6
+6/8 ballad/pop (6/8):
+- b68_bass_c_am: 6/8 bass C→Am (C B A) · Bass run · C → Am
+- b68_intro_1_5_8_10: 1-5-8-10 arpeggio intro (C–Am–F–G) · Intro · C → Am → F → G
+- b68_fill_c_am_down: C→Am fill (E F E C D B → A) · Fill · C → Am
+- b68_fill_g_c: G→C fill (G F E D C B → C) · Fill · G → C
+- b68_end_f_g_c: F–G–C ending · Ending · F → G → C
+- b68_intro_6415_climb: Climbing arpeggio intro (Am–F–C–G) · Intro · Am → F → C → G
+- b68_intro_1564_melody: Melodic arpeggio intro (C–G–Am–F) · Intro · C → G → Am → F
+- b68_intro_g_em_c_d: G–Em–C–D arpeggio intro · Intro · G → Em → C → D
+- b68_fill_g_em: G→Em fill (bass G F♯ E) · Fill · G → Em
+- b68_fill_c_d: C→D fill (key of G) · Fill · C → D
+- b68_end_c_d_g: C–D–G ending · Ending · C → D → G
+- b68_intro_am_dm_e7: Am–Dm–E7–Am arpeggio intro · Intro · Am → Dm → E7 → Am
+- b68_fill_dm_e7: Dm→E7 fill (F E D A C B → G♯) · Fill · Dm → E7
+- b68_fill_e7_am: E7→Am fill (G♯ B D E F E → A) · Fill · E7 → Am
+- b68_end_dm_e7_am: Dm–E7–Am ending (B G♯ arpeggio) · Ending · Dm → E7 → Am
+- b68_fill_am_f_hammer: Am→F fill with 1st-string slurs · Fill · Am → F
+- b68_fill_f_g_thirds: F→G fill in thirds · Fill · F → G
+- b68_end_dm_g_c_melody: Melodic 2-5-1 ending (Dm–G–C) · Ending · Dm → G → C
+- b68_intro_em_hammer: Intro with 4th-string hammer-ons (Em–C–G–D) · Intro · Em → C → G → D
+- b68_end_am_b7_em: Am–B7–Em ending (D♯ leading to E) · Ending · Am → B7 → Em
+- b68_fill_am_dm: Am→Dm fill (C♯ leading to D) · Fill · Am → Dm
+- b68_intro_dm_c_a7: Dm–C–A7–Dm arpeggio intro · Intro · Dm → C → A7 → Dm
+- b68_end_dm_a7_dm: Dm–A7–Dm ending (C♯ → D) · Ending · Dm → A7 → Dm
+- b68_intro_d_g_a7: D major arpeggio intro (D–G–A7–D) · Intro · D → G → A7 → D
+- b68_end_d7_g: D7→G ending · Ending · D7 → G
+- b68_bass_am_g_down: 6/8 bass Am→G (C B A G) · Bass run · Am → G
+- b68_bass_f_g_down: 6/8 bass F→G (F C B A G) · Bass run · F → G
+- b68_bass_g_am_chrom: 6/8 bass G→Am (G G♯ A) · Bass run · G → Am
+- b68_bass_am_f_up: 6/8 bass Am→F (A C D E F) · Bass run · Am → F
+- b68_bass_em_c_up: 6/8 bass Em→C (E G A B C) · Bass run · Em → C
+- b68_bass_c_d_chrom: 6/8 bass C→D (C C♯ D) · Bass run · C → D
+- b68_bass_e7_am_up: 6/8 bass E7→Am (E F♯ G♯ A) · Bass run · E7 → Am
+- b68_bass_dm_e7_chrom: 6/8 bass Dm→E7 (D D♯ E) · Bass run · Dm → E7
+- b68_lick_sixths_c_f: Sixths double-stop lick (C→F) · Lick · C → F
+- b68_lick_thirds_g_d: Thirds double-stop lick (G→D) · Lick · G → D
+- b68_lick_am_slur: Am slur lick (D–C, G–A) · Lick · Am
+- b68_intro_skye: Skye Boat Song intro (G major) · Intro · G → D → Em → D
+- b68_fill_skye_verse: Skye Boat Song fill (verse, G–D–Em–Am) · Fill · G → D → Em → Am
+- b68_intro_drink_to_me: Drink to Me Only intro (C major) · Intro · C → G7 → C → C
+6/8 folk & jig (6/8):
+- f68_intro_greensleeves: Greensleeves intro (A minor) · Intro · Am → Am → G → Am → E
+- f68_fill_greensleeves: Greensleeves fill (C–G–Am–E) · Fill · C → G → Am → E
+- f68_end_greensleeves: Greensleeves ending · Ending · Am → E → Am → Am
+- f68_intro_washerwoman: The Irish Washerwoman intro · Intro · G → G → Am → D7
+- f68_fill_washerwoman_b: The Irish Washerwoman fill (B part) · Fill · G → G → D → D
+- f68_end_washerwoman: The Irish Washerwoman ending · Ending · G → G → C → G
+- f68_fill_kesh: The Kesh jig fill (G–D–C–Am) · Fill · G → D → C → Am
+- f68_end_kesh: The Kesh jig ending (A part) · Ending · G → D → C → G
+- f68_fill_kesh_b: The Kesh jig fill (B part) · Fill · G → C → G → Am
+- f68_end_kesh_b: The Kesh jig ending (B part, high) · Ending · G → C → G → G
+- f68_intro_morrison: Morrison's Jig intro (E minor) · Intro · Em → Em → Em → G
+- f68_fill_morrison: Morrison's Jig fill (Em–G–D) · Fill · Em → Em → G → D
+- f68_fill_swallowtail: The Swallowtail jig fill (Em–D) · Fill · Em → Em → D → D
+- f68_end_swallowtail: The Swallowtail jig ending · Ending · Em → Em → D → Em
+- f68_intro_haste: Haste to the Wedding intro (D major) · Intro · D → A → D → Em
+- f68_end_haste: Haste to the Wedding ending · Ending · D → A → D → D
+- f68_fill_rakes: The Rakes of Kildare fill (Am–G) · Fill · Am → Em → G → G
+- f68_end_rakes: The Rakes of Kildare ending · Ending · Am → Em → G → Am
+- f68_bass_g_c: 6/8 bass G→C (G A B C) · Bass run · G → C
+- f68_bass_c_g: 6/8 bass C→G (C B A G) · Bass run · C → G
+- f68_bass_g_d: 6/8 bass G→D (G B C D) · Bass run · G → D
+- f68_bass_d_g: 6/8 bass D→G (D E F♯ G) · Bass run · D → G
+12/8 soul & R&B ballad (12/8):
+- s128_bass_c_am: Doo-wop bass C→Am · Bass run · C → Am
+- s128_bass_f_g: Doo-wop bass F→G · Bass run · F → G
+- s128_end_doowop_c6: Doo-wop ending on C6 · Ending · G7 → C6
+- s128_end_amen_c: Gospel "amen" ending (F→C) · Ending · F → C
+- s128_end_amen_g: Gospel "amen" ending (C→G) · Ending · C → G
+- s128_fill_sixths_c: Cropper-style sixths (C→F) · Fill · C → F
+- s128_intro_doowop_c: Doo-wop triplet arpeggio intro (C–Am–F–G) · Intro · C → Am → F → G
+- s128_bass_g_em: Doo-wop bass G→Em · Bass run · G → Em
+- s128_bass_em_c: Bass Em→C · Bass run · Em → C
+- s128_bass_d_g: Bass D→G (D C B A G) · Bass run · D → G
+- s128_fill_g_em: G→Em (descending major pentatonic) · Fill · G → Em
+- s128_fill_hammer_c_f: C→F (hammer into the 3rd) · Fill · C → F
+- s128_end_doowop_g6: Doo-wop ending on G6 (bass C B A) · Ending · D7 → G6
+- s128_end_plagal_a: Plagal ending A–D–A · Ending · A → D → A
+- s128_fill_walkup_f_c: Gospel walk-up F→F♯°→C · Fill · F → F♯dim → C
+- s128_end_minor_iv_c: IV–iv–I ending (F–Fm–C) · Ending · F → Fm → C
+- s128_lick_hammer_c: Major pentatonic hammer lick (C) · Lick · C
+- s128_fill_am_f: Am→F · Fill · Am → F
+- s128_intro_doowop_a: Doo-wop intro in A (A–F♯m–D–E) · Intro · A → F♯m → D → E
+- s128_bass_a_fsm: Doo-wop bass A→F♯m · Bass run · A → F♯m
+- s128_bass_d_e: Bass D→E (D♯ chromatic) · Bass run · D → E
+- s128_bass_walkup_f_c: Gospel bass F→C (F F♯ G) · Bass run · F → C
+- s128_bass_c_d7: Bass C→D7 (1–3–5–6) · Bass run · C → D7
+- s128_fill_hammer_d_g: D→G (soul hammer-ons) · Fill · D → G
+- s128_fill_slide3_e_a: E→A (slide into the 3rd) · Fill · E → A
+- s128_turn_d_e7: D→E7 turnaround (back to A) · Turnaround · D → E7
+- s128_end_a7_d6: A7→D6 ending (bass A B C♯ D) · Ending · A7 → D6
+- s128_turn_c_a7_dm_g7: Soul turnaround C–A7–Dm–G7 · Turnaround · C → A7 → Dm → G7
+- s128_fill_walkup_c_g: Gospel walk-up C→C♯°→G · Fill · C → C♯dim → G
+- s128_fill_sixths_f_g: F→G (sixths, half-step approach) · Fill · F → G
+- s128_intro_sixths_g: Sixths intro (G–Em–C–D) · Intro · G → Em → C → D
+- s128_lick_sixths_g: Sixths lick (G) · Lick · G
+- s128_fill_thirds_c_am: C→Am (thirds up and down) · Fill · C → Am
+- s128_fill_thirds_em_c: Em→C (descending thirds) · Fill · Em → C
+- s128_lick_thirds_a: Thirds and hammer lick (A) · Lick · A
+- s128_end_sixths_e7_a: E7→A ending (sixths) · Ending · E7 → A
+
+## Answer
+Return ONLY ONE ```twang code block with the whole song. Do not invent pattern or insert names (written solo notes are fine).
+
