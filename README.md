@@ -33,9 +33,24 @@ Install one skill: `twang-compose-en` for English, `twang-compose` for Vietnames
 
 ### Use
 
-1. Ask your AI: "Write a twang file for …" with a photo of the sheet, a tab or a chord page; or "Compose a slow rock song in C…".
-2. Copy the result, open Twang: **Songs → New song → Paste a song** (or **Open file**).
-3. The preview lists any issues with line numbers. Give them back to the AI to fix, then paste again.
+Give your AI any of these, together with "Write a twang file for …":
+
+| You have | Send it as | The AI does |
+|---|---|---|
+| Sheet music (score) | phone photo, screenshot, scan or **PDF** (several pages are fine) | reads key, time signature, every note and chord symbol; writes backing + melody solo |
+| Guitar tab | photo, PDF or copied text | converts string/fret straight to solo notes |
+| Chord page (lyrics with chords) | copied text or a screenshot of the page | builds the backing by section, picks a strum; lyrics line up with the chords |
+| Lyrics only | text | adds chords and backing; a melody only if you also give a sheet or tab |
+| An idea | a sentence: "a slow rock song in C about rain, 2 verses + chorus" | composes chords, melody and lyrics |
+| A `.twang` file with errors | the file + the error list from Twang | fixes it |
+
+Then:
+
+1. Copy the result, open Twang: **Songs → New song → Paste a song** (or **Open file**).
+2. The preview lists any issues with line numbers. Give them back to the AI to fix, then paste again.
+
+Tips: one clear photo per page, shot straight on, beats a blurry one. Long scores: send all pages in one message and say
+which parts repeat. Tell the AI the key you want if you sing it lower or higher.
 
 ### Copyright
 
@@ -77,9 +92,24 @@ Cài một skill: `twang-compose` cho tiếng Việt, `twang-compose-en` cho ti�
 
 ### Dùng
 
-1. Nhờ AI: "Soạn file twang cho bài …", kèm ảnh sheet, tab hoặc trang hợp âm; hoặc "Sáng tác một bài bolero giọng Am…".
-2. Chép kết quả, mở Twang: **Bài hát → Bài mới → Dán bài** (hoặc **Mở file .twang**).
-3. Màn xem trước báo lỗi nếu có, kèm số dòng. Đưa lỗi lại cho AI sửa, rồi dán lại.
+Đưa cho AI một trong các thứ sau, kèm câu "Soạn file twang cho bài …":
+
+| Bạn có | Gửi dạng | AI làm |
+|---|---|---|
+| Sheet nhạc (khuông nhạc) | ảnh chụp điện thoại, ảnh màn hình, bản scan hoặc **PDF** (nhiều trang cũng được) | đọc khoá, số chỉ nhịp, từng nốt và hợp âm; soạn đệm + giai điệu solo |
+| Tab guitar | ảnh, PDF hoặc chữ chép | đổi dây/phím thẳng thành nốt solo |
+| Trang hợp âm (lời có hợp âm) | chữ chép từ trang, hoặc ảnh chụp màn hình | dựng đệm theo từng đoạn, chọn điệu; lời khớp hợp âm |
+| Chỉ có lời | chữ | đặt hợp âm và đệm; giai điệu chỉ có khi đưa thêm sheet hoặc tab |
+| Một ý tưởng | một câu: "bài slow rock giọng Đô về mưa, 2 đoạn + điệp khúc" | sáng tác hợp âm, giai điệu, lời |
+| File `.twang` bị lỗi | file + danh sách lỗi Twang báo | sửa lỗi |
+
+Rồi:
+
+1. Chép kết quả, mở Twang: **Bài hát → Bài mới → Dán bài** (hoặc **Mở file .twang**).
+2. Màn xem trước báo lỗi nếu có, kèm số dòng. Đưa lỗi lại cho AI sửa, rồi dán lại.
+
+Mẹo: mỗi trang một ảnh rõ, chụp thẳng, hơn ảnh mờ. Sheet dài thì gửi đủ các trang trong một tin, nói rõ đoạn nào lặp.
+Muốn hát thấp/cao hơn thì nói luôn giọng muốn soạn.
 
 ### Bản quyền
 
